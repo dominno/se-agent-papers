@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.02506",
+  "version": "2612.02506v1",
+  "title": "MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing",
+  "authors": [
+    "Priyatham Kattakinda",
+    "Wenxiao Wang",
+    "Soheil Feizi"
+  ],
+  "url": "https://arxiv.org/abs/2612.02506v1",
+  "source_url": "https://arxiv.org/pdf/2612.02506v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-11-30T17:41:48Z",
+  "updated": "2026-11-30T17:41:48Z"
+}

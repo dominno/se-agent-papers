@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.35250",
+  "version": "2611.35250v1",
+  "title": "SWE-sweep: Can Agents Autonomously Find and Fix Bugs?",
+  "authors": [
+    "Kilian Lieret",
+    "Jeffrey Jian Ma",
+    "Rahul Kindi",
+    "Yuxiang Wei",
+    "Jeremy Ma",
+    "Sten Sootla",
+    "Parth Thakkar",
+    "Chao Beyond Zhou",
+    "Pengcheng Yin",
+    "Rui Hou",
+    "Ofir Press",
+    "John Yang"
+  ],
+  "url": "https://arxiv.org/abs/2611.35250v1",
+  "source_url": "https://arxiv.org/pdf/2611.35250v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-11-25T21:43:50Z",
+  "updated": "2026-11-25T21:43:50Z"
+}

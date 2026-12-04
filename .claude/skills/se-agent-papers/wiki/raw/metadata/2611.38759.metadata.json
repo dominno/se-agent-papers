@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2611.38759",
+  "version": "2611.38759v1",
+  "title": "SWE-Team-Bench: Benchmarking Coding-Agent Teams over Personal Workspaces",
+  "authors": [
+    "Prince Zizhuang Wang",
+    "Aojie Yuan",
+    "Shuli Jiang"
+  ],
+  "url": "https://arxiv.org/abs/2611.38759v1",
+  "source_url": "https://arxiv.org/pdf/2611.38759v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI"
+  ],
+  "published": "2026-11-28T11:43:08Z",
+  "updated": "2026-11-28T11:43:08Z"
+}

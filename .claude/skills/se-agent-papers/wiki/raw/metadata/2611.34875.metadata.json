@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2611.34875",
+  "version": "2611.34875v1",
+  "title": "How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches",
+  "authors": [
+    "Aakash Goel",
+    "Benjamin Steenhoek",
+    "Yu Hu"
+  ],
+  "url": "https://arxiv.org/abs/2611.34875v1",
+  "source_url": "https://arxiv.org/pdf/2611.34875v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-11-25T18:37:06Z",
+  "updated": "2026-11-25T18:37:06Z"
+}

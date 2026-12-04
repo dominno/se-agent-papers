@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.03336",
+  "version": "2612.03336v1",
+  "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+  "authors": [
+    "Conghao Xiong",
+    "Chaofan Tao",
+    "Jierun Chen",
+    "Yuxin Jiang",
+    "Ruoyu Wang",
+    "Sidi Yang",
+    "Xiao-Hui Li",
+    "Lifeng Shang",
+    "Hao Chen",
+    "Joseph J. Y. Sung",
+    "Haoli Bai",
+    "Irwin King"
+  ],
+  "url": "https://arxiv.org/abs/2612.03336v1",
+  "source_url": "https://arxiv.org/pdf/2612.03336v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.CL",
+    "cs.LG"
+  ],
+  "published": "2026-12-02T07:43:06Z",
+  "updated": "2026-12-02T07:43:06Z"
+}

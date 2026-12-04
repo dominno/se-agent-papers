@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.32973",
+  "version": "2611.32973v1",
+  "title": "SpecEngineeringBench: Evaluating Coding Agents as Autonomous Specification Engineers",
+  "authors": [
+    "Xingjian Wang",
+    "Shijian Wang",
+    "Minghao Liu",
+    "Ji Zou",
+    "Zetao Yang",
+    "Xinping Lei",
+    "Yiming Liang",
+    "Shen Yan",
+    "Enduo Zhao",
+    "Xiaoyang Shen",
+    "Weihao Xuan",
+    "Jiaheng Liu",
+    "Ge Zhang"
+  ],
+  "url": "https://arxiv.org/abs/2611.32973v1",
+  "source_url": "https://arxiv.org/pdf/2611.32973v1",
+  "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-11-24T17:07:54Z",
+  "updated": "2026-11-24T17:07:54Z"
+}

@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2611.39662",
+  "version": "2611.39662v1",
+  "title": "Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates",
+  "authors": [
+    "Wei Yuan",
+    "Qianghuai Jia",
+    "Guanhua Chen",
+    "Piji Li",
+    "Longyue Wang",
+    "Zhao Xu",
+    "Weihua Luo"
+  ],
+  "url": "https://arxiv.org/abs/2611.39662v1",
+  "source_url": "https://arxiv.org/pdf/2611.39662v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI"
+  ],
+  "published": "2026-11-29T13:24:50Z",
+  "updated": "2026-11-29T13:24:50Z"
+}

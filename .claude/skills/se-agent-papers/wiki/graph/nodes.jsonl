@@ -261,3 +261,23 @@
 {"id": "arxiv:2504.21798", "type": "paper", "title": "SWE-smith: Scaling Data for Software Engineering Agents"}
 {"id": "arxiv:2407.01502", "type": "paper", "title": "AI Agents That Matter"}
 {"id": "arxiv:2603.05026", "type": "paper", "title": "RepoLaunch: Automating Build and Management of Code Repositories across Languages and Platforms"}
+{"id": "arxiv:2612.06202", "type": "paper", "title": "Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations"}
+{"id": "arxiv:2612.05657", "type": "paper", "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?"}
+{"id": "arxiv:2612.03971", "type": "paper", "title": "Toward Information-Aware and Verifiable Agentic Systems for Software Engineering"}
+{"id": "arxiv:2612.03336", "type": "paper", "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents"}
+{"id": "arxiv:2612.02313", "type": "paper", "title": "When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents"}
+{"id": "arxiv:2612.02273", "type": "paper", "title": "Does Training-Free Delegation Improve Cost Efficiency in Multi-Agent Software Engineering Systems? An Empirical Study"}
+{"id": "arxiv:2612.01914", "type": "paper", "title": "Evaluating Code Slop in Long-Horizon Coding Agents"}
+{"id": "arxiv:2612.02506", "type": "paper", "title": "MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing"}
+{"id": "arxiv:2611.40368", "type": "paper", "title": "Everything Is a Commit: git-harness, a Git-Native Coding Agent Harness"}
+{"id": "arxiv:2611.40028", "type": "paper", "title": "Certifying That an Agent Skill Helps: Anytime-Valid, Resubmission-Proof and Verifiable Admission for Skill Registries"}
+{"id": "arxiv:2611.39662", "type": "paper", "title": "Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates"}
+{"id": "arxiv:2611.38759", "type": "paper", "title": "SWE-Team-Bench: Benchmarking Coding-Agent Teams over Personal Workspaces"}
+{"id": "arxiv:2611.37670", "type": "paper", "title": "SkillACE: Fine-Grained Agent Skill Evolution via an Adaptive Error Taxonomy"}
+{"id": "arxiv:2611.35585", "type": "paper", "title": "Interactive Prompting Assistant: Just-in-Time Requirement Clarification for Agentic Software Development"}
+{"id": "arxiv:2611.35250", "type": "paper", "title": "SWE-sweep: Can Agents Autonomously Find and Fix Bugs?"}
+{"id": "arxiv:2611.34875", "type": "paper", "title": "How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches"}
+{"id": "arxiv:2611.32973", "type": "paper", "title": "SpecEngineeringBench: Evaluating Coding Agents as Autonomous Specification Engineers"}
+{"id": "arxiv:2611.31839", "type": "paper", "title": "Spec-Test Coverage Gap: Detecting Overspecified Tests in SWE-Bench-Style Benchmarks"}
+{"id": "arxiv:2611.30247", "type": "paper", "title": "Software-Engineering-as-an-Artifact: From Engines to Systems That Build Themselves"}
+{"id": "arxiv:2611.28706", "type": "paper", "title": "SkillLens: An Interactive Human-LLM System for Diagnosing and Refining Agent Skills"}

@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2611.28706",
+  "version": "2611.28706v1",
+  "title": "SkillLens: An Interactive Human-LLM System for Diagnosing and Refining Agent Skills",
+  "authors": [
+    "Shuo Yan",
+    "Rui Sheng",
+    "Xiaoyan Gu",
+    "Lian Lian",
+    "Chengran Xu",
+    "Yifang Wang"
+  ],
+  "url": "https://arxiv.org/abs/2611.28706v1",
+  "source_url": "https://arxiv.org/pdf/2611.28706v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.HC",
+    "cs.AI"
+  ],
+  "published": "2026-11-21T10:01:50Z",
+  "updated": "2026-11-21T10:01:50Z"
+}

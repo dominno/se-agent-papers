@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2611.35585",
+  "version": "2611.35585v1",
+  "title": "Interactive Prompting Assistant: Just-in-Time Requirement Clarification for Agentic Software Development",
+  "authors": [
+    "Cuong Chi Le",
+    "Minh Le-Anh",
+    "Long Vu",
+    "Tien N. Nguyen"
+  ],
+  "url": "https://arxiv.org/abs/2611.35585v1",
+  "source_url": "https://arxiv.org/pdf/2611.35585v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.CL"
+  ],
+  "published": "2026-11-26T05:44:36Z",
+  "updated": "2026-11-26T05:44:36Z"
+}

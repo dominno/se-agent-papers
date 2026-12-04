@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.37670",
+  "version": "2611.37670v1",
+  "title": "SkillACE: Fine-Grained Agent Skill Evolution via an Adaptive Error Taxonomy",
+  "authors": [
+    "Kangcheng Luo",
+    "Weijia Zhang",
+    "Jue Zhang",
+    "Yiming Jia",
+    "Zhe Li",
+    "Xuzheng Chen",
+    "Chenglei Shen",
+    "Shuheng Cao",
+    "Hongyi Du",
+    "Yijie Lu",
+    "Xingyuan Lu",
+    "Zhenwei An",
+    "Kun Xu",
+    "Yansong Feng"
+  ],
+  "url": "https://arxiv.org/abs/2611.37670v1",
+  "source_url": "https://arxiv.org/pdf/2611.37670v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.CL"
+  ],
+  "published": "2026-11-27T16:06:37Z",
+  "updated": "2026-11-27T16:06:37Z"
+}

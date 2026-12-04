@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2612.01914",
+  "version": "2612.01914v1",
+  "title": "Evaluating Code Slop in Long-Horizon Coding Agents",
+  "authors": [
+    "Shubham Gandhi",
+    "Shyam Agarwal",
+    "Nachiket Kotalwar",
+    "Atharva Naik"
+  ],
+  "url": "https://arxiv.org/abs/2612.01914v1",
+  "source_url": "https://arxiv.org/pdf/2612.01914v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-12-01T14:33:01Z",
+  "updated": "2026-12-01T14:33:01Z"
+}

@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.02313",
+  "version": "2612.02313v1",
+  "title": "When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents",
+  "authors": [
+    "Amin Banayeeanzade",
+    "Mengxuan Hu",
+    "Qingchuan Yang",
+    "Faisal Hamman",
+    "Zhiqi Huang",
+    "Sai Praneeth Karimireddy",
+    "Alfy Samuel"
+  ],
+  "url": "https://arxiv.org/abs/2612.02313v1",
+  "source_url": "https://arxiv.org/pdf/2612.02313v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.CL"
+  ],
+  "published": "2026-12-01T17:48:46Z",
+  "updated": "2026-12-01T17:48:46Z"
+}

@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.05657",
+  "version": "2612.05657v1",
+  "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+  "authors": [
+    "Melissa Z. Pan",
+    "Shuo Yang",
+    "Negar Arabzadeh",
+    "Wei-Lin Chiang",
+    "Ion Stoica",
+    "Matei Zaharia"
+  ],
+  "url": "https://arxiv.org/abs/2612.05657v1",
+  "source_url": "https://arxiv.org/pdf/2612.05657v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.SE"
+  ],
+  "published": "2026-12-03T13:15:15Z",
+  "updated": "2026-12-03T13:15:15Z"
+}

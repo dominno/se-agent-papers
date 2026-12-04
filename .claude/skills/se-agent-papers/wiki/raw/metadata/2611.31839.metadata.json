@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2611.31839",
+  "version": "2611.31839v1",
+  "title": "Spec-Test Coverage Gap: Detecting Overspecified Tests in SWE-Bench-Style Benchmarks",
+  "authors": [
+    "Avi Aggarwal",
+    "Yiran Hu"
+  ],
+  "url": "https://arxiv.org/abs/2611.31839v1",
+  "source_url": "https://arxiv.org/pdf/2611.31839v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "published": "2026-11-24T02:33:36Z",
+  "updated": "2026-11-24T02:33:36Z"
+}

@@ -83,3 +83,83 @@ Packaged the instructions, scripts, license and wiki together for installation w
 ## [2026-11-20] Project license documentation
 
 Consolidated the public licensing guidance in the [README](../README.md#license-and-source-material). Version-specific license links remain in the source metadata.
+
+## [2026-12-04] Imported 2612.06202v1
+
+[Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations](sources/arxiv-2612.06202.md) · `catalog_import_only`
+
+## [2026-12-04] Imported 2612.05657v1
+
+[HarnessTax: How Much Does the Harness Matter for Coding Agents?](sources/arxiv-2612.05657.md) · `catalog_import_only`
+
+## [2026-12-04] Imported 2612.03971v1
+
+[Toward Information-Aware and Verifiable Agentic Systems for Software Engineering](sources/arxiv-2612.03971.md) · `catalog_import_only`
+
+## [2026-12-04] Imported 2612.03336v1
+
+[ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents](sources/arxiv-2612.03336.md) · `catalog_import_only`
+
+## [2026-12-04] Imported 2612.02313v1
+
+[When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents](sources/arxiv-2612.02313.md) · `catalog_import_only`
+
+## [2026-12-04] Imported 2612.02273v1
+
+[Does Training-Free Delegation Improve Cost Efficiency in Multi-Agent Software Engineering Systems? An Empirical Study](sources/arxiv-2612.02273.md) · `catalog_import_only`
+
+## [2026-12-04] Imported 2612.01914v1
+
+[Evaluating Code Slop in Long-Horizon Coding Agents](sources/arxiv-2612.01914.md) · `catalog_import_only`
+
+## [2026-12-04] Imported 2612.02506v1
+
+[MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing](sources/arxiv-2612.02506.md) · `catalog_import_only`
+
+## [2026-12-04] Imported 2611.40368v1
+
+[Everything Is a Commit: git-harness, a Git-Native Coding Agent Harness](sources/arxiv-2611.40368.md) · `catalog_import_only`
+
+## [2026-12-04] Imported 2611.40028v1
+
+[Certifying That an Agent Skill Helps: Anytime-Valid, Resubmission-Proof and Verifiable Admission for Skill Registries](sources/arxiv-2611.40028.md) · `catalog_import_only`
+
+## [2026-12-04] Imported 2611.39662v1
+
+[Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates](sources/arxiv-2611.39662.md) · `catalog_import_only`
+
+## [2026-12-04] Imported 2611.38759v1
+
+[SWE-Team-Bench: Benchmarking Coding-Agent Teams over Personal Workspaces](sources/arxiv-2611.38759.md) · `catalog_import_only`
+
+## [2026-12-04] Imported 2611.37670v1
+
+[SkillACE: Fine-Grained Agent Skill Evolution via an Adaptive Error Taxonomy](sources/arxiv-2611.37670.md) · `catalog_import_only`
+
+## [2026-12-04] Imported 2611.35585v1
+
+[Interactive Prompting Assistant: Just-in-Time Requirement Clarification for Agentic Software Development](sources/arxiv-2611.35585.md) · `catalog_import_only`
+
+## [2026-12-04] Imported 2611.35250v1
+
+[SWE-sweep: Can Agents Autonomously Find and Fix Bugs?](sources/arxiv-2611.35250.md) · `catalog_import_only`
+
+## [2026-12-04] Imported 2611.34875v1
+
+[How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches](sources/arxiv-2611.34875.md) · `catalog_import_only`
+
+## [2026-12-04] Imported 2611.32973v1
+
+[SpecEngineeringBench: Evaluating Coding Agents as Autonomous Specification Engineers](sources/arxiv-2611.32973.md) · `catalog_import_only`
+
+## [2026-12-04] Imported 2611.31839v1
+
+[Spec-Test Coverage Gap: Detecting Overspecified Tests in SWE-Bench-Style Benchmarks](sources/arxiv-2611.31839.md) · `catalog_import_only`
+
+## [2026-12-04] Imported 2611.30247v1
+
+[Software-Engineering-as-an-Artifact: From Engines to Systems That Build Themselves](sources/arxiv-2611.30247.md) · `catalog_import_only`
+
+## [2026-12-04] Imported 2611.28706v1
+
+[SkillLens: An Interactive Human-LLM System for Diagnosing and Refining Agent Skills](sources/arxiv-2611.28706.md) · `catalog_import_only`
