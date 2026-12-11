@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.04441",
+  "version": "2612.04441v1",
+  "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+  "authors": [
+    "Xiaokai Zhou",
+    "Qihang He",
+    "Keyao Ding",
+    "Zhongtao He",
+    "Yiwu Ren",
+    "Xirui Li",
+    "Yang Li",
+    "Peng Chen",
+    "James Cheng",
+    "Xiao Yan",
+    "Jiawei Jiang"
+  ],
+  "url": "https://arxiv.org/abs/2612.04441v1",
+  "source_url": "https://arxiv.org/pdf/2612.04441v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.SE"
+  ],
+  "published": "2026-12-02T09:35:41Z",
+  "updated": "2026-12-02T09:35:41Z"
+}

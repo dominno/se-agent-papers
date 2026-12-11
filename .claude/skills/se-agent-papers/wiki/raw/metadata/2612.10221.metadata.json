@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.10221",
+  "version": "2612.10221v1",
+  "title": "Full Visibility Makes Agent Swarms Converge Prematurely",
+  "authors": [
+    "Xiaoyang Cao",
+    "Yanlong Liu",
+    "Xuan Jiang",
+    "Ao Qu",
+    "Sraavya Sambara",
+    "Mian Wu",
+    "Yanchen Liu",
+    "Yuhan Tang",
+    "Awad Abdelhalim",
+    "Jinhua Zhao",
+    "Paul Pu Liang",
+    "Michiel A. Bakker"
+  ],
+  "url": "https://arxiv.org/abs/2612.10221v1",
+  "source_url": "https://arxiv.org/pdf/2612.10221v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.MA",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "published": "2026-12-07T02:38:33Z",
+  "updated": "2026-12-07T02:38:33Z"
+}

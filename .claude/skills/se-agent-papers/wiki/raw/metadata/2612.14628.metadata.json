@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.14628",
+  "version": "2612.14628v1",
+  "title": "Which Rules Govern Which Actions: Specification Modeling of Agent Skills",
+  "authors": [
+    "Xiaokun Luan",
+    "Xinyi Zheng",
+    "Feiran Lei",
+    "Guanzhang Yue",
+    "Jin Song Dong",
+    "Meng Sun",
+    "Kailong Wang"
+  ],
+  "url": "https://arxiv.org/abs/2612.14628v1",
+  "source_url": "https://arxiv.org/pdf/2612.14628v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-12-09T09:20:47Z",
+  "updated": "2026-12-09T09:20:47Z"
+}

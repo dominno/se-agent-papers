@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2611.38421",
+  "version": "2611.38421v2",
+  "title": "Wait... what was I doing? How Context Compaction Methods Shape a Coding Agent's Task Continuity",
+  "authors": [
+    "Felix Woolford",
+    "Keisuke Suzuki"
+  ],
+  "url": "https://arxiv.org/abs/2611.38421v2",
+  "source_url": "https://arxiv.org/pdf/2611.38421v2",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.CL",
+    "cs.SE"
+  ],
+  "published": "2026-11-28T01:46:43Z",
+  "updated": "2026-12-09T08:42:23Z"
+}

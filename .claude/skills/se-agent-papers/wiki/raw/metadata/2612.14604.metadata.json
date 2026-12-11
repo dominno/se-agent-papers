@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.14604",
+  "version": "2612.14604v1",
+  "title": "Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System",
+  "authors": [
+    "Moshe Atlow",
+    "Benjamin Gruenbaum",
+    "Or Itzahary",
+    "Chemi Atlow",
+    "Assaf Natanzon"
+  ],
+  "url": "https://arxiv.org/abs/2612.14604v1",
+  "source_url": "https://arxiv.org/pdf/2612.14604v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-12-09T09:02:42Z",
+  "updated": "2026-12-09T09:02:42Z"
+}

@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "2611.39209",
+  "version": "2611.39209v1",
+  "title": "What Do Explanations and Fixes Add to LLM Code Review? A Replication on Audited Benchmarks",
+  "authors": [
+    "Sabry E. Farrag"
+  ],
+  "url": "https://arxiv.org/abs/2611.39209v1",
+  "source_url": "https://arxiv.org/pdf/2611.39209v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-11-29T01:23:08Z",
+  "updated": "2026-11-29T01:23:08Z"
+}

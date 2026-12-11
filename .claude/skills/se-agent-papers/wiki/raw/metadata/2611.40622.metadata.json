@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2611.40622",
+  "version": "2611.40622v1",
+  "title": "Information Needs in Code Review: What Can an Agent's Trajectory Answer?",
+  "authors": [
+    "Hannah Estes",
+    "Saba Khanmohammadi",
+    "Amirali Rayegan",
+    "Rujuta Palimkar",
+    "Wesley Assunção"
+  ],
+  "url": "https://arxiv.org/abs/2611.40622v1",
+  "source_url": "https://arxiv.org/pdf/2611.40622v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-11-30T07:50:49Z",
+  "updated": "2026-11-30T07:50:49Z"
+}

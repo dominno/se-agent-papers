@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.06816",
+  "version": "2612.06816v1",
+  "title": "Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent",
+  "authors": [
+    "Amit Singh Bhatti",
+    "Vishal Vaddina"
+  ],
+  "url": "https://arxiv.org/abs/2612.06816v1",
+  "source_url": "https://arxiv.org/pdf/2612.06816v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.SE"
+  ],
+  "published": "2026-12-04T03:54:00Z",
+  "updated": "2026-12-04T03:54:00Z"
+}

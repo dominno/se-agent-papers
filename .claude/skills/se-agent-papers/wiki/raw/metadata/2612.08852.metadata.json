@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.08852",
+  "version": "2612.08852v1",
+  "title": "Specialize by Subtraction: Deployment-Specific Configuration of Coding Agents",
+  "authors": [
+    "Shu Chi",
+    "Xiangyu Wen"
+  ],
+  "url": "https://arxiv.org/abs/2612.08852v1",
+  "source_url": "https://arxiv.org/pdf/2612.08852v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI",
+    "cs.SE"
+  ],
+  "published": "2026-12-05T12:51:50Z",
+  "updated": "2026-12-05T12:51:50Z"
+}

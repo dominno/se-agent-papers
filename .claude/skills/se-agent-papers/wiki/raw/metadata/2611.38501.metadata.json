@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2611.38501",
+  "version": "2611.38501v1",
+  "title": "From Software Factory to Solution Factory: Bounded, Human-Gated Recursive Self-Improvement of an LLM Agent Pipeline Across Projects",
+  "authors": [
+    "Qiyu Zhang"
+  ],
+  "url": "https://arxiv.org/abs/2611.38501v1",
+  "source_url": "https://arxiv.org/pdf/2611.38501v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-11-28T04:21:04Z",
+  "updated": "2026-11-28T04:21:04Z"
+}

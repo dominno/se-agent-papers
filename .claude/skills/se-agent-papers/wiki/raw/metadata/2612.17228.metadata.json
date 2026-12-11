@@ -1,0 +1,24 @@
+{
+  "arxiv_id": "2612.17228",
+  "version": "2612.17228v1",
+  "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
+  "authors": [
+    "Yueli He",
+    "Haotai Weng",
+    "Aavyan Kapoor",
+    "Eugene Wu",
+    "Nairen Cao",
+    "Qian Xie"
+  ],
+  "url": "https://arxiv.org/abs/2612.17228v1",
+  "source_url": "https://arxiv.org/pdf/2612.17228v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.MA",
+    "cs.SE"
+  ],
+  "published": "2026-12-10T18:12:47Z",
+  "updated": "2026-12-10T18:12:47Z"
+}

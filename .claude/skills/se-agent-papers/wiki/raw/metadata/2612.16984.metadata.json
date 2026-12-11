@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.16984",
+  "version": "2612.16984v1",
+  "title": "Can Coding Agents Build Search Engines?",
+  "authors": [
+    "Jianlyu Chen",
+    "Bingyu Yan",
+    "Haoran Jin",
+    "Niklas Muennighoff",
+    "Jianjin Zhang",
+    "Nan Wang",
+    "Jiahao Wang",
+    "Lei Xiong",
+    "Siqi Bao",
+    "Chaozhuo Li",
+    "Qiwei Ye",
+    "Defu Lian",
+    "Zheng Liu"
+  ],
+  "url": "https://arxiv.org/abs/2612.16984v1",
+  "source_url": "https://arxiv.org/pdf/2612.16984v1",
+  "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "categories": [
+    "cs.IR",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "published": "2026-12-10T15:59:56Z",
+  "updated": "2026-12-10T15:59:56Z"
+}

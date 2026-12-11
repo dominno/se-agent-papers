@@ -1,0 +1,24 @@
+{
+  "arxiv_id": "2612.12229",
+  "version": "2612.12229v1",
+  "title": "Coding Agents (Don't) Adhere to Process Requirements",
+  "authors": [
+    "Zipeng Ling",
+    "Dayi Lin",
+    "Prachi Patel",
+    "Summer Davies",
+    "Sarah Payne",
+    "Judge Hiciano",
+    "Gemma Garriga",
+    "Zhou Yang"
+  ],
+  "url": "https://arxiv.org/abs/2612.12229v1",
+  "source_url": "https://arxiv.org/pdf/2612.12229v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.CL"
+  ],
+  "published": "2026-12-08T00:07:03Z",
+  "updated": "2026-12-08T00:07:03Z"
+}

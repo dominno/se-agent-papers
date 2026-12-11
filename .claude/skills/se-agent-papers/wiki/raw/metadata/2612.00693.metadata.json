@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2612.00693",
+  "version": "2612.00693v1",
+  "title": "Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench",
+  "authors": [
+    "Yuanyuan Tan",
+    "Yingxin Jia",
+    "Youwen Zhu",
+    "Weijia Han",
+    "Shijin Wang",
+    "Jinming He"
+  ],
+  "url": "https://arxiv.org/abs/2612.00693v1",
+  "source_url": "https://arxiv.org/pdf/2612.00693v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.MA"
+  ],
+  "published": "2026-12-01T01:34:01Z",
+  "updated": "2026-12-01T01:34:01Z"
+}

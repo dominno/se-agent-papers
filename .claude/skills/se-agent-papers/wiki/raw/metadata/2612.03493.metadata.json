@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.03493",
+  "version": "2612.03493v2",
+  "title": "Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance",
+  "authors": [
+    "Jun He",
+    "Deying Yu"
+  ],
+  "url": "https://arxiv.org/abs/2612.03493v2",
+  "source_url": "https://arxiv.org/pdf/2612.03493v2",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.MA",
+    "cs.SE"
+  ],
+  "published": "2026-12-02T09:38:34Z",
+  "updated": "2026-12-09T00:00:51Z"
+}

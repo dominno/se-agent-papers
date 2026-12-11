@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2612.11660",
+  "version": "2612.11660v1",
+  "title": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
+  "authors": [
+    "Ningzhi Tang",
+    "Runxiang Cheng",
+    "Alan Ross",
+    "Andrew Macvean",
+    "Tao Dong"
+  ],
+  "url": "https://arxiv.org/abs/2612.11660v1",
+  "source_url": "https://arxiv.org/pdf/2612.11660v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.HC"
+  ],
+  "published": "2026-12-07T18:46:04Z",
+  "updated": "2026-12-07T18:46:04Z"
+}

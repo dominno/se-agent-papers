@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.04727",
+  "version": "2612.04727v1",
+  "title": "Residual-Guided Model Selection for Terminal-Based Coding Agents",
+  "authors": [
+    "Chang Zhou",
+    "Zhaoling Chen",
+    "Qian Zhang"
+  ],
+  "url": "https://arxiv.org/abs/2612.04727v1",
+  "source_url": "https://arxiv.org/pdf/2612.04727v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-12-02T23:03:26Z",
+  "updated": "2026-12-02T23:03:26Z"
+}

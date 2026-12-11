@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2611.41278",
+  "version": "2611.41278v1",
+  "title": "SWE-GPU-Bench: Can Language Models Solve Real-World GPU Software Engineering Tasks?",
+  "authors": [
+    "Feng Chen",
+    "Binbin Liu",
+    "Wenhan Han",
+    "Yin Zheng"
+  ],
+  "url": "https://arxiv.org/abs/2611.41278v1",
+  "source_url": "https://arxiv.org/pdf/2611.41278v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-11-30T14:28:45Z",
+  "updated": "2026-11-30T14:28:45Z"
+}

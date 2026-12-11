@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.00862",
+  "version": "2612.00862v1",
+  "title": "LegoReview: Scaling Code Review Data with Verification from Pull Request Histories",
+  "authors": [
+    "Ruoyu Wang",
+    "Jierun Chen",
+    "Yuxin Jiang",
+    "Chaofan Tao",
+    "Shaowei Wang",
+    "Sidi Yang",
+    "Conghao Xiong",
+    "Yiming Du",
+    "Tiezheng Yu",
+    "Kim-Hui Yap",
+    "Lifeng Shang",
+    "Xiao-Hui Li",
+    "Haoli Bai"
+  ],
+  "url": "https://arxiv.org/abs/2612.00862v1",
+  "source_url": "https://arxiv.org/pdf/2612.00862v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-01T03:48:27Z",
+  "updated": "2026-12-01T03:48:27Z"
+}

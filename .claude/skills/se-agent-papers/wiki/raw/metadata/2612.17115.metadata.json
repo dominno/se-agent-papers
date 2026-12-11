@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.17115",
+  "version": "2612.17115v1",
+  "title": "Does One Question Suffice? Single-Turn Clarification for Underspecified Code Generation",
+  "authors": [
+    "Md Zahidul Haque",
+    "Saima Afrin",
+    "Antonio Mastropaolo"
+  ],
+  "url": "https://arxiv.org/abs/2612.17115v1",
+  "source_url": "https://arxiv.org/pdf/2612.17115v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-10T17:06:38Z",
+  "updated": "2026-12-10T17:06:38Z"
+}

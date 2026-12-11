@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.05071",
+  "version": "2612.05071v1",
+  "title": "Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems",
+  "authors": [
+    "Meriem Mastouri",
+    "Emna Ksontini",
+    "Amine Barrak"
+  ],
+  "url": "https://arxiv.org/abs/2612.05071v1",
+  "source_url": "https://arxiv.org/pdf/2612.05071v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-12-03T06:19:48Z",
+  "updated": "2026-12-03T06:19:48Z"
+}

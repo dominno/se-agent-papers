@@ -1,0 +1,24 @@
+{
+  "arxiv_id": "2612.01940",
+  "version": "2612.01940v1",
+  "title": "Tracing Decisions to Value: Measuring What People Contribute When Agents Build Software",
+  "authors": [
+    "Shyam Agarwal",
+    "Hideaki Hata",
+    "Andrew Macvean",
+    "Andre N. Meyer",
+    "Audris Mockus",
+    "Gail C. Murphy",
+    "Olivier Nourry",
+    "Agnia Sergeyuk",
+    "Bogdan Vasilescu"
+  ],
+  "url": "https://arxiv.org/abs/2612.01940v1",
+  "source_url": "https://arxiv.org/pdf/2612.01940v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-01T14:42:53Z",
+  "updated": "2026-12-01T14:42:53Z"
+}

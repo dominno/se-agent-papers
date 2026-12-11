@@ -1,6 +1,6 @@
 # Software Engineering and Agent Papers
 
-Search 193 research papers on software engineering and AI agents with Claude Code or Codex. The `se-agent-papers` skill gives your agent a wiki of paper summaries, review notes and links to the exact PDF pages behind the findings.
+Search 251 research papers on software engineering and AI agents with Claude Code or Codex. The `se-agent-papers` skill gives your agent a wiki of paper summaries, review notes and links to the exact PDF pages behind the findings.
 
 **Start here to read the wiki on GitHub.** Open the [wiki index](.claude/skills/se-agent-papers/wiki/index.md) and pick a topic, a benchmark or a paper. Each paper title opens a card you can read immediately. Its PDF links open the recorded version on arXiv.
 
@@ -42,7 +42,7 @@ You can check the answer yourself. Table 9 reports **56.9K response tokens on Hu
 
 - **Follow a topic.** The [knowledge and memory map](.claude/skills/se-agent-papers/wiki/maps/knowledge-and-memory.md) connects memory architectures, benchmarks and papers. The [reading paths](.claude/skills/se-agent-papers/wiki/paths/) suggest where to start.
 - **Compare approaches.** The [method comparisons](.claude/skills/se-agent-papers/wiki/comparisons/) identify which papers address similar questions and which benchmarks they use.
-- **Check a finding.** Reviewed cards summarize methods, results and limitations. In the November 2026 audit, 160 papers passed full-text review. Five have an open question documented in their reports. 28 later additions are catalogued and await review. [Review status and open questions](.claude/skills/se-agent-papers/wiki/reviews/REVIEW_STATUS.md)
+- **Check a finding.** Reviewed cards summarize methods, results and limitations. In the November 2026 audit, 160 papers passed full-text review. Five have an open question documented in their reports. 86 later additions are catalogued and await review. [Review status and open questions](.claude/skills/se-agent-papers/wiki/reviews/REVIEW_STATUS.md)
 
 ## Read the original papers
 

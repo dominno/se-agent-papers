@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.01824",
+  "version": "2612.01824v1",
+  "title": "ReleaseSynth: Scaling Data from Software Evolution for Long-Horizon Coding Agents",
+  "authors": [
+    "Man Ho Lam",
+    "Chaozheng Wang",
+    "Zongjie Li",
+    "Ting Peng",
+    "Yulun Wu",
+    "Hange Liu",
+    "Jen-tse Huang",
+    "Terry Yue Zhuo",
+    "Michael R. Lyu"
+  ],
+  "url": "https://arxiv.org/abs/2612.01824v1",
+  "source_url": "https://arxiv.org/pdf/2612.01824v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "published": "2026-12-01T13:51:49Z",
+  "updated": "2026-12-01T13:51:49Z"
+}

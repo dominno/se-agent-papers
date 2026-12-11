@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.07624",
+  "version": "2612.07624v1",
+  "title": "Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents",
+  "authors": [
+    "Harshul Jain",
+    "Saurabh Yergattikar",
+    "Tanya Sah",
+    "Parv Khatri"
+  ],
+  "url": "https://arxiv.org/abs/2612.07624v1",
+  "source_url": "https://arxiv.org/pdf/2612.07624v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-04T15:16:04Z",
+  "updated": "2026-12-04T15:16:04Z"
+}

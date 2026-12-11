@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.02421",
+  "version": "2612.02421v2",
+  "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+  "authors": [
+    "Xiaobo Chen",
+    "Yan Mo",
+    "Sihong He"
+  ],
+  "url": "https://arxiv.org/abs/2612.02421v2",
+  "source_url": "https://arxiv.org/pdf/2612.02421v2",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-12-01T18:54:17Z",
+  "updated": "2026-12-04T17:14:18Z"
+}

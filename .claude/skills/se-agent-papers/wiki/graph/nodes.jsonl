@@ -281,3 +281,61 @@
 {"id": "arxiv:2611.31839", "type": "paper", "title": "Spec-Test Coverage Gap: Detecting Overspecified Tests in SWE-Bench-Style Benchmarks"}
 {"id": "arxiv:2611.30247", "type": "paper", "title": "Software-Engineering-as-an-Artifact: From Engines to Systems That Build Themselves"}
 {"id": "arxiv:2611.28706", "type": "paper", "title": "SkillLens: An Interactive Human-LLM System for Diagnosing and Refining Agent Skills"}
+{"id": "arxiv:2611.38338", "type": "paper", "title": "An Agent-Based Approach for Automating Behavior-Driven Development"}
+{"id": "arxiv:2611.38421", "type": "paper", "title": "Wait... what was I doing? How Context Compaction Methods Shape a Coding Agent's Task Continuity"}
+{"id": "arxiv:2611.38501", "type": "paper", "title": "From Software Factory to Solution Factory: Bounded, Human-Gated Recursive Self-Improvement of an LLM Agent Pipeline Across Projects"}
+{"id": "arxiv:2611.39209", "type": "paper", "title": "What Do Explanations and Fixes Add to LLM Code Review? A Replication on Audited Benchmarks"}
+{"id": "arxiv:2611.39420", "type": "paper", "title": "Explicit authorization scope improves LLM-based permission checking in coding agents"}
+{"id": "arxiv:2611.40322", "type": "paper", "title": "Scaffold, Fill, Verify: An Industrial Experience Report on Agentic Generation of Integration Pipelines"}
+{"id": "arxiv:2611.40622", "type": "paper", "title": "Information Needs in Code Review: What Can an Agent's Trajectory Answer?"}
+{"id": "arxiv:2611.40640", "type": "paper", "title": "BTAE: Bottom-Up Traceable Agentic Engineering via Deterministic Knowledge Graphs and Four-Dimensional Epistemic Governance"}
+{"id": "arxiv:2611.40659", "type": "paper", "title": "Early Adoption, Use, and Maintenance of the Agent Package Manager in Open-Source Software"}
+{"id": "arxiv:2611.40983", "type": "paper", "title": "BECOS: Consolidating Session Evidence for Coding Teams"}
+{"id": "arxiv:2611.41278", "type": "paper", "title": "SWE-GPU-Bench: Can Language Models Solve Real-World GPU Software Engineering Tasks?"}
+{"id": "arxiv:2611.41444", "type": "paper", "title": "Beyond Static GUI Agent: Evolving LLM-based GUI Testing via Dynamic Memory"}
+{"id": "arxiv:2611.41619", "type": "paper", "title": "Model or Scaffold? Decomposing the Ability of AI Coding Agents with Explanatory Item Response Theory"}
+{"id": "arxiv:2612.00485", "type": "paper", "title": "Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts"}
+{"id": "arxiv:2612.00693", "type": "paper", "title": "Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench"}
+{"id": "arxiv:2612.00798", "type": "paper", "title": "J2KMigBench: Evaluating LLMs on Java-to-Kotlin Migration in Real-World Repositories"}
+{"id": "arxiv:2612.00862", "type": "paper", "title": "LegoReview: Scaling Code Review Data with Verification from Pull Request Histories"}
+{"id": "arxiv:2612.01019", "type": "paper", "title": "FineCR: A Fine-Grained Benchmark for Evaluating LLMs on Raising Code Review and its Resolution"}
+{"id": "arxiv:2612.01056", "type": "paper", "title": "Proceeding After Seeing: When Coding Agents Act on Users' False Claims About the Code"}
+{"id": "arxiv:2612.01824", "type": "paper", "title": "ReleaseSynth: Scaling Data from Software Evolution for Long-Horizon Coding Agents"}
+{"id": "arxiv:2612.01940", "type": "paper", "title": "Tracing Decisions to Value: Measuring What People Contribute When Agents Build Software"}
+{"id": "arxiv:2612.02421", "type": "paper", "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug"}
+{"id": "arxiv:2612.02546", "type": "paper", "title": "Did the Finding Go Away? Evidence for Closing Automated Code Review Findings"}
+{"id": "arxiv:2612.03493", "type": "paper", "title": "Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance"}
+{"id": "arxiv:2612.04118", "type": "paper", "title": "Trace Comparison for Actionable Diagnostics and Improvement of Agentic Systems"}
+{"id": "arxiv:2612.04234", "type": "paper", "title": "Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System"}
+{"id": "arxiv:2612.04441", "type": "paper", "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills"}
+{"id": "arxiv:2612.04613", "type": "paper", "title": "Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It"}
+{"id": "arxiv:2612.04727", "type": "paper", "title": "Residual-Guided Model Selection for Terminal-Based Coding Agents"}
+{"id": "arxiv:2612.04803", "type": "paper", "title": "Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation"}
+{"id": "arxiv:2612.05071", "type": "paper", "title": "Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems"}
+{"id": "arxiv:2612.06816", "type": "paper", "title": "Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent"}
+{"id": "arxiv:2612.07307", "type": "paper", "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews"}
+{"id": "arxiv:2612.07455", "type": "paper", "title": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents"}
+{"id": "arxiv:2612.07624", "type": "paper", "title": "Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents"}
+{"id": "arxiv:2612.08852", "type": "paper", "title": "Specialize by Subtraction: Deployment-Specific Configuration of Coding Agents"}
+{"id": "arxiv:2612.08921", "type": "paper", "title": "Short Branching: Revealing Early Resolvability in Software Engineering Agents"}
+{"id": "arxiv:2612.09483", "type": "paper", "title": "Can Coding Agents Verify Their Own Diagnoses?"}
+{"id": "arxiv:2612.10221", "type": "paper", "title": "Full Visibility Makes Agent Swarms Converge Prematurely"}
+{"id": "arxiv:2612.11660", "type": "paper", "title": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe"}
+{"id": "arxiv:2612.11850", "type": "paper", "title": "Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent"}
+{"id": "arxiv:2612.11858", "type": "paper", "title": "Trustworthiness of Coding Agents: A Software Development Lifecycle-Oriented Survey"}
+{"id": "arxiv:2612.12229", "type": "paper", "title": "Coding Agents (Don't) Adhere to Process Requirements"}
+{"id": "arxiv:2612.12725", "type": "paper", "title": "What Makes an Agent Skill Effective?"}
+{"id": "arxiv:2612.13150", "type": "paper", "title": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization"}
+{"id": "arxiv:2612.13254", "type": "paper", "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications"}
+{"id": "arxiv:2612.13330", "type": "paper", "title": "Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation"}
+{"id": "arxiv:2612.14604", "type": "paper", "title": "Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System"}
+{"id": "arxiv:2612.14628", "type": "paper", "title": "Which Rules Govern Which Actions: Specification Modeling of Agent Skills"}
+{"id": "arxiv:2612.15434", "type": "paper", "title": "Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode"}
+{"id": "arxiv:2612.15607", "type": "paper", "title": "Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market"}
+{"id": "arxiv:2612.15769", "type": "paper", "title": "Portable Units of Knowledge for Framework-Free Scientific Agent Systems"}
+{"id": "arxiv:2612.16085", "type": "paper", "title": "Rethinking Mutation Testing When the Natural Language Specification Is the Program"}
+{"id": "arxiv:2612.16094", "type": "paper", "title": "UNAGI: An Operational Framework for Measuring Developer Performance in Agentic Coding"}
+{"id": "arxiv:2612.16984", "type": "paper", "title": "Can Coding Agents Build Search Engines?"}
+{"id": "arxiv:2612.17115", "type": "paper", "title": "Does One Question Suffice? Single-Turn Clarification for Underspecified Code Generation"}
+{"id": "arxiv:2612.17228", "type": "paper", "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems"}
+{"id": "arxiv:2612.17282", "type": "paper", "title": "How AI Agents Refactor, and How We Perceive It"}

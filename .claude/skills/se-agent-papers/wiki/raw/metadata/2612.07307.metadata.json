@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.07307",
+  "version": "2612.07307v4",
+  "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+  "authors": [
+    "Peiyang Liu",
+    "Liang Wang",
+    "Nan Yang",
+    "Furu Wei",
+    "Xi Wang",
+    "Wei Ye"
+  ],
+  "url": "https://arxiv.org/abs/2612.07307v4",
+  "source_url": "https://arxiv.org/pdf/2612.07307v4",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "published": "2026-12-04T11:20:05Z",
+  "updated": "2026-12-09T17:39:28Z"
+}

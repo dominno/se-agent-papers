@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2611.40659",
+  "version": "2611.40659v1",
+  "title": "Early Adoption, Use, and Maintenance of the Agent Package Manager in Open-Source Software",
+  "authors": [
+    "Napasorn Lapprakobkit",
+    "Haruka Tokumasu",
+    "Tao Xiao",
+    "Masanari Kondo",
+    "Morakot Choetkiertikul",
+    "Chaiyong Ragkhitwetsagul",
+    "Yasutaka Kamei"
+  ],
+  "url": "https://arxiv.org/abs/2611.40659v1",
+  "source_url": "https://arxiv.org/pdf/2611.40659v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-11-30T08:22:23Z",
+  "updated": "2026-11-30T08:22:23Z"
+}

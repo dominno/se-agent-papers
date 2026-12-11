@@ -163,3 +163,235 @@ Consolidated the public licensing guidance in the [README](../README.md#license-
 ## [2026-12-04] Imported 2611.28706v1
 
 [SkillLens: An Interactive Human-LLM System for Diagnosing and Refining Agent Skills](sources/arxiv-2611.28706.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2611.38338v1
+
+[An Agent-Based Approach for Automating Behavior-Driven Development](sources/arxiv-2611.38338.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2611.38421v2
+
+[Wait... what was I doing? How Context Compaction Methods Shape a Coding Agent's Task Continuity](sources/arxiv-2611.38421.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2611.38501v1
+
+[From Software Factory to Solution Factory: Bounded, Human-Gated Recursive Self-Improvement of an LLM Agent Pipeline Across Projects](sources/arxiv-2611.38501.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2611.39209v1
+
+[What Do Explanations and Fixes Add to LLM Code Review? A Replication on Audited Benchmarks](sources/arxiv-2611.39209.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2611.39420v1
+
+[Explicit authorization scope improves LLM-based permission checking in coding agents](sources/arxiv-2611.39420.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2611.40322v1
+
+[Scaffold, Fill, Verify: An Industrial Experience Report on Agentic Generation of Integration Pipelines](sources/arxiv-2611.40322.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2611.40622v1
+
+[Information Needs in Code Review: What Can an Agent's Trajectory Answer?](sources/arxiv-2611.40622.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2611.40640v1
+
+[BTAE: Bottom-Up Traceable Agentic Engineering via Deterministic Knowledge Graphs and Four-Dimensional Epistemic Governance](sources/arxiv-2611.40640.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2611.40659v1
+
+[Early Adoption, Use, and Maintenance of the Agent Package Manager in Open-Source Software](sources/arxiv-2611.40659.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2611.40983v1
+
+[BECOS: Consolidating Session Evidence for Coding Teams](sources/arxiv-2611.40983.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2611.41278v1
+
+[SWE-GPU-Bench: Can Language Models Solve Real-World GPU Software Engineering Tasks?](sources/arxiv-2611.41278.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2611.41444v1
+
+[Beyond Static GUI Agent: Evolving LLM-based GUI Testing via Dynamic Memory](sources/arxiv-2611.41444.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2611.41619v1
+
+[Model or Scaffold? Decomposing the Ability of AI Coding Agents with Explanatory Item Response Theory](sources/arxiv-2611.41619.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.00485v1
+
+[Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts](sources/arxiv-2612.00485.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.00693v1
+
+[Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench](sources/arxiv-2612.00693.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.00798v1
+
+[J2KMigBench: Evaluating LLMs on Java-to-Kotlin Migration in Real-World Repositories](sources/arxiv-2612.00798.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.00862v1
+
+[LegoReview: Scaling Code Review Data with Verification from Pull Request Histories](sources/arxiv-2612.00862.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.01019v1
+
+[FineCR: A Fine-Grained Benchmark for Evaluating LLMs on Raising Code Review and its Resolution](sources/arxiv-2612.01019.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.01056v1
+
+[Proceeding After Seeing: When Coding Agents Act on Users' False Claims About the Code](sources/arxiv-2612.01056.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.01824v1
+
+[ReleaseSynth: Scaling Data from Software Evolution for Long-Horizon Coding Agents](sources/arxiv-2612.01824.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.01940v1
+
+[Tracing Decisions to Value: Measuring What People Contribute When Agents Build Software](sources/arxiv-2612.01940.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.02421v2
+
+[Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug](sources/arxiv-2612.02421.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.02546v1
+
+[Did the Finding Go Away? Evidence for Closing Automated Code Review Findings](sources/arxiv-2612.02546.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.03493v2
+
+[Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance](sources/arxiv-2612.03493.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.04118v1
+
+[Trace Comparison for Actionable Diagnostics and Improvement of Agentic Systems](sources/arxiv-2612.04118.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.04234v1
+
+[Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System](sources/arxiv-2612.04234.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.04441v1
+
+[SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills](sources/arxiv-2612.04441.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.04613v1
+
+[Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It](sources/arxiv-2612.04613.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.04727v1
+
+[Residual-Guided Model Selection for Terminal-Based Coding Agents](sources/arxiv-2612.04727.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.04803v1
+
+[Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation](sources/arxiv-2612.04803.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.05071v1
+
+[Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems](sources/arxiv-2612.05071.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.06816v1
+
+[Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent](sources/arxiv-2612.06816.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.07307v4
+
+[GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews](sources/arxiv-2612.07307.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.07455v1
+
+[Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents](sources/arxiv-2612.07455.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.07624v1
+
+[Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents](sources/arxiv-2612.07624.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.08852v1
+
+[Specialize by Subtraction: Deployment-Specific Configuration of Coding Agents](sources/arxiv-2612.08852.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.08921v1
+
+[Short Branching: Revealing Early Resolvability in Software Engineering Agents](sources/arxiv-2612.08921.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.09483v1
+
+[Can Coding Agents Verify Their Own Diagnoses?](sources/arxiv-2612.09483.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.10221v1
+
+[Full Visibility Makes Agent Swarms Converge Prematurely](sources/arxiv-2612.10221.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.11660v1
+
+[Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe](sources/arxiv-2612.11660.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.11850v1
+
+[Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent](sources/arxiv-2612.11850.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.11858v1
+
+[Trustworthiness of Coding Agents: A Software Development Lifecycle-Oriented Survey](sources/arxiv-2612.11858.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.12229v1
+
+[Coding Agents (Don't) Adhere to Process Requirements](sources/arxiv-2612.12229.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.12725v1
+
+[What Makes an Agent Skill Effective?](sources/arxiv-2612.12725.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.13150v1
+
+[Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization](sources/arxiv-2612.13150.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.13254v2
+
+[Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications](sources/arxiv-2612.13254.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.13330v1
+
+[Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation](sources/arxiv-2612.13330.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.14604v1
+
+[Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System](sources/arxiv-2612.14604.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.14628v1
+
+[Which Rules Govern Which Actions: Specification Modeling of Agent Skills](sources/arxiv-2612.14628.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.15434v1
+
+[Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode](sources/arxiv-2612.15434.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.15607v1
+
+[Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market](sources/arxiv-2612.15607.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.15769v1
+
+[Portable Units of Knowledge for Framework-Free Scientific Agent Systems](sources/arxiv-2612.15769.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.16085v1
+
+[Rethinking Mutation Testing When the Natural Language Specification Is the Program](sources/arxiv-2612.16085.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.16094v1
+
+[UNAGI: An Operational Framework for Measuring Developer Performance in Agentic Coding](sources/arxiv-2612.16094.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.16984v1
+
+[Can Coding Agents Build Search Engines?](sources/arxiv-2612.16984.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.17115v1
+
+[Does One Question Suffice? Single-Turn Clarification for Underspecified Code Generation](sources/arxiv-2612.17115.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.17228v1
+
+[AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems](sources/arxiv-2612.17228.md) · `catalog_import_only`
+
+## [2026-12-11] Imported 2612.17282v1
+
+[How AI Agents Refactor, and How We Perceive It](sources/arxiv-2612.17282.md) · `catalog_import_only`

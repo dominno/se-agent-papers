@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.01019",
+  "version": "2612.01019v1",
+  "title": "FineCR: A Fine-Grained Benchmark for Evaluating LLMs on Raising Code Review and its Resolution",
+  "authors": [
+    "Taufiqul Islam Khan",
+    "Shaowei Wang",
+    "Haoxiang Zhang",
+    "Muhammad Asaduzzaman"
+  ],
+  "url": "https://arxiv.org/abs/2612.01019v1",
+  "source_url": "https://arxiv.org/pdf/2612.01019v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-01T05:40:59Z",
+  "updated": "2026-12-01T05:40:59Z"
+}

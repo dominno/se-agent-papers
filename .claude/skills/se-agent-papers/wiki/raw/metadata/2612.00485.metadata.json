@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.00485",
+  "version": "2612.00485v1",
+  "title": "Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts",
+  "authors": [
+    "Aditi Patodiya"
+  ],
+  "url": "https://arxiv.org/abs/2612.00485v1",
+  "source_url": "https://arxiv.org/pdf/2612.00485v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-11-30T22:41:26Z",
+  "updated": "2026-11-30T22:41:26Z"
+}
