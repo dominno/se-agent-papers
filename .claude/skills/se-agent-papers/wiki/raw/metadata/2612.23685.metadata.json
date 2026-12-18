@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.23685",
+  "version": "2612.23685v1",
+  "title": "When Redaction Breaks Debugging: Measuring and Mitigating Diagnostic Information Loss in LLM Agent Traces",
+  "authors": [
+    "Chaitanya Anne",
+    "Deepthi Sai Anantaneni",
+    "Satya Chalavadi"
+  ],
+  "url": "https://arxiv.org/abs/2612.23685v1",
+  "source_url": "https://arxiv.org/pdf/2612.23685v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI"
+  ],
+  "published": "2026-12-15T04:05:04Z",
+  "updated": "2026-12-15T04:05:04Z"
+}

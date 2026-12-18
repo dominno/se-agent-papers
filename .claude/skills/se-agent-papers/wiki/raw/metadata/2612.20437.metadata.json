@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.20437",
+  "version": "2612.20437v1",
+  "title": "InfraMaint: Can Coding Agents Maintain Low-Resource AI Infrastructure?",
+  "authors": [
+    "Jiawei Liu",
+    "Can Chen",
+    "Zhuo Li",
+    "Yujie Zheng",
+    "Shenglin Wang",
+    "Jiaqian Wang",
+    "Yucong Huang",
+    "Keyu Chen",
+    "Wentian Qin",
+    "Bo Tang",
+    "Muning Wen",
+    "Ying Wen"
+  ],
+  "url": "https://arxiv.org/abs/2612.20437v1",
+  "source_url": "https://arxiv.org/pdf/2612.20437v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.SE"
+  ],
+  "published": "2026-12-13T05:15:05Z",
+  "updated": "2026-12-13T05:15:05Z"
+}

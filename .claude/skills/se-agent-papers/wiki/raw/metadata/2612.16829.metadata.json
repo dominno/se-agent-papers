@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.16829",
+  "version": "2612.16829v1",
+  "title": "What Makes a Good Rubric Reward? Reinforcement Learning for Coding Agents Beyond Correctness",
+  "authors": [
+    "Daniel Scalena",
+    "Leon Engländer",
+    "Sarra Habchi",
+    "Patrick Lewis",
+    "Ahmet Üstün",
+    "Sophia Althammer"
+  ],
+  "url": "https://arxiv.org/abs/2612.16829v1",
+  "source_url": "https://arxiv.org/pdf/2612.16829v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.LG"
+  ],
+  "published": "2026-12-10T14:27:22Z",
+  "updated": "2026-12-10T14:27:22Z"
+}

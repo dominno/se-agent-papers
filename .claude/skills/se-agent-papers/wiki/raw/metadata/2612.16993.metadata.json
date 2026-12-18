@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.16993",
+  "version": "2612.16993v1",
+  "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
+  "authors": [
+    "Jun Yang",
+    "Wei Zhang",
+    "Kexin Pei",
+    "Shyam Ramji"
+  ],
+  "url": "https://arxiv.org/abs/2612.16993v1",
+  "source_url": "https://arxiv.org/pdf/2612.16993v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.PF",
+    "cs.SE"
+  ],
+  "published": "2026-12-10T16:03:00Z",
+  "updated": "2026-12-10T16:03:00Z"
+}

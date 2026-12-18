@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.20489",
+  "version": "2612.20489v1",
+  "title": "SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps",
+  "authors": [
+    "Zhihao Lin",
+    "Han Hu",
+    "Mingyi Zhou",
+    "Yue Li",
+    "Kui Liu",
+    "Gang Fan",
+    "Li Li"
+  ],
+  "url": "https://arxiv.org/abs/2612.20489v1",
+  "source_url": "https://arxiv.org/pdf/2612.20489v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-12-13T06:55:41Z",
+  "updated": "2026-12-13T06:55:41Z"
+}

@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.22220",
+  "version": "2612.22220v1",
+  "title": "Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Long-Horizon Agents",
+  "authors": [
+    "Yan Wang",
+    "Guo Chen",
+    "Yijun Lu",
+    "Yichen Xiong",
+    "Ziyue Wang",
+    "Yifu Xu",
+    "Linfeng Zhang",
+    "Siheng Chen"
+  ],
+  "url": "https://arxiv.org/abs/2612.22220v1",
+  "source_url": "https://arxiv.org/pdf/2612.22220v1",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "categories": [
+    "cs.AI"
+  ],
+  "published": "2026-12-14T13:16:45Z",
+  "updated": "2026-12-14T13:16:45Z"
+}

@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.27806",
+  "version": "2612.27806v1",
+  "title": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems",
+  "authors": [
+    "Shihao Weng",
+    "Jiongchi Yu",
+    "Yang Feng",
+    "Jinyang Liu",
+    "Zhihan Jiang",
+    "Xinfeng Li",
+    "Yang Liu",
+    "Michael R. Lyu"
+  ],
+  "url": "https://arxiv.org/abs/2612.27806v1",
+  "source_url": "https://arxiv.org/pdf/2612.27806v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.SE"
+  ],
+  "published": "2026-12-17T03:07:24Z",
+  "updated": "2026-12-17T03:07:24Z"
+}

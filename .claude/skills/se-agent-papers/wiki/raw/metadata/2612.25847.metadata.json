@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.25847",
+  "version": "2612.25847v1",
+  "title": "3DSceneBench: Can Coding Agents Build Functional and Versatile 3D Worlds?",
+  "authors": [
+    "Yani Zhang",
+    "Xinyu Wang",
+    "Hanwei Wu",
+    "Jindu Wang",
+    "Evan Sun",
+    "Wenkai Li",
+    "Siyuan Luo",
+    "Xinyuan Fu",
+    "Zonglin Di",
+    "Yiyou Sun",
+    "Yi Zhu"
+  ],
+  "url": "https://arxiv.org/abs/2612.25847v1",
+  "source_url": "https://arxiv.org/pdf/2612.25847v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.GR",
+    "cs.RO"
+  ],
+  "published": "2026-12-16T03:59:56Z",
+  "updated": "2026-12-16T03:59:56Z"
+}

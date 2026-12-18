@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.25364",
+  "version": "2612.25364v1",
+  "title": "Testing Agent Updates Against Saved Checkpoints: Detecting and Repairing Misassigned Results",
+  "authors": [
+    "Jeffrey Zhou",
+    "K. Mani Chandy"
+  ],
+  "url": "https://arxiv.org/abs/2612.25364v1",
+  "source_url": "https://arxiv.org/pdf/2612.25364v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-15T19:14:25Z",
+  "updated": "2026-12-15T19:14:25Z"
+}

@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.15367",
+  "version": "2612.15367v1",
+  "title": "CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents",
+  "authors": [
+    "Jinhao Chen",
+    "Xinyu Li",
+    "Qinyi Jiang",
+    "Tianyu Wo"
+  ],
+  "url": "https://arxiv.org/abs/2612.15367v1",
+  "source_url": "https://arxiv.org/pdf/2612.15367v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI"
+  ],
+  "published": "2026-12-09T17:45:27Z",
+  "updated": "2026-12-09T17:45:27Z"
+}

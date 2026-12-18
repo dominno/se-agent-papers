@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2612.15347",
+  "version": "2612.15347v1",
+  "title": "EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator",
+  "authors": [
+    "Ziyan Jiang",
+    "Yang Li",
+    "Zeyu Leo Liu",
+    "Ye Liu",
+    "Shiyu Chang",
+    "Shafiq Joty",
+    "Semih Yavuz"
+  ],
+  "url": "https://arxiv.org/abs/2612.15347v1",
+  "source_url": "https://arxiv.org/pdf/2612.15347v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI"
+  ],
+  "published": "2026-12-09T17:32:16Z",
+  "updated": "2026-12-09T17:32:16Z"
+}

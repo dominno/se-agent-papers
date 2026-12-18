@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "2612.20535",
+  "version": "2612.20535v1",
+  "title": "Structured Comp-UT: Regression-Aware Compositional Unit Tests and Execution-Gated Verification for Repository-Level Software Engineering",
+  "authors": [
+    "Zizheng Peng"
+  ],
+  "url": "https://arxiv.org/abs/2612.20535v1",
+  "source_url": "https://arxiv.org/pdf/2612.20535v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-13T08:27:17Z",
+  "updated": "2026-12-13T08:27:17Z"
+}

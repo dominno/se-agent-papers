@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2612.22166",
+  "version": "2612.22166v1",
+  "title": "A Specification-Driven Framework for AI-Assisted Legacy Software Modernization: Understand, Modernize, Validate",
+  "authors": [
+    "Enkhzol Dovdon",
+    "Marc Hutten",
+    "Cor Stienstra",
+    "Marco Boeve"
+  ],
+  "url": "https://arxiv.org/abs/2612.22166v1",
+  "source_url": "https://arxiv.org/pdf/2612.22166v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-12-14T12:53:19Z",
+  "updated": "2026-12-14T12:53:19Z"
+}

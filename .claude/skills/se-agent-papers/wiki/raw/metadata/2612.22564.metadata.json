@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.22564",
+  "version": "2612.22564v1",
+  "title": "4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling",
+  "authors": [
+    "Zheng Jiang",
+    "Dongyu Chen",
+    "Rui Zhu",
+    "Yiming Chen",
+    "Houde Qian",
+    "Chaoyang Li",
+    "He Wang",
+    "Ling Li",
+    "Bo Peng",
+    "Yuxuan Liu",
+    "Lifeng Sun"
+  ],
+  "url": "https://arxiv.org/abs/2612.22564v1",
+  "source_url": "https://arxiv.org/pdf/2612.22564v1",
+  "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "categories": [
+    "cs.CL",
+    "cs.CV"
+  ],
+  "published": "2026-12-14T15:55:56Z",
+  "updated": "2026-12-14T15:55:56Z"
+}

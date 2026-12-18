@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2612.12902",
+  "version": "2612.12902v1",
+  "title": "When Solver Progress Outruns Selection in Self-Evolving Agents",
+  "authors": [
+    "ZhenDong Zhang",
+    "Ziqian Wang",
+    "Zhaorong Wang",
+    "Yu Jing",
+    "Zhen Shen",
+    "Gang Xiong"
+  ],
+  "url": "https://arxiv.org/abs/2612.12902v1",
+  "source_url": "https://arxiv.org/pdf/2612.12902v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI",
+    "cs.NE"
+  ],
+  "published": "2026-12-08T10:40:34Z",
+  "updated": "2026-12-08T10:40:34Z"
+}

@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.27703",
+  "version": "2612.27703v1",
+  "title": "Harness engineering as a capacity substitute for small language models on commodity hardware",
+  "authors": [
+    "Abdüssamet Sökel"
+  ],
+  "url": "https://arxiv.org/abs/2612.27703v1",
+  "source_url": "https://arxiv.org/pdf/2612.27703v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "math.OC"
+  ],
+  "published": "2026-12-15T21:22:11Z",
+  "updated": "2026-12-15T21:22:11Z"
+}

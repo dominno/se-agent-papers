@@ -1,12 +1,12 @@
 # Publication review status
 
-The catalog contains 251 papers. The audit completed on 20 November 2026 covers 165 of them. [Current catalog counts](../catalog/review_progress.json)
+The catalog contains 334 papers. The audit completed on 20 November 2026 covers 165 of them. [Current catalog counts](../catalog/review_progress.json)
 
 | Review status | Papers | Evidence checked |
 |---|---:|---|
 | `section_reviewed` | 5 | Reviewers checked the cited method, result, and limitation in the recorded PDF version. A specific issue remains open. |
 | `abstract_verified` | 0 | Abstract and metadata checked. |
-| `catalog_import_only` | 86 | Bibliographic record imported from arXiv. Findings await review. |
+| `catalog_import_only` | 169 | Bibliographic record imported from arXiv. Findings await review. |
 | `fulltext_reviewed` | 160 | Complete paper read and checked section by section. |
 
 [Decisions and reports by paper version](audit-2026-11-19/README.md)

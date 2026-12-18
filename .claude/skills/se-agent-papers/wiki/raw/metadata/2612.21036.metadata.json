@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.21036",
+  "version": "2612.21036v1",
+  "title": "Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation",
+  "authors": [
+    "Mingzhe Du",
+    "Anh Tuan Luu",
+    "Dong Huang",
+    "See-Kiong Ng"
+  ],
+  "url": "https://arxiv.org/abs/2612.21036v1",
+  "source_url": "https://arxiv.org/pdf/2612.21036v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.DC",
+    "cs.LG"
+  ],
+  "published": "2026-12-13T18:21:00Z",
+  "updated": "2026-12-13T18:21:00Z"
+}

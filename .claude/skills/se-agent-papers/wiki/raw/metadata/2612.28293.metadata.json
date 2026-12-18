@@ -1,0 +1,24 @@
+{
+  "arxiv_id": "2612.28293",
+  "version": "2612.28293v1",
+  "title": "GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements",
+  "authors": [
+    "Xinyi Zhou",
+    "Yi Li",
+    "Weiheng Li",
+    "Yipeng Wei",
+    "Hongda Li",
+    "Shuo Sun",
+    "Yajiao Wang",
+    "Yu Lei",
+    "Hongcheng Gao"
+  ],
+  "url": "https://arxiv.org/abs/2612.28293v1",
+  "source_url": "https://arxiv.org/pdf/2612.28293v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI"
+  ],
+  "published": "2026-12-17T09:55:12Z",
+  "updated": "2026-12-17T09:55:12Z"
+}

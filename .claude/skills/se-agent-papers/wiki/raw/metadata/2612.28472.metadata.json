@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.28472",
+  "version": "2612.28472v1",
+  "title": "Assayer: A Self-Applicable Graph Format for Evolving Multi-Agent Systems",
+  "authors": [
+    "Jiawen Song",
+    "Yinxia Hong",
+    "Zhengxin Luo"
+  ],
+  "url": "https://arxiv.org/abs/2612.28472v1",
+  "source_url": "https://arxiv.org/pdf/2612.28472v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-15T09:14:33Z",
+  "updated": "2026-12-15T09:14:33Z"
+}

@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.22031",
+  "version": "2612.22031v1",
+  "title": "Structure-Aware Uncertainty in LLM Code Generation: From Error Prediction to Agentic Routing",
+  "authors": [
+    "Yiping Jia",
+    "Shayan Noei",
+    "Ying Zou"
+  ],
+  "url": "https://arxiv.org/abs/2612.22031v1",
+  "source_url": "https://arxiv.org/pdf/2612.22031v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-14T11:34:37Z",
+  "updated": "2026-12-14T11:34:37Z"
+}

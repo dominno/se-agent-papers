@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.27552",
+  "version": "2612.27552v1",
+  "title": "acumen: optimizing package-specific agentic skills",
+  "authors": [
+    "Pau Badia-i-Mompel",
+    "Severin Dicks",
+    "Tim Treis",
+    "Fabian J. Theis",
+    "Anshul Kundaje"
+  ],
+  "url": "https://arxiv.org/abs/2612.27552v1",
+  "source_url": "https://arxiv.org/pdf/2612.27552v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.SE"
+  ],
+  "published": "2026-12-16T21:31:25Z",
+  "updated": "2026-12-16T21:31:25Z"
+}

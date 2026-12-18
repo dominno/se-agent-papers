@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.28888",
+  "version": "2612.28888v1",
+  "title": "History-Aware and Scope-Constrained Skill Evolution for Coding Agents",
+  "authors": [
+    "Xuyang Zheng",
+    "Zhonghao Jiang",
+    "Zhongxin Liu",
+    "Tao Jiang",
+    "Jianfeng Chen",
+    "Shuiguang Deng"
+  ],
+  "url": "https://arxiv.org/abs/2612.28888v1",
+  "source_url": "https://arxiv.org/pdf/2612.28888v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI",
+    "cs.CL",
+    "cs.SE"
+  ],
+  "published": "2026-12-17T15:13:11Z",
+  "updated": "2026-12-17T15:13:11Z"
+}

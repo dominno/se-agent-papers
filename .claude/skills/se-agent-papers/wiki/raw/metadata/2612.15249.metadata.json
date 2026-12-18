@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2612.15249",
+  "version": "2612.15249v1",
+  "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+  "authors": [
+    "Jiakang Yu",
+    "Yun Chen",
+    "Jian Yang",
+    "Pinyan Lu",
+    "Guanhua Chen"
+  ],
+  "url": "https://arxiv.org/abs/2612.15249v1",
+  "source_url": "https://arxiv.org/pdf/2612.15249v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.CL",
+    "cs.LG"
+  ],
+  "published": "2026-12-09T16:27:07Z",
+  "updated": "2026-12-09T16:27:07Z"
+}

@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.29338",
+  "version": "2612.29338v1",
+  "title": "The BESSER method: a Low-Code Workflow for Reliable Agentic Development",
+  "authors": [
+    "Iván Alfonso",
+    "Jordi Cabot",
+    "Renaud Pawlak",
+    "Armen Sulejmani"
+  ],
+  "url": "https://arxiv.org/abs/2612.29338v1",
+  "source_url": "https://arxiv.org/pdf/2612.29338v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-17T18:32:08Z",
+  "updated": "2026-12-17T18:32:08Z"
+}

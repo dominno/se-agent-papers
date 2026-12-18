@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.19722",
+  "version": "2612.19722v1",
+  "title": "Beyond Correctness: Benchmarking and Improving API-Level Efficiency in LLM-Generated Code",
+  "authors": [
+    "Weifeng Sun",
+    "Siyao Yu",
+    "Jieke Shi",
+    "Chengyan Ma",
+    "Hongyan Li",
+    "Zhou Yang",
+    "Quanjun Zhang",
+    "Rubing Huang",
+    "David Lo",
+    "Meng Yan"
+  ],
+  "url": "https://arxiv.org/abs/2612.19722v1",
+  "source_url": "https://arxiv.org/pdf/2612.19722v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.SE"
+  ],
+  "published": "2026-12-12T07:17:04Z",
+  "updated": "2026-12-12T07:17:04Z"
+}

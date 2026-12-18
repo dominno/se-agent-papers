@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.18255",
+  "version": "2612.18255v1",
+  "title": "Beyond Performance: Evaluating LLM Explanations and Errors in CrowdRE Requirement Classification",
+  "authors": [
+    "Uttam Kumar",
+    "Vimaleswar A",
+    "Arpit Sharma"
+  ],
+  "url": "https://arxiv.org/abs/2612.18255v1",
+  "source_url": "https://arxiv.org/pdf/2612.18255v1",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-11T09:57:59Z",
+  "updated": "2026-12-11T09:57:59Z"
+}

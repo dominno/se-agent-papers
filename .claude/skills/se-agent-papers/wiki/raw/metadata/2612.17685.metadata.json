@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.17685",
+  "version": "2612.17685v1",
+  "title": "Localized Uncertainty in LLM-Generated Code: Hidden-State Signals for Hallucination Detection",
+  "authors": [
+    "Yuzhe Ou",
+    "Yifan Zhang",
+    "Tianhao Wang",
+    "Leyang Zeng",
+    "Ryan Juramongkol",
+    "Haipeng Cai",
+    "Feng Chen"
+  ],
+  "url": "https://arxiv.org/abs/2612.17685v1",
+  "source_url": "https://arxiv.org/pdf/2612.17685v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-12-10T21:19:33Z",
+  "updated": "2026-12-10T21:19:33Z"
+}

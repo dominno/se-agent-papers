@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.26013",
+  "version": "2612.26013v1",
+  "title": "ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems",
+  "authors": [
+    "Ranjun Peng",
+    "Xuan Xie",
+    "Zhijie Wang"
+  ],
+  "url": "https://arxiv.org/abs/2612.26013v1",
+  "source_url": "https://arxiv.org/pdf/2612.26013v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI",
+    "cs.SE"
+  ],
+  "published": "2026-12-16T06:56:32Z",
+  "updated": "2026-12-16T06:56:32Z"
+}

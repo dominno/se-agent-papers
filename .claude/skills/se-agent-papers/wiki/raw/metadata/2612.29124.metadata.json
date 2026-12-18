@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2612.29124",
+  "version": "2612.29124v1",
+  "title": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents",
+  "authors": [
+    "Gwihwan Go",
+    "Yujue Wang",
+    "Chijin Zhou",
+    "Quan Zhang",
+    "Zhenpeng Chen",
+    "Yu Jiang"
+  ],
+  "url": "https://arxiv.org/abs/2612.29124v1",
+  "source_url": "https://arxiv.org/pdf/2612.29124v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.MA"
+  ],
+  "published": "2026-12-17T16:50:53Z",
+  "updated": "2026-12-17T16:50:53Z"
+}

@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.20146",
+  "version": "2612.20146v1",
+  "title": "SWE-SessionSift: Sifting Real Developer Session into Software Agent Tasks",
+  "authors": [
+    "Haomin Qi",
+    "Xingliang Wang",
+    "Siyu Chen",
+    "Xin Zhang",
+    "Yu Kang",
+    "Pengfei Gao",
+    "Qingwei Lin",
+    "Saravan Rajmohan"
+  ],
+  "url": "https://arxiv.org/abs/2612.20146v1",
+  "source_url": "https://arxiv.org/pdf/2612.20146v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-12T17:44:53Z",
+  "updated": "2026-12-12T17:44:53Z"
+}

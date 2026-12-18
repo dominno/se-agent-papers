@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.21953",
+  "version": "2612.21953v1",
+  "title": "Facts, Guidance, Execution: What an LLM Needs to Find Behavioral Inconsistencies in State Machine",
+  "authors": [
+    "Shaoang Zhang",
+    "Ji Wu",
+    "Jiuhui Ding"
+  ],
+  "url": "https://arxiv.org/abs/2612.21953v1",
+  "source_url": "https://arxiv.org/pdf/2612.21953v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-14T10:47:32Z",
+  "updated": "2026-12-14T10:47:32Z"
+}

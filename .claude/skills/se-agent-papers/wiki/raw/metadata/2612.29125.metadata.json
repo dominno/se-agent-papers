@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.29125",
+  "version": "2612.29125v1",
+  "title": "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels",
+  "authors": [
+    "Mahadi Hasan",
+    "Anamul Hoque Emtiaj",
+    "Xiayan Ji",
+    "Wenxi Wang"
+  ],
+  "url": "https://arxiv.org/abs/2612.29125v1",
+  "source_url": "https://arxiv.org/pdf/2612.29125v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.PL"
+  ],
+  "published": "2026-12-17T16:51:08Z",
+  "updated": "2026-12-17T16:51:08Z"
+}

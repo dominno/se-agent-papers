@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.17523",
+  "version": "2612.17523v1",
+  "title": "Decide Whether to Scan, Not Which Rules: A Cost Study of Selective Static Security Analysis and LLM Selectors in CI",
+  "authors": [
+    "Mehzabin Sadat Aothoi",
+    "Samin Ahsan",
+    "Muhammad Iqbal Hossain"
+  ],
+  "url": "https://arxiv.org/abs/2612.17523v1",
+  "source_url": "https://arxiv.org/pdf/2612.17523v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-10T18:53:13Z",
+  "updated": "2026-12-10T18:53:13Z"
+}

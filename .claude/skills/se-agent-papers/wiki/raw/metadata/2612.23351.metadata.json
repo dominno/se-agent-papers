@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.23351",
+  "version": "2612.23351v1",
+  "title": "Same Issues, Different Fixes: Code Quality in LLM-Generated and Human-Written Patches",
+  "authors": [
+    "Issam Oukhay",
+    "Moataz Chouchen",
+    "Ali Ouni",
+    "Eman Abdullah Alomar"
+  ],
+  "url": "https://arxiv.org/abs/2612.23351v1",
+  "source_url": "https://arxiv.org/pdf/2612.23351v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-14T21:44:16Z",
+  "updated": "2026-12-14T21:44:16Z"
+}

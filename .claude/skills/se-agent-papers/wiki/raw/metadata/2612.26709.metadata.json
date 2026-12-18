@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.26709",
+  "version": "2612.26709v1",
+  "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+  "authors": [
+    "Yaqi Zhao",
+    "Zeyue Tian",
+    "Lin Wang",
+    "Mingzhe Zheng",
+    "Mengtian Li",
+    "Weijia Chen",
+    "Ziyu Wan",
+    "Qifeng Chen",
+    "Hongyu Liu"
+  ],
+  "url": "https://arxiv.org/abs/2612.26709v1",
+  "source_url": "https://arxiv.org/pdf/2612.26709v1",
+  "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "categories": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "published": "2026-12-16T14:52:08Z",
+  "updated": "2026-12-16T14:52:08Z"
+}

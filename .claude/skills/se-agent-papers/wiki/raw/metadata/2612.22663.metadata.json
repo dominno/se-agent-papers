@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.22663",
+  "version": "2612.22663v1",
+  "title": "Do We Need Specialized Prompt Optimizers Anymore? A Prompt Harness for Turning Coding Agents into Prompt Scientists",
+  "authors": [
+    "Sanket Badhe",
+    "Deep Shah",
+    "Nehal Kathrotia",
+    "Priyanka Tiwari"
+  ],
+  "url": "https://arxiv.org/abs/2612.22663v1",
+  "source_url": "https://arxiv.org/pdf/2612.22663v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.CL"
+  ],
+  "published": "2026-12-14T16:46:29Z",
+  "updated": "2026-12-14T16:46:29Z"
+}

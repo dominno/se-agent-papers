@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2612.20917",
+  "version": "2612.20917v1",
+  "title": "Raw Pointers, Refined: Agentic Verification of Unsafe Rust",
+  "authors": [
+    "Stefan Weigl-Bosker",
+    "Ryan Fanchiotti",
+    "Kristofer Gaudel",
+    "Nico Lehmann",
+    "Ranjit Jhala",
+    "Evan Johnson"
+  ],
+  "url": "https://arxiv.org/abs/2612.20917v1",
+  "source_url": "https://arxiv.org/pdf/2612.20917v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.PL",
+    "cs.SE"
+  ],
+  "published": "2026-12-13T16:02:47Z",
+  "updated": "2026-12-13T16:02:47Z"
+}

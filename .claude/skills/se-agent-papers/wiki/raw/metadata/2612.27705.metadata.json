@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2612.27705",
+  "version": "2612.27705v1",
+  "title": "From Heterogeneous Agents to Production Workflows: Designing and Deploying AGENTBOX",
+  "authors": [
+    "Yirui He",
+    "Xiaoxu Liu",
+    "Ruitao Yin",
+    "Xian Shu",
+    "Hongquan Lai",
+    "Haoyun Xu"
+  ],
+  "url": "https://arxiv.org/abs/2612.27705v1",
+  "source_url": "https://arxiv.org/pdf/2612.27705v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-12-16T05:42:02Z",
+  "updated": "2026-12-16T05:42:02Z"
+}

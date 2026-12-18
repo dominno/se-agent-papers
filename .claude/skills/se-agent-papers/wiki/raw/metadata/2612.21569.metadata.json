@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.21569",
+  "version": "2612.21569v1",
+  "title": "From Tasks to Projects: Long-Horizon Software Engineering Agents",
+  "authors": [
+    "Yanlin Li",
+    "Tianjie Ju",
+    "Kaixin Li",
+    "Yuchen Tian",
+    "Shidong Cao",
+    "Zhiyong Huang",
+    "Yanyu Chen",
+    "Xiangru Jian",
+    "Yan Yang",
+    "Pengfei Zhou",
+    "Meng Luo",
+    "Ziyang Luo",
+    "Hongzhan Lin"
+  ],
+  "url": "https://arxiv.org/abs/2612.21569v1",
+  "source_url": "https://arxiv.org/pdf/2612.21569v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "published": "2026-12-14T06:26:58Z",
+  "updated": "2026-12-14T06:26:58Z"
+}

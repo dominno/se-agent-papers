@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "2612.25276",
+  "version": "2612.25276v1",
+  "title": "Red-Teaming the Grader: Mutation-Validated Constraint Checking for Tool-Agent Benchmarks",
+  "authors": [
+    "Junha Jang"
+  ],
+  "url": "https://arxiv.org/abs/2612.25276v1",
+  "source_url": "https://arxiv.org/pdf/2612.25276v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-15T14:16:38Z",
+  "updated": "2026-12-15T14:16:38Z"
+}

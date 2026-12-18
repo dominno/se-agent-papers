@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.24256",
+  "version": "2612.24256v1",
+  "title": "Object-Grounded Evidence Access for LLM-Based Microservice Diagnosis",
+  "authors": [
+    "Chao Li",
+    "Jia Chen",
+    "Xiaomin Zhang",
+    "Le Chen",
+    "Daiyuan Yu",
+    "Yihong Wu",
+    "Diqi Lin",
+    "Zhongliang Xiao",
+    "Zichao Cai",
+    "Weiwen Huang",
+    "Xiaobing Tan",
+    "Lihua Chen"
+  ],
+  "url": "https://arxiv.org/abs/2612.24256v1",
+  "source_url": "https://arxiv.org/pdf/2612.24256v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-15T11:21:01Z",
+  "updated": "2026-12-15T11:21:01Z"
+}

@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2612.29384",
+  "version": "2612.29384v1",
+  "title": "Self-Induced Livelock in LLM Agent Harnesses",
+  "authors": [
+    "Xin Xu",
+    "Yuxiang Liu",
+    "Yang Liu",
+    "Jiayu Lu"
+  ],
+  "url": "https://arxiv.org/abs/2612.29384v1",
+  "source_url": "https://arxiv.org/pdf/2612.29384v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-12-17T18:49:50Z",
+  "updated": "2026-12-17T18:49:50Z"
+}

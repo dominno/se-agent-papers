@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.25663",
+  "version": "2612.25663v1",
+  "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+  "authors": [
+    "Chengzhi Liu",
+    "Zhuo Liu",
+    "Yichen Guo",
+    "Yanqing Liu",
+    "Yuxiang Lai",
+    "Zhen Zhang",
+    "Xin Yu",
+    "Yuzhe Yang",
+    "Xin Eric Wang"
+  ],
+  "url": "https://arxiv.org/abs/2612.25663v1",
+  "source_url": "https://arxiv.org/pdf/2612.25663v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.CL"
+  ],
+  "published": "2026-12-16T00:13:04Z",
+  "updated": "2026-12-16T00:13:04Z"
+}

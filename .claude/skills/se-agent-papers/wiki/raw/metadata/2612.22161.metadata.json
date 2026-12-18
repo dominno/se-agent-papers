@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2612.22161",
+  "version": "2612.22161v1",
+  "title": "Requirements as Oracle: Agentic Exploration over Simulated Software for Acceptance Test Generation",
+  "authors": [
+    "Fanyu Wang",
+    "Chetan Arora",
+    "Yonghui Liu",
+    "Chakkrit Tantithamthavorn",
+    "Aldeida Aleti",
+    "Yutan Huang",
+    "Zhenchang Xing"
+  ],
+  "url": "https://arxiv.org/abs/2612.22161v1",
+  "source_url": "https://arxiv.org/pdf/2612.22161v1",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-14T12:51:29Z",
+  "updated": "2026-12-14T12:51:29Z"
+}

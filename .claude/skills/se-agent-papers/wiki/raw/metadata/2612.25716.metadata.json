@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.25716",
+  "version": "2612.25716v1",
+  "title": "PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis",
+  "authors": [
+    "Jiaxing Zhao",
+    "Hanwen Wang",
+    "Qian Zha",
+    "Yuzhen Lei",
+    "Shuangxue Liu",
+    "Hongbin Xie",
+    "Shaoteng Liu",
+    "Xuan Song"
+  ],
+  "url": "https://arxiv.org/abs/2612.25716v1",
+  "source_url": "https://arxiv.org/pdf/2612.25716v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.CL"
+  ],
+  "published": "2026-12-16T01:21:59Z",
+  "updated": "2026-12-16T01:21:59Z"
+}

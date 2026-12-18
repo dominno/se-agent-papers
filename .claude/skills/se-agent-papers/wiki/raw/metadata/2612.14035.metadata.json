@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.14035",
+  "version": "2612.14035v1",
+  "title": "Mutation Testing and Fuzzing at Scale: Growing the WebGPU Conformance Test Suite",
+  "authors": [
+    "Amber Gorzynski",
+    "Alastair F. Donaldson"
+  ],
+  "url": "https://arxiv.org/abs/2612.14035v1",
+  "source_url": "https://arxiv.org/pdf/2612.14035v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-08T22:12:06Z",
+  "updated": "2026-12-08T22:12:06Z"
+}

@@ -1,0 +1,24 @@
+{
+  "arxiv_id": "2612.21445",
+  "version": "2612.21445v1",
+  "title": "Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp",
+  "authors": [
+    "Aravindan Ilango",
+    "Miriam Pena",
+    "Iurii Chuiko",
+    "Hanlong Zheng",
+    "Mike McCall",
+    "Aparup Banerjee",
+    "Syamla Bandla"
+  ],
+  "url": "https://arxiv.org/abs/2612.21445v1",
+  "source_url": "https://arxiv.org/pdf/2612.21445v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI",
+    "cs.MA",
+    "cs.SE"
+  ],
+  "published": "2026-12-14T04:01:34Z",
+  "updated": "2026-12-14T04:01:34Z"
+}

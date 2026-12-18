@@ -1,0 +1,24 @@
+{
+  "arxiv_id": "2612.26015",
+  "version": "2612.26015v1",
+  "title": "Ask Me Anything: Towards Designing an Effective Code Chat Agent with Heterogeneous Information Sources",
+  "authors": [
+    "Hong Yi Lin",
+    "Wachiraphan Charoenwet",
+    "Patanamon Thongtanunam",
+    "Kla Tantithamthavorn",
+    "Yong Sing You",
+    "Zhiguo Yu",
+    "Minwoo Jeong",
+    "Ming Wu"
+  ],
+  "url": "https://arxiv.org/abs/2612.26015v1",
+  "source_url": "https://arxiv.org/pdf/2612.26015v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-12-16T06:58:09Z",
+  "updated": "2026-12-16T06:58:09Z"
+}

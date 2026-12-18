@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.25272",
+  "version": "2612.25272v1",
+  "title": "Talking in Code: A Systematic Review of Human-LLM Conversation in Writing and Reviewing Code",
+  "authors": [
+    "Mahyar T. Moghaddam",
+    "Torben Worm"
+  ],
+  "url": "https://arxiv.org/abs/2612.25272v1",
+  "source_url": "https://arxiv.org/pdf/2612.25272v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-15T11:02:09Z",
+  "updated": "2026-12-15T11:02:09Z"
+}

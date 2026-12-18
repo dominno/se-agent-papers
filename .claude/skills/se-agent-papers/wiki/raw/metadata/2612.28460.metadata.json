@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.28460",
+  "version": "2612.28460v1",
+  "title": "\"Fix This, Please\": The Price of Delegating Tasks to the GitHub Copilot Cloud Agent",
+  "authors": [
+    "Yagut Shakizada",
+    "Jonan Richards",
+    "Gianmario Voria",
+    "Hao Li",
+    "Youmei Fan",
+    "Mohammed Sayagh",
+    "Mairieli Wessel",
+    "Yutaro Kashiwa"
+  ],
+  "url": "https://arxiv.org/abs/2612.28460v1",
+  "source_url": "https://arxiv.org/pdf/2612.28460v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-17T11:58:00Z",
+  "updated": "2026-12-17T11:58:00Z"
+}

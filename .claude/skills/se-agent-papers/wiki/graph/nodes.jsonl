@@ -339,3 +339,86 @@
 {"id": "arxiv:2612.17115", "type": "paper", "title": "Does One Question Suffice? Single-Turn Clarification for Underspecified Code Generation"}
 {"id": "arxiv:2612.17228", "type": "paper", "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems"}
 {"id": "arxiv:2612.17282", "type": "paper", "title": "How AI Agents Refactor, and How We Perceive It"}
+{"id": "arxiv:2612.12383", "type": "paper", "title": "Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution"}
+{"id": "arxiv:2612.12580", "type": "paper", "title": "Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents"}
+{"id": "arxiv:2612.12648", "type": "paper", "title": "From LLM Reasoning to Verified Behavior: Execution-Grounded Specification Induction for Compatibility Auditing"}
+{"id": "arxiv:2612.12651", "type": "paper", "title": "Measuring the Mistakes: Evaluating Code Hallucinations in LLMs"}
+{"id": "arxiv:2612.12902", "type": "paper", "title": "When Solver Progress Outruns Selection in Self-Evolving Agents"}
+{"id": "arxiv:2612.13437", "type": "paper", "title": "AgentBlackBox: Learning Counterfactual World Models for Debugging and Repairing Language Agents"}
+{"id": "arxiv:2612.13801", "type": "paper", "title": "MiniMax Code: Harness Engineering for Agent Efficiency"}
+{"id": "arxiv:2612.13980", "type": "paper", "title": "Who Said That? Identity and Intent in Coding-Agent Handoffs"}
+{"id": "arxiv:2612.14035", "type": "paper", "title": "Mutation Testing and Fuzzing at Scale: Growing the WebGPU Conformance Test Suite"}
+{"id": "arxiv:2612.14924", "type": "paper", "title": "OpenFrogNano: Training 4B Coding Agents via Loop RL"}
+{"id": "arxiv:2612.15249", "type": "paper", "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses"}
+{"id": "arxiv:2612.15347", "type": "paper", "title": "EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator"}
+{"id": "arxiv:2612.15367", "type": "paper", "title": "CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents"}
+{"id": "arxiv:2612.16829", "type": "paper", "title": "What Makes a Good Rubric Reward? Reinforcement Learning for Coding Agents Beyond Correctness"}
+{"id": "arxiv:2612.16993", "type": "paper", "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM"}
+{"id": "arxiv:2612.17523", "type": "paper", "title": "Decide Whether to Scan, Not Which Rules: A Cost Study of Selective Static Security Analysis and LLM Selectors in CI"}
+{"id": "arxiv:2612.17685", "type": "paper", "title": "Localized Uncertainty in LLM-Generated Code: Hidden-State Signals for Hallucination Detection"}
+{"id": "arxiv:2612.18142", "type": "paper", "title": "GenByCode: Can Coding Agents Do the Job of Image Generation Models?"}
+{"id": "arxiv:2612.18255", "type": "paper", "title": "Beyond Performance: Evaluating LLM Explanations and Errors in CrowdRE Requirement Classification"}
+{"id": "arxiv:2612.18450", "type": "paper", "title": "ReachabilityBench: Diagnosing LLMs on Controlled Method-Reachability Tasks"}
+{"id": "arxiv:2612.19018", "type": "paper", "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering"}
+{"id": "arxiv:2612.19621", "type": "paper", "title": "MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale"}
+{"id": "arxiv:2612.19722", "type": "paper", "title": "Beyond Correctness: Benchmarking and Improving API-Level Efficiency in LLM-Generated Code"}
+{"id": "arxiv:2612.20146", "type": "paper", "title": "SWE-SessionSift: Sifting Real Developer Session into Software Agent Tasks"}
+{"id": "arxiv:2612.20437", "type": "paper", "title": "InfraMaint: Can Coding Agents Maintain Low-Resource AI Infrastructure?"}
+{"id": "arxiv:2612.20489", "type": "paper", "title": "SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps"}
+{"id": "arxiv:2612.20535", "type": "paper", "title": "Structured Comp-UT: Regression-Aware Compositional Unit Tests and Execution-Gated Verification for Repository-Level Software Engineering"}
+{"id": "arxiv:2612.20547", "type": "paper", "title": "WorkMem: Evolving Workspace Memory for Long-Horizon Agents"}
+{"id": "arxiv:2612.20917", "type": "paper", "title": "Raw Pointers, Refined: Agentic Verification of Unsafe Rust"}
+{"id": "arxiv:2612.21036", "type": "paper", "title": "Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation"}
+{"id": "arxiv:2612.21445", "type": "paper", "title": "Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp"}
+{"id": "arxiv:2612.21569", "type": "paper", "title": "From Tasks to Projects: Long-Horizon Software Engineering Agents"}
+{"id": "arxiv:2612.21630", "type": "paper", "title": "SWE-KERNEL-BENCH: A Live Benchmark for GPU Kernel Generation"}
+{"id": "arxiv:2612.21953", "type": "paper", "title": "Facts, Guidance, Execution: What an LLM Needs to Find Behavioral Inconsistencies in State Machine"}
+{"id": "arxiv:2612.22031", "type": "paper", "title": "Structure-Aware Uncertainty in LLM Code Generation: From Error Prediction to Agentic Routing"}
+{"id": "arxiv:2612.22161", "type": "paper", "title": "Requirements as Oracle: Agentic Exploration over Simulated Software for Acceptance Test Generation"}
+{"id": "arxiv:2612.22166", "type": "paper", "title": "A Specification-Driven Framework for AI-Assisted Legacy Software Modernization: Understand, Modernize, Validate"}
+{"id": "arxiv:2612.22220", "type": "paper", "title": "Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Long-Horizon Agents"}
+{"id": "arxiv:2612.22564", "type": "paper", "title": "4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling"}
+{"id": "arxiv:2612.22663", "type": "paper", "title": "Do We Need Specialized Prompt Optimizers Anymore? A Prompt Harness for Turning Coding Agents into Prompt Scientists"}
+{"id": "arxiv:2612.22849", "type": "paper", "title": "Auditing the Winner: An Upper Bound on What Critic Disagreement Adds Beyond the Selector on SWE-Agent Trajectories"}
+{"id": "arxiv:2612.23351", "type": "paper", "title": "Same Issues, Different Fixes: Code Quality in LLM-Generated and Human-Written Patches"}
+{"id": "arxiv:2612.23474", "type": "paper", "title": "LLM Tool Use over MCP: Tool-Level Experience and Cross-Server Interoperability in Engineering Design"}
+{"id": "arxiv:2612.23645", "type": "paper", "title": "Not Done Yet: Preserving Resource Obligations for Opaque Agent Tools"}
+{"id": "arxiv:2612.23685", "type": "paper", "title": "When Redaction Breaks Debugging: Measuring and Mitigating Diagnostic Information Loss in LLM Agent Traces"}
+{"id": "arxiv:2612.23840", "type": "paper", "title": "SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents"}
+{"id": "arxiv:2612.24182", "type": "paper", "title": "Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis"}
+{"id": "arxiv:2612.24188", "type": "paper", "title": "From Open Source to Industry: An Experience Report on Actionability Prediction for Agentic Code Reviews"}
+{"id": "arxiv:2612.24256", "type": "paper", "title": "Object-Grounded Evidence Access for LLM-Based Microservice Diagnosis"}
+{"id": "arxiv:2612.24509", "type": "paper", "title": "Explicit Context-Driven Development: From Vibe Coding to Verifiable Workflows in AI-Augmented Software Engineering"}
+{"id": "arxiv:2612.25069", "type": "paper", "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses"}
+{"id": "arxiv:2612.25263", "type": "paper", "title": "Think harder, not hotter? Temperature and reasoning effort in LLM unit test generation"}
+{"id": "arxiv:2612.25264", "type": "paper", "title": "Waking a Harness-Invoked Agent: A Blocking Receive in a Child Process and the Token Cost of Polling Instead"}
+{"id": "arxiv:2612.25272", "type": "paper", "title": "Talking in Code: A Systematic Review of Human-LLM Conversation in Writing and Reviewing Code"}
+{"id": "arxiv:2612.25276", "type": "paper", "title": "Red-Teaming the Grader: Mutation-Validated Constraint Checking for Tool-Agent Benchmarks"}
+{"id": "arxiv:2612.25364", "type": "paper", "title": "Testing Agent Updates Against Saved Checkpoints: Detecting and Repairing Misassigned Results"}
+{"id": "arxiv:2612.25663", "type": "paper", "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses"}
+{"id": "arxiv:2612.25716", "type": "paper", "title": "PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis"}
+{"id": "arxiv:2612.25847", "type": "paper", "title": "3DSceneBench: Can Coding Agents Build Functional and Versatile 3D Worlds?"}
+{"id": "arxiv:2612.25996", "type": "paper", "title": "Software Engineering 3.0: A Specification-Driven Agentic Engineering Paradigm"}
+{"id": "arxiv:2612.26013", "type": "paper", "title": "ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems"}
+{"id": "arxiv:2612.26015", "type": "paper", "title": "Ask Me Anything: Towards Designing an Effective Code Chat Agent with Heterogeneous Information Sources"}
+{"id": "arxiv:2612.26419", "type": "paper", "title": "Agent-written tapeless adjoints: a rule-constrained writer-reviewer procedure for hand-style reverse-mode automatic differentiation in C++ and CUDA"}
+{"id": "arxiv:2612.26678", "type": "paper", "title": "SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?"}
+{"id": "arxiv:2612.26709", "type": "paper", "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World"}
+{"id": "arxiv:2612.26814", "type": "paper", "title": "Ask2Solve: Teaching Coding Agents to Ask in Multi-Turn Conversations"}
+{"id": "arxiv:2612.26833", "type": "paper", "title": "When Skill Libraries Help Coding Agents: Lessons for Practice"}
+{"id": "arxiv:2612.27552", "type": "paper", "title": "acumen: optimizing package-specific agentic skills"}
+{"id": "arxiv:2612.27703", "type": "paper", "title": "Harness engineering as a capacity substitute for small language models on commodity hardware"}
+{"id": "arxiv:2612.27705", "type": "paper", "title": "From Heterogeneous Agents to Production Workflows: Designing and Deploying AGENTBOX"}
+{"id": "arxiv:2612.27806", "type": "paper", "title": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems"}
+{"id": "arxiv:2612.27948", "type": "paper", "title": "Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework for Compliance, Transfer, and Judge Reliability"}
+{"id": "arxiv:2612.28293", "type": "paper", "title": "GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements"}
+{"id": "arxiv:2612.28460", "type": "paper", "title": "\"Fix This, Please\": The Price of Delegating Tasks to the GitHub Copilot Cloud Agent"}
+{"id": "arxiv:2612.28472", "type": "paper", "title": "Assayer: A Self-Applicable Graph Format for Evolving Multi-Agent Systems"}
+{"id": "arxiv:2612.28833", "type": "paper", "title": "SkillZip Pro Max: Bridging the Last Gap from Skill Compression to Real Billing Cost Savings for Self-Evolving Agents"}
+{"id": "arxiv:2612.28863", "type": "paper", "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents"}
+{"id": "arxiv:2612.28888", "type": "paper", "title": "History-Aware and Scope-Constrained Skill Evolution for Coding Agents"}
+{"id": "arxiv:2612.29124", "type": "paper", "title": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents"}
+{"id": "arxiv:2612.29125", "type": "paper", "title": "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels"}
+{"id": "arxiv:2612.29296", "type": "paper", "title": "Executable contracts and version selection govern capability retention in artificial intelligence agents"}
+{"id": "arxiv:2612.29338", "type": "paper", "title": "The BESSER method: a Low-Code Workflow for Reliable Agentic Development"}
+{"id": "arxiv:2612.29384", "type": "paper", "title": "Self-Induced Livelock in LLM Agent Harnesses"}

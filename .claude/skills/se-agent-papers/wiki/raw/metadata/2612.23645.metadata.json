@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.23645",
+  "version": "2612.23645v1",
+  "title": "Not Done Yet: Preserving Resource Obligations for Opaque Agent Tools",
+  "authors": [
+    "Yingzhe Tong",
+    "Weifei Zang",
+    "Weilai Guo",
+    "Jiyuan Li",
+    "Mingrui Li",
+    "Chang Liu",
+    "Songhui Guo"
+  ],
+  "url": "https://arxiv.org/abs/2612.23645v1",
+  "source_url": "https://arxiv.org/pdf/2612.23645v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "published": "2026-12-15T03:15:37Z",
+  "updated": "2026-12-15T03:15:37Z"
+}

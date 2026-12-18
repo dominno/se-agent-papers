@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.25264",
+  "version": "2612.25264v1",
+  "title": "Waking a Harness-Invoked Agent: A Blocking Receive in a Child Process and the Token Cost of Polling Instead",
+  "authors": [
+    "Vasili Gavrilov"
+  ],
+  "url": "https://arxiv.org/abs/2612.25264v1",
+  "source_url": "https://arxiv.org/pdf/2612.25264v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.DC"
+  ],
+  "published": "2026-12-15T00:22:33Z",
+  "updated": "2026-12-15T00:22:33Z"
+}

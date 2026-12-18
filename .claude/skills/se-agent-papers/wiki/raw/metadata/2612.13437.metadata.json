@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.13437",
+  "version": "2612.13437v1",
+  "title": "AgentBlackBox: Learning Counterfactual World Models for Debugging and Repairing Language Agents",
+  "authors": [
+    "Guoshenghui Zhao",
+    "Jinting Liu",
+    "Tan Yu",
+    "Weijie Zhao"
+  ],
+  "url": "https://arxiv.org/abs/2612.13437v1",
+  "source_url": "https://arxiv.org/pdf/2612.13437v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.CL"
+  ],
+  "published": "2026-12-08T16:09:03Z",
+  "updated": "2026-12-08T16:09:03Z"
+}

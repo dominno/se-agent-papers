@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.28863",
+  "version": "2612.28863v1",
+  "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+  "authors": [
+    "Hengjie Zhu",
+    "Yongxin Wang",
+    "Dayan Wu",
+    "Jingxuan Yu",
+    "Sijia Yao",
+    "Siyuan Liu",
+    "Peng Fu",
+    "Zheng Lin",
+    "Weiping Wang",
+    "Ruqian Shi",
+    "Sicheng Zhou",
+    "Zhiyong Cao"
+  ],
+  "url": "https://arxiv.org/abs/2612.28863v1",
+  "source_url": "https://arxiv.org/pdf/2612.28863v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.SE"
+  ],
+  "published": "2026-12-17T14:59:46Z",
+  "updated": "2026-12-17T14:59:46Z"
+}

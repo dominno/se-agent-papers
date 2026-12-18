@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.21630",
+  "version": "2612.21630v1",
+  "title": "SWE-KERNEL-BENCH: A Live Benchmark for GPU Kernel Generation",
+  "authors": [
+    "Matan Orbach",
+    "Yoav Kantor",
+    "Ariel Gera",
+    "Assaf Toledo"
+  ],
+  "url": "https://arxiv.org/abs/2612.21630v1",
+  "source_url": "https://arxiv.org/pdf/2612.21630v1",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.DC"
+  ],
+  "published": "2026-12-14T07:06:54Z",
+  "updated": "2026-12-14T07:06:54Z"
+}

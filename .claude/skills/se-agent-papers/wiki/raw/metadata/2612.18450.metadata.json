@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.18450",
+  "version": "2612.18450v1",
+  "title": "ReachabilityBench: Diagnosing LLMs on Controlled Method-Reachability Tasks",
+  "authors": [
+    "Nolan Bizon",
+    "Romain Robbes",
+    "Thomas Degueule"
+  ],
+  "url": "https://arxiv.org/abs/2612.18450v1",
+  "source_url": "https://arxiv.org/pdf/2612.18450v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI",
+    "cs.SE"
+  ],
+  "published": "2026-12-11T12:49:53Z",
+  "updated": "2026-12-11T12:49:53Z"
+}

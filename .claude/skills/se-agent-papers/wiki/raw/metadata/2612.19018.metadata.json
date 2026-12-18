@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.19018",
+  "version": "2612.19018v1",
+  "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+  "authors": [
+    "João Viterbo Vieira",
+    "José P. Carvalho",
+    "A. Pedro Aguiar"
+  ],
+  "url": "https://arxiv.org/abs/2612.19018v1",
+  "source_url": "https://arxiv.org/pdf/2612.19018v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI",
+    "cs.LG"
+  ],
+  "published": "2026-12-11T18:56:09Z",
+  "updated": "2026-12-11T18:56:09Z"
+}

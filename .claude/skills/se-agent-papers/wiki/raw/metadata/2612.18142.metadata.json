@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.18142",
+  "version": "2612.18142v1",
+  "title": "GenByCode: Can Coding Agents Do the Job of Image Generation Models?",
+  "authors": [
+    "Tianqi You",
+    "Yueyang Ding",
+    "Hongmin Zhan",
+    "Qiang Zhang",
+    "Lifeng Chen",
+    "Sen Tao",
+    "Jiawei Liu",
+    "Zheng-Jun Zha"
+  ],
+  "url": "https://arxiv.org/abs/2612.18142v1",
+  "source_url": "https://arxiv.org/pdf/2612.18142v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI"
+  ],
+  "published": "2026-12-11T08:22:32Z",
+  "updated": "2026-12-11T08:22:32Z"
+}

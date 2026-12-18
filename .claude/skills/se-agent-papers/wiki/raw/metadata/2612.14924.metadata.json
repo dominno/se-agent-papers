@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.14924",
+  "version": "2612.14924v1",
+  "title": "OpenFrogNano: Training 4B Coding Agents via Loop RL",
+  "authors": [
+    "Shuhuai Zhang",
+    "Jeremy Song",
+    "Miles Mi"
+  ],
+  "url": "https://arxiv.org/abs/2612.14924v1",
+  "source_url": "https://arxiv.org/pdf/2612.14924v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.LG"
+  ],
+  "published": "2026-12-09T12:58:55Z",
+  "updated": "2026-12-09T12:58:55Z"
+}

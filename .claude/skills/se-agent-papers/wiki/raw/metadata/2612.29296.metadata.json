@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.29296",
+  "version": "2612.29296v1",
+  "title": "Executable contracts and version selection govern capability retention in artificial intelligence agents",
+  "authors": [
+    "Tianyi Yu",
+    "Lilin Wang"
+  ],
+  "url": "https://arxiv.org/abs/2612.29296v1",
+  "source_url": "https://arxiv.org/pdf/2612.29296v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.RO",
+    "cs.SE"
+  ],
+  "published": "2026-12-17T18:11:38Z",
+  "updated": "2026-12-17T18:11:38Z"
+}
