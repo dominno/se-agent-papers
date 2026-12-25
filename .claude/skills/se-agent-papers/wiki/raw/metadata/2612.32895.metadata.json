@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.32895",
+  "version": "2612.32895v1",
+  "title": "Traceback to the Future: What Logs Add to LLM-Based Root-Cause Localization",
+  "authors": [
+    "Yuvraj Sehgal",
+    "Sneh Patel",
+    "Mahsa Panahandeh",
+    "Naser Ezzati-Jivan"
+  ],
+  "url": "https://arxiv.org/abs/2612.32895v1",
+  "source_url": "https://arxiv.org/pdf/2612.32895v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "published": "2026-12-20T05:48:03Z",
+  "updated": "2026-12-20T05:48:03Z"
+}

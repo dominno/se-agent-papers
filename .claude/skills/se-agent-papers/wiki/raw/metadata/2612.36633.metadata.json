@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.36633",
+  "version": "2612.36633v1",
+  "title": "Discovering Recurring Tasks in Language Model Agent Logs by Clustering Execution Traces",
+  "authors": [
+    "Jorge García-Carrasco",
+    "Alejandro Maté",
+    "Juan Trujillo"
+  ],
+  "url": "https://arxiv.org/abs/2612.36633v1",
+  "source_url": "https://arxiv.org/pdf/2612.36633v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.LG"
+  ],
+  "published": "2026-12-22T09:31:29Z",
+  "updated": "2026-12-22T09:31:29Z"
+}

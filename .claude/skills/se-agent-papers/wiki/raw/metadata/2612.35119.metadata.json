@@ -1,0 +1,24 @@
+{
+  "arxiv_id": "2612.35119",
+  "version": "2612.35119v1",
+  "title": "Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers",
+  "authors": [
+    "Henry R. Ehrenberg",
+    "Vincent Sunn Chen",
+    "Austin W. Hanjie",
+    "Gabriel Orlanski",
+    "Devjeet Raj Roy",
+    "Frederic Sala",
+    "Karthik R. Narasimhan"
+  ],
+  "url": "https://arxiv.org/abs/2612.35119v1",
+  "source_url": "https://arxiv.org/pdf/2612.35119v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "published": "2026-12-21T16:21:22Z",
+  "updated": "2026-12-21T16:21:22Z"
+}

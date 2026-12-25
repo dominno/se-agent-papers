@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.35219",
+  "version": "2612.35219v1",
+  "title": "Testing the Test Oracles of Enterprise Agents: An Execution-Grounded Audit of EnterpriseOps-Gym",
+  "authors": [
+    "Jhih-ci Chao",
+    "Win Moe",
+    "Aung San Khaing"
+  ],
+  "url": "https://arxiv.org/abs/2612.35219v1",
+  "source_url": "https://arxiv.org/pdf/2612.35219v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI",
+    "cs.SE"
+  ],
+  "published": "2026-12-21T16:59:39Z",
+  "updated": "2026-12-21T16:59:39Z"
+}

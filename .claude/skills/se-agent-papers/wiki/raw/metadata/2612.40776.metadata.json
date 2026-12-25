@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.40776",
+  "version": "2612.40776v1",
+  "title": "The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect",
+  "authors": [
+    "Rinaldo Festa",
+    "Giovanni Cugliari"
+  ],
+  "url": "https://arxiv.org/abs/2612.40776v1",
+  "source_url": "https://arxiv.org/pdf/2612.40776v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI",
+    "cs.CL"
+  ],
+  "published": "2026-12-22T11:43:59Z",
+  "updated": "2026-12-22T11:43:59Z"
+}

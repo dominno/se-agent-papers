@@ -1,0 +1,23 @@
+---
+type: "source"
+title: "AERA: Agent-Based Evaluation of Reference Architectures and Blueprints"
+created: "2026-12-25"
+arxiv_id: "2612.34289"
+url: "https://arxiv.org/abs/2612.34289v1"
+review_status: "catalog_import_only"
+full_text_reviewed: false
+tags: []
+source_path: "raw/papers/2612.34289.md"
+sources: ["https://arxiv.org/abs/2612.34289v1"]
+ingested: "2026-12-25"
+---
+
+# AERA: Agent-Based Evaluation of Reference Architectures and Blueprints
+
+[2612.34289v1](https://arxiv.org/abs/2612.34289v1) · [PDF](https://arxiv.org/pdf/2612.34289v1)
+
+**Authors.** Nicolas Weeger, Pradip Kachhadiya, Jóakim von Kistowski, Annika Stiehl, Stefan Geißelsöder
+
+**Review status.** `catalog_import_only`. Methods, results and limitations await review.
+
+[Recorded license](http://arxiv.org/licenses/nonexclusive-distrib/1.0/) · [Source metadata](../raw/metadata/2612.34289.metadata.json)

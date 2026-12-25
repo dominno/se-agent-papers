@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2612.22073",
+  "version": "2612.22073v2",
+  "title": "AgentMerge: Topology-Agnostic Role Merging for Token-Efficient LLM-based Multi-Agent Systems",
+  "authors": [
+    "Donghwa Kang",
+    "Mingyu Jun",
+    "Doohyun Kim",
+    "Hyeongboo Baek",
+    "Brent ByungHoon Kang"
+  ],
+  "url": "https://arxiv.org/abs/2612.22073v2",
+  "source_url": "https://arxiv.org/pdf/2612.22073v2",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "categories": [
+    "cs.AI"
+  ],
+  "published": "2026-12-14T12:00:43Z",
+  "updated": "2026-12-23T07:45:33Z"
+}

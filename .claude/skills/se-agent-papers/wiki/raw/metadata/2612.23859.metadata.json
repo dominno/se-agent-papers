@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.23859",
+  "version": "2612.23859v2",
+  "title": "Hinge: Learning Efficient Long-Horizon Software Agents from Compaction Boundaries",
+  "authors": [
+    "Chenghao Sun",
+    "Yingcheng Shi",
+    "Yongbin Li",
+    "Xinmin Liu",
+    "Yihong Dong",
+    "Jibao Xie",
+    "Xander Xu",
+    "Hu Wei",
+    "Shiwen Ni",
+    "Min Yang",
+    "Yu Ding"
+  ],
+  "url": "https://arxiv.org/abs/2612.23859v2",
+  "source_url": "https://arxiv.org/pdf/2612.23859v2",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI"
+  ],
+  "published": "2026-12-15T06:45:39Z",
+  "updated": "2026-12-16T09:39:48Z"
+}

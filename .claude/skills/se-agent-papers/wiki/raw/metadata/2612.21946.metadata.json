@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.21946",
+  "version": "2612.21946v1",
+  "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+  "authors": [
+    "Yifei Li",
+    "Zhehao Yin",
+    "Jie Yan",
+    "Zhensu Sun"
+  ],
+  "url": "https://arxiv.org/abs/2612.21946v1",
+  "source_url": "https://arxiv.org/pdf/2612.21946v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.SE"
+  ],
+  "published": "2026-12-14T10:40:25Z",
+  "updated": "2026-12-14T10:40:25Z"
+}

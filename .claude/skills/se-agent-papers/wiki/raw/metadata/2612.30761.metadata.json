@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2612.30761",
+  "version": "2612.30761v1",
+  "title": "Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence",
+  "authors": [
+    "Yihong Tang",
+    "Guilong Li",
+    "Chunwei Yang",
+    "Fengjie Liang",
+    "Junlin He",
+    "Ao Qu",
+    "Weipeng Deng",
+    "Dingyi Zhuang",
+    "Zihan Wang",
+    "Chuanyang Jin",
+    "Haolun Wu",
+    "Tong Nie",
+    "Sicong Jiang",
+    "Yu Tang",
+    "Bang Liu",
+    "Lijun Sun",
+    "Issam H. Laradji",
+    "Spandana Gella"
+  ],
+  "url": "https://arxiv.org/abs/2612.30761v1",
+  "source_url": "https://arxiv.org/pdf/2612.30761v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI",
+    "cs.MA"
+  ],
+  "published": "2026-12-18T13:38:44Z",
+  "updated": "2026-12-18T13:38:44Z"
+}

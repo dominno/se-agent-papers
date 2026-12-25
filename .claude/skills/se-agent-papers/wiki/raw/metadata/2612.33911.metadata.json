@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2612.33911",
+  "version": "2612.33911v1",
+  "title": "KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses",
+  "authors": [
+    "Yaroslav Kharkov",
+    "Ferhat Erata",
+    "Behrooz Omidvar-Tehrani",
+    "Rajdeep Mukherjee"
+  ],
+  "url": "https://arxiv.org/abs/2612.33911v1",
+  "source_url": "https://arxiv.org/pdf/2612.33911v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.SE"
+  ],
+  "published": "2026-12-21T03:16:27Z",
+  "updated": "2026-12-21T03:16:27Z"
+}

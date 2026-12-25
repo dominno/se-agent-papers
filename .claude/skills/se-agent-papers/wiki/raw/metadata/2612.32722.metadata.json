@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.32722",
+  "version": "2612.32722v1",
+  "title": "When Visible Rules Fail: Rule Violations and Safeguards in Self-Evolving Agents",
+  "authors": [
+    "Binghang Lu",
+    "Lang Cao",
+    "Zheyuan Deng",
+    "YaTian Lai",
+    "Yuan Tian",
+    "Bing Hu",
+    "Yige Sun",
+    "Kean Tian",
+    "Junming Liu",
+    "Wanqi Feng",
+    "Yikun Bai",
+    "Changhong Mou",
+    "Guang Lin"
+  ],
+  "url": "https://arxiv.org/abs/2612.32722v1",
+  "source_url": "https://arxiv.org/pdf/2612.32722v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI"
+  ],
+  "published": "2026-12-20T01:48:55Z",
+  "updated": "2026-12-20T01:48:55Z"
+}

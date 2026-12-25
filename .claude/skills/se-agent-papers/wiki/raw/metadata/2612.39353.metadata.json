@@ -1,0 +1,24 @@
+{
+  "arxiv_id": "2612.39353",
+  "version": "2612.39353v1",
+  "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+  "authors": [
+    "Guanxu Chen",
+    "Qihao Lin",
+    "Jingyi Yang",
+    "Xiaoya Lu",
+    "Xuhao Hu",
+    "Bo Zhang",
+    "Xia Hu",
+    "Zhuan Shi",
+    "Jing Shao"
+  ],
+  "url": "https://arxiv.org/abs/2612.39353v1",
+  "source_url": "https://arxiv.org/pdf/2612.39353v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI"
+  ],
+  "published": "2026-12-23T15:31:58Z",
+  "updated": "2026-12-23T15:31:58Z"
+}

@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.37066",
+  "version": "2612.37066v1",
+  "title": "Code Review Comment Smells: Bridging Context-Aware LLM Classification and Practitioner Perspectives",
+  "authors": [
+    "Şükrü Eren Gökırmak",
+    "Semih Çağlar",
+    "Eray Tüzün"
+  ],
+  "url": "https://arxiv.org/abs/2612.37066v1",
+  "source_url": "https://arxiv.org/pdf/2612.37066v1",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-22T13:46:23Z",
+  "updated": "2026-12-22T13:46:23Z"
+}

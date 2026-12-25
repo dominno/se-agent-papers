@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.34761",
+  "version": "2612.34761v1",
+  "title": "RAVEN: Repository-Aware Code Review via Context Navigation and Reusable Review Knowledge",
+  "authors": [
+    "Shuochuan Li",
+    "Dong Wang",
+    "Patanamon Thongtanunam",
+    "Zan Wang",
+    "Wentao Zou",
+    "Pengnian Qi",
+    "Guangtai Liang",
+    "Junjie Chen"
+  ],
+  "url": "https://arxiv.org/abs/2612.34761v1",
+  "source_url": "https://arxiv.org/pdf/2612.34761v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-21T13:26:17Z",
+  "updated": "2026-12-21T13:26:17Z"
+}

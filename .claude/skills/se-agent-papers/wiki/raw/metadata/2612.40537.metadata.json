@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.40537",
+  "version": "2612.40537v1",
+  "title": "Spec Decay in OpenSpec: An Empirical Study of Spec-Code Contradictions",
+  "authors": [
+    "Samra Mehboob",
+    "Yannic Noller"
+  ],
+  "url": "https://arxiv.org/abs/2612.40537v1",
+  "source_url": "https://arxiv.org/pdf/2612.40537v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-24T07:59:50Z",
+  "updated": "2026-12-24T07:59:50Z"
+}

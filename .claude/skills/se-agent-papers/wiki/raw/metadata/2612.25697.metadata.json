@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.25697",
+  "version": "2612.25697v1",
+  "title": "Claimed Fixed, Merged, but Verified? The Verification Gap in Security Review of Agent-Authored Pull Requests",
+  "authors": [
+    "Niruthiha Selvanayagam",
+    "Cedric Lam"
+  ],
+  "url": "https://arxiv.org/abs/2612.25697v1",
+  "source_url": "https://arxiv.org/pdf/2612.25697v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "published": "2026-12-16T00:45:43Z",
+  "updated": "2026-12-16T00:45:43Z"
+}

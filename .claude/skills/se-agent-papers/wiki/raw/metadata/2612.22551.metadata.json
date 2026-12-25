@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.22551",
+  "version": "2612.22551v1",
+  "title": "Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark",
+  "authors": [
+    "Anton Sokolov"
+  ],
+  "url": "https://arxiv.org/abs/2612.22551v1",
+  "source_url": "https://arxiv.org/pdf/2612.22551v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "published": "2026-12-14T15:51:59Z",
+  "updated": "2026-12-14T15:51:59Z"
+}

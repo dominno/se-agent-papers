@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.24958",
+  "version": "2612.24958v1",
+  "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
+  "authors": [
+    "Yanjing Yang",
+    "Lyuye Zhang",
+    "Shi Yan",
+    "Wenbo Guo",
+    "Bohan Liu",
+    "Chenxing Zhong",
+    "Yang Liu",
+    "He Zhang"
+  ],
+  "url": "https://arxiv.org/abs/2612.24958v1",
+  "source_url": "https://arxiv.org/pdf/2612.24958v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI"
+  ],
+  "published": "2026-12-15T17:38:39Z",
+  "updated": "2026-12-15T17:38:39Z"
+}

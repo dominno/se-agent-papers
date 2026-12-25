@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.35537",
+  "version": "2612.35537v1",
+  "title": "Prometheon: LLM-Driven Application Generation under Logic-Based Methodological Governance with Verifiable Artifact Chains",
+  "authors": [
+    "Mirko Čubrilo"
+  ],
+  "url": "https://arxiv.org/abs/2612.35537v1",
+  "source_url": "https://arxiv.org/pdf/2612.35537v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.LO"
+  ],
+  "published": "2026-12-20T23:43:39Z",
+  "updated": "2026-12-20T23:43:39Z"
+}

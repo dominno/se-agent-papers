@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2612.35716",
+  "version": "2612.35716v1",
+  "title": "Anchor: Automated Generation of Specification and Proof for System Verification",
+  "authors": [
+    "Haoran Ding",
+    "Zhaoguo Wang",
+    "Martin Rinard"
+  ],
+  "url": "https://arxiv.org/abs/2612.35716v1",
+  "source_url": "https://arxiv.org/pdf/2612.35716v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.LO"
+  ],
+  "published": "2026-12-21T19:29:54Z",
+  "updated": "2026-12-21T19:29:54Z"
+}

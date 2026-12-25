@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.31822",
+  "version": "2612.31822v1",
+  "title": "Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement",
+  "authors": [
+    "Xinyi Liu",
+    "Yutong Hu",
+    "Yingchuan Zhang",
+    "Huimin Cheng",
+    "Haoran Lu",
+    "Tao Wang",
+    "Wenxuan Zhong",
+    "Ping Ma"
+  ],
+  "url": "https://arxiv.org/abs/2612.31822v1",
+  "source_url": "https://arxiv.org/pdf/2612.31822v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "stat.ML"
+  ],
+  "published": "2026-12-19T01:26:16Z",
+  "updated": "2026-12-19T01:26:16Z"
+}

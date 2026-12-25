@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.30583",
+  "version": "2612.30583v1",
+  "title": "DeeperSWE: Same Repository, Deeper Tasks for Coding Agents",
+  "authors": [
+    "Sicong Li",
+    "Zhaoyang Zhu",
+    "Zihan Liao",
+    "Luyao Ma",
+    "Zhihua Zhang",
+    "Lei Liu",
+    "Yue Shen",
+    "Jian Wang",
+    "Jinjie Gu"
+  ],
+  "url": "https://arxiv.org/abs/2612.30583v1",
+  "source_url": "https://arxiv.org/pdf/2612.30583v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.SE"
+  ],
+  "published": "2026-12-18T12:01:28Z",
+  "updated": "2026-12-18T12:01:28Z"
+}

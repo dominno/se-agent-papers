@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.33162",
+  "version": "2612.33162v1",
+  "title": "VeriBRT: Plan-Guided, Evidence-Based Automated Bug Reproduction",
+  "authors": [
+    "Yeheng Chen",
+    "Runguo Li",
+    "Yuling Shi",
+    "Zimu Wang",
+    "Xiaodong Gu",
+    "Yanfu Yan"
+  ],
+  "url": "https://arxiv.org/abs/2612.33162v1",
+  "source_url": "https://arxiv.org/pdf/2612.33162v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-20T11:37:09Z",
+  "updated": "2026-12-20T11:37:09Z"
+}

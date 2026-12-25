@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.38115",
+  "version": "2612.38115v1",
+  "title": "SkillSpector: A Pre-Publication Security Control for Agent Skills",
+  "authors": [
+    "Nir Paz",
+    "Keshav Pradeep",
+    "Narendran Raghavan",
+    "Ashley Nikirk",
+    "Yashraj Basavaraj Patil",
+    "Mohit Gupta"
+  ],
+  "url": "https://arxiv.org/abs/2612.38115v1",
+  "source_url": "https://arxiv.org/pdf/2612.38115v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.SE"
+  ],
+  "published": "2026-12-23T01:04:20Z",
+  "updated": "2026-12-23T01:04:20Z"
+}

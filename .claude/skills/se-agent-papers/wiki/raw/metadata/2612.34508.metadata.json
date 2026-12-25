@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2612.34508",
+  "version": "2612.34508v1",
+  "title": "Who Guards the Gatekeepers? Human Oversight in Open-Source Development with AI Coding Agents",
+  "authors": [
+    "Weixing Zhang",
+    "Bowen Jiang",
+    "Xiaoliang Zhang",
+    "Sirui Liu",
+    "Tianhai Liu",
+    "Jialong Li",
+    "Anne Koziolek"
+  ],
+  "url": "https://arxiv.org/abs/2612.34508v1",
+  "source_url": "https://arxiv.org/pdf/2612.34508v1",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-21T10:52:52Z",
+  "updated": "2026-12-21T10:52:52Z"
+}

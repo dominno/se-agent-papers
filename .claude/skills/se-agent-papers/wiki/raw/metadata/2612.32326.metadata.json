@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.32326",
+  "version": "2612.32326v1",
+  "title": "MiaodaBench: Benchmarking End-to-End Application Construction",
+  "authors": [
+    "Daxiang Dong",
+    "Haoran Wang",
+    "Chunhua Luo",
+    "Haifeng Zhang",
+    "Yuxuan Li",
+    "Hengshan Liu",
+    "Xiao Su",
+    "Wenyu Zhang",
+    "Lun Tian",
+    "Mingyang Dai",
+    "Longwei Li",
+    "Cheng Ju",
+    "Wei Tang",
+    "Guqi Peng",
+    "Guangxiang Zhu",
+    "Jianmin Wu"
+  ],
+  "url": "https://arxiv.org/abs/2612.32326v1",
+  "source_url": "https://arxiv.org/pdf/2612.32326v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI"
+  ],
+  "published": "2026-12-19T15:49:24Z",
+  "updated": "2026-12-19T15:49:24Z"
+}

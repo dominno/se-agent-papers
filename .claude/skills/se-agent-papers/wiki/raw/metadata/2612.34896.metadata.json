@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.34896",
+  "version": "2612.34896v1",
+  "title": "What Are They Doing?! A Commit-Level Study of Hyperactive AI-Augmented Developers on GitHub",
+  "authors": [
+    "Fabian Meerkötter",
+    "Ragnar Mogk",
+    "Georges Aaron Randrianaina",
+    "Larissa Schmid",
+    "Thomas Degueule",
+    "Amir Molzam Sharifloo",
+    "Shane McIntosh",
+    "Mira Mezini",
+    "Romain Robbes",
+    "Martin Monperrus"
+  ],
+  "url": "https://arxiv.org/abs/2612.34896v1",
+  "source_url": "https://arxiv.org/pdf/2612.34896v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-21T14:30:40Z",
+  "updated": "2026-12-21T14:30:40Z"
+}

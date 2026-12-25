@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.26329",
+  "version": "2612.26329v1",
+  "title": "STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning",
+  "authors": [
+    "Anxin Tian",
+    "Xing Li",
+    "Yiming Li",
+    "Jiannan Wu",
+    "Ruiyuan Gao",
+    "Lewei Yao",
+    "Lanqing Hong",
+    "Weizhe Lin",
+    "Mingxuan Yuan",
+    "Yaoyuan Wang"
+  ],
+  "url": "https://arxiv.org/abs/2612.26329v1",
+  "source_url": "https://arxiv.org/pdf/2612.26329v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.LG",
+    "cs.CL"
+  ],
+  "published": "2026-12-16T10:43:35Z",
+  "updated": "2026-12-16T10:43:35Z"
+}

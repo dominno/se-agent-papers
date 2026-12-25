@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.32082",
+  "version": "2612.32082v1",
+  "title": "Learning to Evolve: Skill-Policy Co-Evolution for Self-Evolving Agents",
+  "authors": [
+    "Xingyuan Hua",
+    "Sheng Yue",
+    "Yuyao Wang",
+    "Ju Ren"
+  ],
+  "url": "https://arxiv.org/abs/2612.32082v1",
+  "source_url": "https://arxiv.org/pdf/2612.32082v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.LG"
+  ],
+  "published": "2026-12-19T10:58:23Z",
+  "updated": "2026-12-19T10:58:23Z"
+}

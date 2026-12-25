@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.33864",
+  "version": "2612.33864v1",
+  "title": "S1Skills: Selecting Agent Skills with LLM-Judge Accuracy at Retrieval Speed",
+  "authors": [
+    "Lang Lin",
+    "Yang Zhao",
+    "Xinyang Liu",
+    "Chengzhong Wang",
+    "Tianyu Chen",
+    "Mingyuan Zhou"
+  ],
+  "url": "https://arxiv.org/abs/2612.33864v1",
+  "source_url": "https://arxiv.org/pdf/2612.33864v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.IR"
+  ],
+  "published": "2026-12-21T02:33:17Z",
+  "updated": "2026-12-21T02:33:17Z"
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2612.29132",
+  "version": "2612.29132v2",
+  "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+  "authors": [
+    "Yilong Xu",
+    "Zilin Wang",
+    "Hangyu Ran",
+    "Shuangjie Fan",
+    "Zhuang Yu",
+    "Minrui Xu",
+    "Jiaqi Yuan",
+    "Haochen Tan",
+    "Zhong-Zhi Li",
+    "Chang Shu",
+    "Zihao Zhou",
+    "Xiao Liang",
+    "Shiyu Ni",
+    "Jingzhe Zhu",
+    "Shijie Zhang",
+    "Qingqing Sun",
+    "Yinhong Liu",
+    "Zhijiang Guo"
+  ],
+  "url": "https://arxiv.org/abs/2612.29132v2",
+  "source_url": "https://arxiv.org/pdf/2612.29132v2",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.CL"
+  ],
+  "published": "2026-12-17T16:56:37Z",
+  "updated": "2026-12-19T07:14:16Z"
+}

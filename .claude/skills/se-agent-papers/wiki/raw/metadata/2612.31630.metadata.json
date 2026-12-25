@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.31630",
+  "version": "2612.31630v1",
+  "title": "Mitigating Non-Determinism in LLM-Based Judges through Ensembling",
+  "authors": [
+    "Aayush Garg",
+    "Jordi Cabot",
+    "Renzo Degiovanni"
+  ],
+  "url": "https://arxiv.org/abs/2612.31630v1",
+  "source_url": "https://arxiv.org/pdf/2612.31630v1",
+  "license_url": "http://creativecommons.org/licenses/by-sa/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-18T20:41:12Z",
+  "updated": "2026-12-18T20:41:12Z"
+}

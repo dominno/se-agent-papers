@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.27214",
+  "version": "2612.27214v2",
+  "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+  "authors": [
+    "Mantas Mazeika",
+    "Addison J. Wu",
+    "Richard Ren",
+    "Matei Anghel",
+    "Zhengyang Shan",
+    "Kaijian Zou",
+    "Jaehyuk J. Lim",
+    "Long Phan",
+    "Dan Hendrycks"
+  ],
+  "url": "https://arxiv.org/abs/2612.27214v2",
+  "source_url": "https://arxiv.org/pdf/2612.27214v2",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL",
+    "cs.CY"
+  ],
+  "published": "2026-12-16T18:58:06Z",
+  "updated": "2026-12-17T20:34:29Z"
+}

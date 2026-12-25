@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "2612.33596",
+  "version": "2612.33596v1",
+  "title": "The Reliability of Test-Execution Feedback from LLM-Generated Tests in Code Refinement",
+  "authors": [
+    "Zhenjiang Zhao"
+  ],
+  "url": "https://arxiv.org/abs/2612.33596v1",
+  "source_url": "https://arxiv.org/pdf/2612.33596v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-20T19:44:58Z",
+  "updated": "2026-12-20T19:44:58Z"
+}

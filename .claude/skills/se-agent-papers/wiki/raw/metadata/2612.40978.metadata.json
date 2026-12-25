@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.40978",
+  "version": "2612.40978v1",
+  "title": "CPE: Certified Partial Execution for Consensus-Based Program Selection",
+  "authors": [
+    "Pengwei Xing"
+  ],
+  "url": "https://arxiv.org/abs/2612.40978v1",
+  "source_url": "https://arxiv.org/pdf/2612.40978v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.LG"
+  ],
+  "published": "2026-12-24T13:39:09Z",
+  "updated": "2026-12-24T13:39:09Z"
+}

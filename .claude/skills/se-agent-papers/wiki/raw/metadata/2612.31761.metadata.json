@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.31761",
+  "version": "2612.31761v1",
+  "title": "Browser-Based Evaluation Can Overstate Gains in Web App Generation",
+  "authors": [
+    "Shrey Shah",
+    "Justin Wagle"
+  ],
+  "url": "https://arxiv.org/abs/2612.31761v1",
+  "source_url": "https://arxiv.org/pdf/2612.31761v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.SE"
+  ],
+  "published": "2026-12-18T23:51:55Z",
+  "updated": "2026-12-18T23:51:55Z"
+}

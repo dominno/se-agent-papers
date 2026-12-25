@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2612.32710",
+  "version": "2612.32710v1",
+  "title": "An Anatomy of Agent-Specific Bugs in LLM-Based Multi-Agent Systems",
+  "authors": [
+    "Daniel Liu",
+    "Krishna Upadhyay",
+    "A. B. Siddique",
+    "Umar Farooq"
+  ],
+  "url": "https://arxiv.org/abs/2612.32710v1",
+  "source_url": "https://arxiv.org/pdf/2612.32710v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.MA"
+  ],
+  "published": "2026-12-20T01:30:05Z",
+  "updated": "2026-12-20T01:30:05Z"
+}

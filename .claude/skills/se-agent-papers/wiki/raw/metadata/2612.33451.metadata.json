@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.33451",
+  "version": "2612.33451v2",
+  "title": "Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It?",
+  "authors": [
+    "Qi Liu",
+    "Yao Yu",
+    "Yulin Wang",
+    "Xiaoyang Yuan",
+    "Zhi Huang",
+    "Bangjie Deng",
+    "Xiaoxuan Lu",
+    "Jiayue Meng",
+    "Yuhong Kan",
+    "Haoming Chen",
+    "Chengge Wen",
+    "Zhenda Li",
+    "Renee Jia",
+    "Liying Liang"
+  ],
+  "url": "https://arxiv.org/abs/2612.33451v2",
+  "source_url": "https://arxiv.org/pdf/2612.33451v2",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-12-20T16:26:18Z",
+  "updated": "2026-12-22T09:59:00Z"
+}

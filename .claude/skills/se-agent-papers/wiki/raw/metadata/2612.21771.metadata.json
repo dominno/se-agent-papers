@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.21771",
+  "version": "2612.21771v1",
+  "title": "RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?",
+  "authors": [
+    "Xianyang Liu",
+    "Shangding Gu"
+  ],
+  "url": "https://arxiv.org/abs/2612.21771v1",
+  "source_url": "https://arxiv.org/pdf/2612.21771v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI"
+  ],
+  "published": "2026-12-14T08:45:36Z",
+  "updated": "2026-12-14T08:45:36Z"
+}

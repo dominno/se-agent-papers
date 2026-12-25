@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.30344",
+  "version": "2612.30344v1",
+  "title": "Same Question, Different Fault: Testing Agent Failure Attribution on Matched Traces",
+  "authors": [
+    "Mehmet Murat Huyut"
+  ],
+  "url": "https://arxiv.org/abs/2612.30344v1",
+  "source_url": "https://arxiv.org/pdf/2612.30344v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.CL",
+    "cs.SE"
+  ],
+  "published": "2026-12-18T09:10:41Z",
+  "updated": "2026-12-18T09:10:41Z"
+}

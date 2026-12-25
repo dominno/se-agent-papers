@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.36125",
+  "version": "2612.36125v2",
+  "title": "VE-Coder: Harnessing Coding Agents for Video Editing",
+  "authors": [
+    "Zhaoxi Zhang",
+    "Jiangtao Wu",
+    "Wenhan Yu",
+    "Hao Liang",
+    "Zishan Shu",
+    "Jiahui Liang",
+    "Weikang Li",
+    "Yunfang Wu"
+  ],
+  "url": "https://arxiv.org/abs/2612.36125v2",
+  "source_url": "https://arxiv.org/pdf/2612.36125v2",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI"
+  ],
+  "published": "2026-12-22T02:03:07Z",
+  "updated": "2026-12-24T07:46:11Z"
+}

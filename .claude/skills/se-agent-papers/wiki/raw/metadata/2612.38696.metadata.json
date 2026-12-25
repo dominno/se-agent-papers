@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.38696",
+  "version": "2612.38696v1",
+  "title": "How Are AI Policies Maintained in Open-Source Software? A Preliminary Study",
+  "authors": [
+    "Ko Hamada",
+    "Sota Nakashima",
+    "Masanari Kondo",
+    "Yasutaka Kamei"
+  ],
+  "url": "https://arxiv.org/abs/2612.38696v1",
+  "source_url": "https://arxiv.org/pdf/2612.38696v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-23T09:30:39Z",
+  "updated": "2026-12-23T09:30:39Z"
+}

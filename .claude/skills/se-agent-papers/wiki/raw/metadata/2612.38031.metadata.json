@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.38031",
+  "version": "2612.38031v1",
+  "title": "Vary the Statement, Not the Attempt: Maximizing Software Engineering Agent Distillation via Statement Portfolios",
+  "authors": [
+    "Youssef Esseddiq Ouatiti",
+    "Yihao Chen",
+    "Boyuan Chen",
+    "Shaowei Wang",
+    "Ahmed E. Hassan"
+  ],
+  "url": "https://arxiv.org/abs/2612.38031v1",
+  "source_url": "https://arxiv.org/pdf/2612.38031v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-12-22T23:06:14Z",
+  "updated": "2026-12-22T23:06:14Z"
+}

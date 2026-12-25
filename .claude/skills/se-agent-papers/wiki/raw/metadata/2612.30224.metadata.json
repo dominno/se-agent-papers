@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.30224",
+  "version": "2612.30224v1",
+  "title": "Small Coding Agents Fail at the Edit, Not the Search: An Error Budget for Gemma 4 on Grader-Faithful Software Tasks",
+  "authors": [
+    "Harsh Patel"
+  ],
+  "url": "https://arxiv.org/abs/2612.30224v1",
+  "source_url": "https://arxiv.org/pdf/2612.30224v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.LG"
+  ],
+  "published": "2026-12-18T07:35:19Z",
+  "updated": "2026-12-18T07:35:19Z"
+}

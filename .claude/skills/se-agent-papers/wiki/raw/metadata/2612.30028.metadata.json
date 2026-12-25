@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.30028",
+  "version": "2612.30028v1",
+  "title": "Measuring Solution Convergence in AI-Assisted Programming: Author-Controlled Validation and Cross-Context Evidence",
+  "authors": [
+    "Daniel M. Muepu",
+    "Yutaka Watanobe",
+    "Md Faizul Ibne Amin",
+    "Kenta Nanaumi",
+    "Misaka Kuryu"
+  ],
+  "url": "https://arxiv.org/abs/2612.30028v1",
+  "source_url": "https://arxiv.org/pdf/2612.30028v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.ET",
+    "cs.HC"
+  ],
+  "published": "2026-12-18T04:35:07Z",
+  "updated": "2026-12-18T04:35:07Z"
+}

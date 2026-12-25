@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.36505",
+  "version": "2612.36505v1",
+  "title": "SREORG: Refinement-Aware Program Specification Reorganization",
+  "authors": [
+    "Yuxi Ling",
+    "Yufan Cai",
+    "Yuwei Liu",
+    "Xinyi Wan",
+    "Lin Huang",
+    "Minghua Wang",
+    "Naipeng Dong",
+    "Jin Song Dong"
+  ],
+  "url": "https://arxiv.org/abs/2612.36505v1",
+  "source_url": "https://arxiv.org/pdf/2612.36505v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-22T08:05:40Z",
+  "updated": "2026-12-22T08:05:40Z"
+}

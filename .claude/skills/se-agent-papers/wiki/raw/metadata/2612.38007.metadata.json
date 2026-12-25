@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.38007",
+  "version": "2612.38007v1",
+  "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+  "authors": [
+    "Ahmed Elmokashfi",
+    "Stefano Costanzo"
+  ],
+  "url": "https://arxiv.org/abs/2612.38007v1",
+  "source_url": "https://arxiv.org/pdf/2612.38007v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.MA"
+  ],
+  "published": "2026-12-22T22:35:13Z",
+  "updated": "2026-12-22T22:35:13Z"
+}

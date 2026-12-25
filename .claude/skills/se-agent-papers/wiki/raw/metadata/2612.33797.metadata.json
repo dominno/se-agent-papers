@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.33797",
+  "version": "2612.33797v1",
+  "title": "SubmodTSO: Effective Blackbox Test Suite Optimization using Submodular Objectives",
+  "authors": [
+    "Twumasi Mensah-Boateng",
+    "Jing Yuan",
+    "Hyunsook Do"
+  ],
+  "url": "https://arxiv.org/abs/2612.33797v1",
+  "source_url": "https://arxiv.org/pdf/2612.33797v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-21T01:00:05Z",
+  "updated": "2026-12-21T01:00:05Z"
+}

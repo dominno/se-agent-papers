@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.28492",
+  "version": "2612.28492v1",
+  "title": "Rules, Not Roles: Evolving Mechanisms for Collective Search in Multi-Agent MLE",
+  "authors": [
+    "Jie Wu",
+    "Qian Li",
+    "Yixiong Zou",
+    "Cong Xiang",
+    "Yangru Huang",
+    "Xun Liu",
+    "Xin Xu",
+    "Haibin Lv",
+    "Jianyong Wang",
+    "Jun Zhang",
+    "Jie Jiang"
+  ],
+  "url": "https://arxiv.org/abs/2612.28492v1",
+  "source_url": "https://arxiv.org/pdf/2612.28492v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.MA",
+    "cs.AI"
+  ],
+  "published": "2026-12-16T11:21:24Z",
+  "updated": "2026-12-16T11:21:24Z"
+}

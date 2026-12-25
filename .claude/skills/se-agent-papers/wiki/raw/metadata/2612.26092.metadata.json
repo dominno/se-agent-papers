@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.26092",
+  "version": "2612.26092v1",
+  "title": "Rechecking Root-Cause Analysis Benchmark Comparisons Without Reruns",
+  "authors": [
+    "Tianqi Zhang",
+    "Wei Li",
+    "Lijun Cai",
+    "Lixin Zhao",
+    "Aimin Yu",
+    "Dan Meng"
+  ],
+  "url": "https://arxiv.org/abs/2612.26092v1",
+  "source_url": "https://arxiv.org/pdf/2612.26092v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-16T07:56:38Z",
+  "updated": "2026-12-16T07:56:38Z"
+}

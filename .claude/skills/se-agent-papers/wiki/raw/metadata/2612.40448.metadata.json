@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.40448",
+  "version": "2612.40448v1",
+  "title": "The Impact of the MIT + NO CLAUDE License",
+  "authors": [
+    "Genliang Zhu",
+    "Ziyuan Wang",
+    "Xiaobo Chen",
+    "Chu Wang"
+  ],
+  "url": "https://arxiv.org/abs/2612.40448v1",
+  "source_url": "https://arxiv.org/pdf/2612.40448v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.CY"
+  ],
+  "published": "2026-12-24T06:58:58Z",
+  "updated": "2026-12-24T06:58:58Z"
+}

@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.33016",
+  "version": "2612.33016v1",
+  "title": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents",
+  "authors": [
+    "Jiacheng Sang",
+    "Shicheng Liu",
+    "Marquita Ellis",
+    "Monica S. Lam"
+  ],
+  "url": "https://arxiv.org/abs/2612.33016v1",
+  "source_url": "https://arxiv.org/pdf/2612.33016v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.LG"
+  ],
+  "published": "2026-12-20T08:30:29Z",
+  "updated": "2026-12-20T08:30:29Z"
+}

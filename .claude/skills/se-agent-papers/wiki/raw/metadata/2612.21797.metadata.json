@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.21797",
+  "version": "2612.21797v1",
+  "title": "From Retrieval to Prompt Construction: Diagnosing Information Loss in Single-Pass Bug Fixing",
+  "authors": [
+    "Asma Ben Ali",
+    "Romain Robbes",
+    "Thomas Degueule"
+  ],
+  "url": "https://arxiv.org/abs/2612.21797v1",
+  "source_url": "https://arxiv.org/pdf/2612.21797v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI",
+    "cs.SE"
+  ],
+  "published": "2026-12-14T09:04:25Z",
+  "updated": "2026-12-14T09:04:25Z"
+}

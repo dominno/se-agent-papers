@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.32668",
+  "version": "2612.32668v2",
+  "title": "SymbioSys: Co-Adapting Agentic Workflows and LLM Serving Capacity",
+  "authors": [
+    "Yufan Du",
+    "Yuhang Du",
+    "Chengxuan Wang",
+    "Zishen Wan",
+    "Shan Yu",
+    "Xuanfei Ren",
+    "Zifan He",
+    "Zijian Ding",
+    "Blaise Tine",
+    "Jason Cong"
+  ],
+  "url": "https://arxiv.org/abs/2612.32668v2",
+  "source_url": "https://arxiv.org/pdf/2612.32668v2",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.DC",
+    "cs.AI"
+  ],
+  "published": "2026-12-19T23:49:25Z",
+  "updated": "2026-12-23T00:52:39Z"
+}

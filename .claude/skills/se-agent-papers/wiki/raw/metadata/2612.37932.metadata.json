@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.37932",
+  "version": "2612.37932v1",
+  "title": "Adaptive Test Selection and Refinement for Reinforcement Learning in Program Repair and Unit Test Generation",
+  "authors": [
+    "Hamed Taherkhani",
+    "Mohammad Abdollahi",
+    "Hadi Hemmati"
+  ],
+  "url": "https://arxiv.org/abs/2612.37932v1",
+  "source_url": "https://arxiv.org/pdf/2612.37932v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-12-22T21:09:12Z",
+  "updated": "2026-12-22T21:09:12Z"
+}

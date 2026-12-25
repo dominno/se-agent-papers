@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2612.23635",
+  "version": "2612.23635v2",
+  "title": "SkillSkepticBench: Auditing Skill Applicability and Precondition Gating via Counterfactual Pairs",
+  "authors": [
+    "Haozhe Zhang",
+    "Zhen Long",
+    "Zining Yin"
+  ],
+  "url": "https://arxiv.org/abs/2612.23635v2",
+  "source_url": "https://arxiv.org/pdf/2612.23635v2",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.CL",
+    "cs.SE"
+  ],
+  "published": "2026-12-15T03:11:05Z",
+  "updated": "2026-12-18T03:34:31Z"
+}

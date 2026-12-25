@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "2612.30697",
+  "version": "2612.30697v1",
+  "title": "Canaries in the Harness: Investigating Instruction Compliance in Coding Agents",
+  "authors": [
+    "Christoph Treude"
+  ],
+  "url": "https://arxiv.org/abs/2612.30697v1",
+  "source_url": "https://arxiv.org/pdf/2612.30697v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-18T13:15:51Z",
+  "updated": "2026-12-18T13:15:51Z"
+}

@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.38770",
+  "version": "2612.38770v1",
+  "title": "Can Agentic-based Code Generation Convergence serve as a Correctness Signal?",
+  "authors": [
+    "Aayush Garg",
+    "Jordi Cabot",
+    "Renzo Degiovanni"
+  ],
+  "url": "https://arxiv.org/abs/2612.38770v1",
+  "source_url": "https://arxiv.org/pdf/2612.38770v1",
+  "license_url": "http://creativecommons.org/licenses/by-sa/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-23T10:12:43Z",
+  "updated": "2026-12-23T10:12:43Z"
+}

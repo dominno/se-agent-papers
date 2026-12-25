@@ -422,3 +422,167 @@
 {"id": "arxiv:2612.29296", "type": "paper", "title": "Executable contracts and version selection govern capability retention in artificial intelligence agents"}
 {"id": "arxiv:2612.29338", "type": "paper", "title": "The BESSER method: a Low-Code Workflow for Reliable Agentic Development"}
 {"id": "arxiv:2612.29384", "type": "paper", "title": "Self-Induced Livelock in LLM Agent Harnesses"}
+{"id": "arxiv:2612.41450", "type": "paper", "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?"}
+{"id": "arxiv:2612.41406", "type": "paper", "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss"}
+{"id": "arxiv:2612.41320", "type": "paper", "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents"}
+{"id": "arxiv:2612.41291", "type": "paper", "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements"}
+{"id": "arxiv:2612.41096", "type": "paper", "title": "The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding"}
+{"id": "arxiv:2612.40978", "type": "paper", "title": "CPE: Certified Partial Execution for Consensus-Based Program Selection"}
+{"id": "arxiv:2612.40769", "type": "paper", "title": "All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation"}
+{"id": "arxiv:2612.40707", "type": "paper", "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests"}
+{"id": "arxiv:2612.40577", "type": "paper", "title": "Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists"}
+{"id": "arxiv:2612.40537", "type": "paper", "title": "Spec Decay in OpenSpec: An Empirical Study of Spec-Code Contradictions"}
+{"id": "arxiv:2612.40448", "type": "paper", "title": "The Impact of the MIT + NO CLAUDE License"}
+{"id": "arxiv:2612.40337", "type": "paper", "title": "Expecto: Extracting Formal Specifications from Natural Language Description for Trustworthy Oracles"}
+{"id": "arxiv:2612.40020", "type": "paper", "title": "MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory"}
+{"id": "arxiv:2612.39844", "type": "paper", "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses"}
+{"id": "arxiv:2612.39766", "type": "paper", "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?"}
+{"id": "arxiv:2612.39703", "type": "paper", "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback"}
+{"id": "arxiv:2612.39690", "type": "paper", "title": "Session Master Kit: Running a Long-Lived Autonomous Loop"}
+{"id": "arxiv:2612.39567", "type": "paper", "title": "Vibe-It: Tracking AI Code Contributions and Developer Decisions across Revisions"}
+{"id": "arxiv:2612.39207", "type": "paper", "title": "Coding Agents Can Write Code. Can They Delete It?"}
+{"id": "arxiv:2612.38770", "type": "paper", "title": "Can Agentic-based Code Generation Convergence serve as a Correctness Signal?"}
+{"id": "arxiv:2612.38696", "type": "paper", "title": "How Are AI Policies Maintained in Open-Source Software? A Preliminary Study"}
+{"id": "arxiv:2612.38524", "type": "paper", "title": "Beyond Linear Exploration: Tree-Guided Code Retrieval for Automated Program Repair"}
+{"id": "arxiv:2612.38522", "type": "paper", "title": "Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development"}
+{"id": "arxiv:2612.38147", "type": "paper", "title": "SysConAgent: An LLM-Based Agentic Approach for Automated System-Level Concurrency Bug Reproduction"}
+{"id": "arxiv:2612.38115", "type": "paper", "title": "SkillSpector: A Pre-Publication Security Control for Agent Skills"}
+{"id": "arxiv:2612.38031", "type": "paper", "title": "Vary the Statement, Not the Attempt: Maximizing Software Engineering Agent Distillation via Statement Portfolios"}
+{"id": "arxiv:2612.37939", "type": "paper", "title": "One Session or Many? Comparing How LLM Agents Search Code for Specification Violations"}
+{"id": "arxiv:2612.37932", "type": "paper", "title": "Adaptive Test Selection and Refinement for Reinforcement Learning in Program Repair and Unit Test Generation"}
+{"id": "arxiv:2612.37895", "type": "paper", "title": "Efficient Assertion Judgment Needs More than a Good Detector: A Measurement Audit of Budget-Constrained Agentic Verification"}
+{"id": "arxiv:2612.37838", "type": "paper", "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems"}
+{"id": "arxiv:2612.37611", "type": "paper", "title": "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?"}
+{"id": "arxiv:2612.37066", "type": "paper", "title": "Code Review Comment Smells: Bridging Context-Aware LLM Classification and Practitioner Perspectives"}
+{"id": "arxiv:2612.40776", "type": "paper", "title": "The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect"}
+{"id": "arxiv:2612.37761", "type": "paper", "title": "When Code Models Inherit Mistakes: A Counterfactual Study of Error Transfer in LLM-Based Program Repair"}
+{"id": "arxiv:2612.36633", "type": "paper", "title": "Discovering Recurring Tasks in Language Model Agent Logs by Clustering Execution Traces"}
+{"id": "arxiv:2612.36540", "type": "paper", "title": "How Are Agent Skills Licensed? Prevalence, Consistency, Evolution, and Conflicts"}
+{"id": "arxiv:2612.36505", "type": "paper", "title": "SREORG: Refinement-Aware Program Specification Reorganization"}
+{"id": "arxiv:2612.36371", "type": "paper", "title": "From Design Choices to Engineering Risks: A Large-Scale Empirical Study of Best Practices and Code Smells in Developer-Facing Open-Source Agent Frameworks"}
+{"id": "arxiv:2612.36303", "type": "paper", "title": "When Does the Harness Matter for LLM-Driven Discovery?"}
+{"id": "arxiv:2612.36207", "type": "paper", "title": "When the Story Changes the Review: Measuring Framing Robustness in AI Code Reviewers"}
+{"id": "arxiv:2612.36177", "type": "paper", "title": "Rewriting Their Own Rules: Verifier Signals and Specification Violations in Self-Improving LLM Agents"}
+{"id": "arxiv:2612.36165", "type": "paper", "title": "CFR-bench: A benchmark for evaluating large language models on complex code reasoning"}
+{"id": "arxiv:2612.36125", "type": "paper", "title": "VE-Coder: Harnessing Coding Agents for Video Editing"}
+{"id": "arxiv:2612.36092", "type": "paper", "title": "Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated"}
+{"id": "arxiv:2612.35818", "type": "paper", "title": "DEFT: a Metamodel for Agentic Skills"}
+{"id": "arxiv:2612.35810", "type": "paper", "title": "On the Relationship Between Behavioural Instruction Artifacts and Requirements in LLM-Based Systems"}
+{"id": "arxiv:2612.35716", "type": "paper", "title": "Anchor: Automated Generation of Specification and Proof for System Verification"}
+{"id": "arxiv:2612.35695", "type": "paper", "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents"}
+{"id": "arxiv:2612.35337", "type": "paper", "title": "Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them"}
+{"id": "arxiv:2612.35583", "type": "paper", "title": "ETHOGRAM: Clustering Tool-Use Traces by Executable Behavior"}
+{"id": "arxiv:2612.35219", "type": "paper", "title": "Testing the Test Oracles of Enterprise Agents: An Execution-Grounded Audit of EnterpriseOps-Gym"}
+{"id": "arxiv:2612.35176", "type": "paper", "title": "What Passing Tests Fail to Reveal About Automated C-to-Rust Translation"}
+{"id": "arxiv:2612.35155", "type": "paper", "title": "The Winner's Curse in Recursive Self-Improvement"}
+{"id": "arxiv:2612.35119", "type": "paper", "title": "Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers"}
+{"id": "arxiv:2612.34896", "type": "paper", "title": "What Are They Doing?! A Commit-Level Study of Hyperactive AI-Augmented Developers on GitHub"}
+{"id": "arxiv:2612.34761", "type": "paper", "title": "RAVEN: Repository-Aware Code Review via Context Navigation and Reusable Review Knowledge"}
+{"id": "arxiv:2612.34681", "type": "paper", "title": "Toward Reproducible Prompt Transfer in Collaborative LLM-Assisted Software Engineering"}
+{"id": "arxiv:2612.34655", "type": "paper", "title": "Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization"}
+{"id": "arxiv:2612.34508", "type": "paper", "title": "Who Guards the Gatekeepers? Human Oversight in Open-Source Development with AI Coding Agents"}
+{"id": "arxiv:2612.34289", "type": "paper", "title": "AERA: Agent-Based Evaluation of Reference Architectures and Blueprints"}
+{"id": "arxiv:2612.34255", "type": "paper", "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers"}
+{"id": "arxiv:2612.34164", "type": "paper", "title": "GRACE-Bench: Can Coding Agents Make Game Systems Work Together?"}
+{"id": "arxiv:2612.34047", "type": "paper", "title": "Do LLMs and Coding Agents Know What to Ignore? An Empirical Study of Restricted and Outdated Information"}
+{"id": "arxiv:2612.33959", "type": "paper", "title": "Characterizing Human-Agent Dynamics in Agent-authored Pull Requests"}
+{"id": "arxiv:2612.33947", "type": "paper", "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?"}
+{"id": "arxiv:2612.33911", "type": "paper", "title": "KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses"}
+{"id": "arxiv:2612.33797", "type": "paper", "title": "SubmodTSO: Effective Blackbox Test Suite Optimization using Submodular Objectives"}
+{"id": "arxiv:2612.35537", "type": "paper", "title": "Prometheon: LLM-Driven Application Generation under Logic-Based Methodological Governance with Verifiable Artifact Chains"}
+{"id": "arxiv:2612.33685", "type": "paper", "title": "Diluted, Not Removed: How System Limits Slow Down AI Coding Agents"}
+{"id": "arxiv:2612.33645", "type": "paper", "title": "Beyond Verified Code: Residual Proof Admission for Agentic Engineering"}
+{"id": "arxiv:2612.33596", "type": "paper", "title": "The Reliability of Test-Execution Feedback from LLM-Generated Tests in Code Refinement"}
+{"id": "arxiv:2612.33451", "type": "paper", "title": "Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It?"}
+{"id": "arxiv:2612.33372", "type": "paper", "title": "FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks"}
+{"id": "arxiv:2612.33355", "type": "paper", "title": "Same Stale Fact, Different Carrier: Where Outdated Repository Context Misleads Coding Agents"}
+{"id": "arxiv:2612.33345", "type": "paper", "title": "Same Code, Different Behavior: A Controlled Mutation Study of Code--Documentation Inconsistency in Coding Agents"}
+{"id": "arxiv:2612.33162", "type": "paper", "title": "VeriBRT: Plan-Guided, Evidence-Based Automated Bug Reproduction"}
+{"id": "arxiv:2612.33056", "type": "paper", "title": "Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics"}
+{"id": "arxiv:2612.33053", "type": "paper", "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses"}
+{"id": "arxiv:2612.33016", "type": "paper", "title": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents"}
+{"id": "arxiv:2612.32895", "type": "paper", "title": "Traceback to the Future: What Logs Add to LLM-Based Root-Cause Localization"}
+{"id": "arxiv:2612.32710", "type": "paper", "title": "An Anatomy of Agent-Specific Bugs in LLM-Based Multi-Agent Systems"}
+{"id": "arxiv:2612.32326", "type": "paper", "title": "MiaodaBench: Benchmarking End-to-End Application Construction"}
+{"id": "arxiv:2612.32257", "type": "paper", "title": "Runtime Intervention for Reliable Coding Agents"}
+{"id": "arxiv:2612.32253", "type": "paper", "title": "The Road to Merge: Factors and Early Predictors of Acceptance for Agent-Authored Pull Requests"}
+{"id": "arxiv:2612.32082", "type": "paper", "title": "Learning to Evolve: Skill-Policy Co-Evolution for Self-Evolving Agents"}
+{"id": "arxiv:2612.31933", "type": "paper", "title": "The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation"}
+{"id": "arxiv:2612.31789", "type": "paper", "title": "Do Learned Correctness Evaluators Improve Cross-Generator Code Selection?"}
+{"id": "arxiv:2612.31761", "type": "paper", "title": "Browser-Based Evaluation Can Overstate Gains in Web App Generation"}
+{"id": "arxiv:2612.31630", "type": "paper", "title": "Mitigating Non-Determinism in LLM-Based Judges through Ensembling"}
+{"id": "arxiv:2612.30947", "type": "paper", "title": "Inspectable Control for Structure-Preserving Software Regeneration"}
+{"id": "arxiv:2612.30917", "type": "paper", "title": "Beyond AI for Software Engineering: When Agent Skills Leave the Codebase"}
+{"id": "arxiv:2612.30697", "type": "paper", "title": "Canaries in the Harness: Investigating Instruction Compliance in Coding Agents"}
+{"id": "arxiv:2612.30583", "type": "paper", "title": "DeeperSWE: Same Repository, Deeper Tasks for Coding Agents"}
+{"id": "arxiv:2612.30344", "type": "paper", "title": "Same Question, Different Fault: Testing Agent Failure Attribution on Matched Traces"}
+{"id": "arxiv:2612.30302", "type": "paper", "title": "Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents"}
+{"id": "arxiv:2612.30224", "type": "paper", "title": "Small Coding Agents Fail at the Edit, Not the Search: An Error Budget for Gemma 4 on Grader-Faithful Software Tasks"}
+{"id": "arxiv:2612.30028", "type": "paper", "title": "Measuring Solution Convergence in AI-Assisted Programming: Author-Controlled Validation and Cross-Context Evidence"}
+{"id": "arxiv:2612.29776", "type": "paper", "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates"}
+{"id": "arxiv:2612.29676", "type": "paper", "title": "Newer Models, Same Mistakes: Measuring Package Hallucination Across Successive Language Model Releases"}
+{"id": "arxiv:2612.29579", "type": "paper", "title": "CVDP-Verified: Auditing Verifier Soundness, Automated Harness Repair, and Cross-Family Equivalence Gaps in Hardware LLM Benchmarks"}
+{"id": "arxiv:2612.28038", "type": "paper", "title": "Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents"}
+{"id": "arxiv:2612.28010", "type": "paper", "title": "ODFuse: Observation-Dependency-Guided Step Fusion for Efficient Tool-Use Agents"}
+{"id": "arxiv:2612.27996", "type": "paper", "title": "Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions"}
+{"id": "arxiv:2612.27668", "type": "paper", "title": "Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill"}
+{"id": "arxiv:2612.29455", "type": "paper", "title": "Dependencies Discovered During Work: Evidence from Public Jira Histories and a Replay of Declared, Readiness-Aware Development Paths"}
+{"id": "arxiv:2612.27532", "type": "paper", "title": "Penro Loop: The Endless Ascent Inside a Finite Context Window"}
+{"id": "arxiv:2612.26721", "type": "paper", "title": "Remask to Repair: Efficient Test-Gated Edit-First Code Repair for Diffusion and Autoregressive Models"}
+{"id": "arxiv:2612.26329", "type": "paper", "title": "STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning"}
+{"id": "arxiv:2612.26120", "type": "paper", "title": "Why LLM Routing Is Hard"}
+{"id": "arxiv:2612.26092", "type": "paper", "title": "Rechecking Root-Cause Analysis Benchmark Comparisons Without Reruns"}
+{"id": "arxiv:2612.25697", "type": "paper", "title": "Claimed Fixed, Merged, but Verified? The Verification Gap in Security Review of Agent-Authored Pull Requests"}
+{"id": "arxiv:2612.25690", "type": "paper", "title": "What does it cost an AI reviewer to find a bug?"}
+{"id": "arxiv:2612.24958", "type": "paper", "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents"}
+{"id": "arxiv:2612.25269", "type": "paper", "title": "Legate: Trust-Boundary Conformance Testing for AI-Integrated Software"}
+{"id": "arxiv:2612.23859", "type": "paper", "title": "Hinge: Learning Efficient Long-Horizon Software Agents from Compaction Boundaries"}
+{"id": "arxiv:2612.23635", "type": "paper", "title": "SkillSkepticBench: Auditing Skill Applicability and Precondition Gating via Counterfactual Pairs"}
+{"id": "arxiv:2612.22869", "type": "paper", "title": "SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry"}
+{"id": "arxiv:2612.22670", "type": "paper", "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement"}
+{"id": "arxiv:2612.22551", "type": "paper", "title": "Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark"}
+{"id": "arxiv:2612.22397", "type": "paper", "title": "The Hidden Domain Model: A Generative Benchmark for Domain Model Reconstruction from Incomplete Requirements"}
+{"id": "arxiv:2612.22284", "type": "paper", "title": "Do AI-Generated Tests Verify Anything?"}
+{"id": "arxiv:2612.22175", "type": "paper", "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls"}
+{"id": "arxiv:2612.21946", "type": "paper", "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks"}
+{"id": "arxiv:2612.21797", "type": "paper", "title": "From Retrieval to Prompt Construction: Diagnosing Information Loss in Single-Pass Bug Fixing"}
+{"id": "arxiv:2612.21382", "type": "paper", "title": "AIRun: A Production Framework for Failure-Driven MCP Tool Evolution"}
+{"id": "arxiv:2612.21108", "type": "paper", "title": "How Much Should the AI Write? Lessons from Rewriting TeX in Rust"}
+{"id": "arxiv:2612.25624", "type": "paper", "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion"}
+{"id": "arxiv:2612.20495", "type": "paper", "title": "What It Costs to Remember: The Energy of Cached Context in LLM Agents"}
+{"id": "arxiv:2612.19882", "type": "paper", "title": "AI Agent Governance with Formal Verification"}
+{"id": "arxiv:2612.19864", "type": "paper", "title": "Are We Testing the Target or the Stub? A Study of LLM-Generated Fuzz Harnesses for Autonomous Driving Software Stack"}
+{"id": "arxiv:2612.19492", "type": "paper", "title": "Validate the Evaluator Before You Optimize: Scenario-Aware Diagnosis and Intervention for RAG-Based Software Systems"}
+{"id": "arxiv:2612.40654", "type": "paper", "title": "Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS"}
+{"id": "arxiv:2612.39801", "type": "paper", "title": "Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems"}
+{"id": "arxiv:2612.39739", "type": "paper", "title": "The Harness: One Agent Harness for Anything that Acts"}
+{"id": "arxiv:2612.39353", "type": "paper", "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate"}
+{"id": "arxiv:2612.38463", "type": "paper", "title": "Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries"}
+{"id": "arxiv:2612.38377", "type": "paper", "title": "Trace Bilevel Skills: Learning Reusable Agent Skills from Execution Traces"}
+{"id": "arxiv:2612.38059", "type": "paper", "title": "AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows"}
+{"id": "arxiv:2612.38007", "type": "paper", "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production"}
+{"id": "arxiv:2612.37318", "type": "paper", "title": "Self-Improving Skills from Failure: Learning to Recover, Remember, and Evolve"}
+{"id": "arxiv:2612.36225", "type": "paper", "title": "ProcEvo: Self-Evolving Multi-Agent Orchestration via Process-Guided Attribution"}
+{"id": "arxiv:2612.35142", "type": "paper", "title": "When Agent Records Cannot Identify an Origin: Observational Equivalence, Evidence Dependency and Evaluative Reporting in Multi-Agent Incident Forensics"}
+{"id": "arxiv:2612.34304", "type": "paper", "title": "O-Machine: Asynchronous Agent Harnesses for Persistent Intelligence"}
+{"id": "arxiv:2612.33864", "type": "paper", "title": "S1Skills: Selecting Agent Skills with LLM-Judge Accuracy at Retrieval Speed"}
+{"id": "arxiv:2612.32888", "type": "paper", "title": "Code2Anything: Agent Harness and World Model Co-Evolution"}
+{"id": "arxiv:2612.32722", "type": "paper", "title": "When Visible Rules Fail: Rule Violations and Safeguards in Self-Evolving Agents"}
+{"id": "arxiv:2612.32668", "type": "paper", "title": "SymbioSys: Co-Adapting Agentic Workflows and LLM Serving Capacity"}
+{"id": "arxiv:2612.32088", "type": "paper", "title": "Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents"}
+{"id": "arxiv:2612.31822", "type": "paper", "title": "Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement"}
+{"id": "arxiv:2612.30761", "type": "paper", "title": "Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence"}
+{"id": "arxiv:2612.30126", "type": "paper", "title": "SOCR: Applying CPU and Cluster Scheduling Strategies to Recursive Self-Improvement Workflow"}
+{"id": "arxiv:2612.29132", "type": "paper", "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops"}
+{"id": "arxiv:2612.27214", "type": "paper", "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development"}
+{"id": "arxiv:2612.26966", "type": "paper", "title": "Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence"}
+{"id": "arxiv:2612.28492", "type": "paper", "title": "Rules, Not Roles: Evolving Mechanisms for Collective Search in Multi-Agent MLE"}
+{"id": "arxiv:2612.24280", "type": "paper", "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows"}
+{"id": "arxiv:2612.23623", "type": "paper", "title": "RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement"}
+{"id": "arxiv:2612.23467", "type": "paper", "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement"}
+{"id": "arxiv:2612.22689", "type": "paper", "title": "Evaluating Recursive Self-Improvement for Agent Token Efficiency"}
+{"id": "arxiv:2612.22073", "type": "paper", "title": "AgentMerge: Topology-Agnostic Role Merging for Token-Efficient LLM-based Multi-Agent Systems"}
+{"id": "arxiv:2612.21771", "type": "paper", "title": "RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?"}
+{"id": "arxiv:2612.20577", "type": "paper", "title": "Consensus Without Verification: When Does Multi-Agent Debate Outperform Majority Voting?"}
+{"id": "arxiv:2612.20339", "type": "paper", "title": "Decide on a Copy, Act on Behalf: What a Process Sandbox, Can and Cannot Guarantee for Self-Evolving Agents"}
+{"id": "arxiv:2612.19414", "type": "paper", "title": "Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound"}

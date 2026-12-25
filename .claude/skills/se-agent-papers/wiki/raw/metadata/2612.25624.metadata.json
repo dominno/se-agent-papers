@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.25624",
+  "version": "2612.25624v2",
+  "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
+  "authors": [
+    "Qiliang Liang",
+    "Jianyong Xia",
+    "Kewen Zhu",
+    "Zhihao Li",
+    "Zhong Liang",
+    "Zongchao Chen",
+    "Ran Le",
+    "Yang Song",
+    "Tao Zhang",
+    "Yunfang Wu",
+    "Yang Liu"
+  ],
+  "url": "https://arxiv.org/abs/2612.25624v2",
+  "source_url": "https://arxiv.org/pdf/2612.25624v2",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "published": "2026-12-13T15:24:11Z",
+  "updated": "2026-12-19T13:33:54Z"
+}

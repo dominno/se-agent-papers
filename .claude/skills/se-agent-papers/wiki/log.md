@@ -727,3 +727,659 @@ Consolidated the public licensing guidance in the [README](../README.md#license-
 ## [2026-12-18] Imported 2612.29384v1
 
 [Self-Induced Livelock in LLM Agent Harnesses](sources/arxiv-2612.29384.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.41450v1
+
+[RSIBench: Can AI Agents Improve Their Own Harnesses?](sources/arxiv-2612.41450.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.41406v1
+
+[Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss](sources/arxiv-2612.41406.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.41320v1
+
+[Patch-Conditioned Regression Recovery from Partial Success in Coding Agents](sources/arxiv-2612.41320.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.41291v1
+
+[3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](sources/arxiv-2612.41291.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.41096v1
+
+[The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding](sources/arxiv-2612.41096.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.40978v1
+
+[CPE: Certified Partial Execution for Consensus-Based Program Selection](sources/arxiv-2612.40978.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.40769v1
+
+[All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation](sources/arxiv-2612.40769.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.40707v1
+
+[BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests](sources/arxiv-2612.40707.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.40577v1
+
+[Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists](sources/arxiv-2612.40577.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.40537v1
+
+[Spec Decay in OpenSpec: An Empirical Study of Spec-Code Contradictions](sources/arxiv-2612.40537.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.40448v1
+
+[The Impact of the MIT + NO CLAUDE License](sources/arxiv-2612.40448.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.40337v1
+
+[Expecto: Extracting Formal Specifications from Natural Language Description for Trustworthy Oracles](sources/arxiv-2612.40337.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.40020v1
+
+[MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory](sources/arxiv-2612.40020.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.39844v1
+
+[DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses](sources/arxiv-2612.39844.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.39766v1
+
+[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](sources/arxiv-2612.39766.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.39703v1
+
+[EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback](sources/arxiv-2612.39703.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.39690v1
+
+[Session Master Kit: Running a Long-Lived Autonomous Loop](sources/arxiv-2612.39690.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.39567v1
+
+[Vibe-It: Tracking AI Code Contributions and Developer Decisions across Revisions](sources/arxiv-2612.39567.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.39207v1
+
+[Coding Agents Can Write Code. Can They Delete It?](sources/arxiv-2612.39207.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.38770v1
+
+[Can Agentic-based Code Generation Convergence serve as a Correctness Signal?](sources/arxiv-2612.38770.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.38696v1
+
+[How Are AI Policies Maintained in Open-Source Software? A Preliminary Study](sources/arxiv-2612.38696.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.38524v1
+
+[Beyond Linear Exploration: Tree-Guided Code Retrieval for Automated Program Repair](sources/arxiv-2612.38524.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.38522v1
+
+[Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development](sources/arxiv-2612.38522.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.38147v1
+
+[SysConAgent: An LLM-Based Agentic Approach for Automated System-Level Concurrency Bug Reproduction](sources/arxiv-2612.38147.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.38115v1
+
+[SkillSpector: A Pre-Publication Security Control for Agent Skills](sources/arxiv-2612.38115.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.38031v1
+
+[Vary the Statement, Not the Attempt: Maximizing Software Engineering Agent Distillation via Statement Portfolios](sources/arxiv-2612.38031.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.37939v1
+
+[One Session or Many? Comparing How LLM Agents Search Code for Specification Violations](sources/arxiv-2612.37939.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.37932v1
+
+[Adaptive Test Selection and Refinement for Reinforcement Learning in Program Repair and Unit Test Generation](sources/arxiv-2612.37932.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.37895v1
+
+[Efficient Assertion Judgment Needs More than a Good Detector: A Measurement Audit of Budget-Constrained Agentic Verification](sources/arxiv-2612.37895.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.37838v1
+
+[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](sources/arxiv-2612.37838.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.37611v1
+
+[DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?](sources/arxiv-2612.37611.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.37066v1
+
+[Code Review Comment Smells: Bridging Context-Aware LLM Classification and Practitioner Perspectives](sources/arxiv-2612.37066.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.40776v1
+
+[The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect](sources/arxiv-2612.40776.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.37761v1
+
+[When Code Models Inherit Mistakes: A Counterfactual Study of Error Transfer in LLM-Based Program Repair](sources/arxiv-2612.37761.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.36633v1
+
+[Discovering Recurring Tasks in Language Model Agent Logs by Clustering Execution Traces](sources/arxiv-2612.36633.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.36540v1
+
+[How Are Agent Skills Licensed? Prevalence, Consistency, Evolution, and Conflicts](sources/arxiv-2612.36540.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.36505v1
+
+[SREORG: Refinement-Aware Program Specification Reorganization](sources/arxiv-2612.36505.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.36371v1
+
+[From Design Choices to Engineering Risks: A Large-Scale Empirical Study of Best Practices and Code Smells in Developer-Facing Open-Source Agent Frameworks](sources/arxiv-2612.36371.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.36303v1
+
+[When Does the Harness Matter for LLM-Driven Discovery?](sources/arxiv-2612.36303.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.36207v1
+
+[When the Story Changes the Review: Measuring Framing Robustness in AI Code Reviewers](sources/arxiv-2612.36207.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.36177v1
+
+[Rewriting Their Own Rules: Verifier Signals and Specification Violations in Self-Improving LLM Agents](sources/arxiv-2612.36177.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.36165v1
+
+[CFR-bench: A benchmark for evaluating large language models on complex code reasoning](sources/arxiv-2612.36165.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.36125v2
+
+[VE-Coder: Harnessing Coding Agents for Video Editing](sources/arxiv-2612.36125.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.36092v1
+
+[Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated](sources/arxiv-2612.36092.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.35818v1
+
+[DEFT: a Metamodel for Agentic Skills](sources/arxiv-2612.35818.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.35810v1
+
+[On the Relationship Between Behavioural Instruction Artifacts and Requirements in LLM-Based Systems](sources/arxiv-2612.35810.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.35716v1
+
+[Anchor: Automated Generation of Specification and Proof for System Verification](sources/arxiv-2612.35716.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.35695v2
+
+[CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](sources/arxiv-2612.35695.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.35337v1
+
+[Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them](sources/arxiv-2612.35337.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.35583v1
+
+[ETHOGRAM: Clustering Tool-Use Traces by Executable Behavior](sources/arxiv-2612.35583.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.35219v1
+
+[Testing the Test Oracles of Enterprise Agents: An Execution-Grounded Audit of EnterpriseOps-Gym](sources/arxiv-2612.35219.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.35176v1
+
+[What Passing Tests Fail to Reveal About Automated C-to-Rust Translation](sources/arxiv-2612.35176.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.35155v1
+
+[The Winner's Curse in Recursive Self-Improvement](sources/arxiv-2612.35155.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.35119v1
+
+[Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers](sources/arxiv-2612.35119.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.34896v1
+
+[What Are They Doing?! A Commit-Level Study of Hyperactive AI-Augmented Developers on GitHub](sources/arxiv-2612.34896.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.34761v1
+
+[RAVEN: Repository-Aware Code Review via Context Navigation and Reusable Review Knowledge](sources/arxiv-2612.34761.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.34681v1
+
+[Toward Reproducible Prompt Transfer in Collaborative LLM-Assisted Software Engineering](sources/arxiv-2612.34681.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.34655v1
+
+[Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization](sources/arxiv-2612.34655.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.34508v1
+
+[Who Guards the Gatekeepers? Human Oversight in Open-Source Development with AI Coding Agents](sources/arxiv-2612.34508.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.34289v1
+
+[AERA: Agent-Based Evaluation of Reference Architectures and Blueprints](sources/arxiv-2612.34289.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.34255v1
+
+[VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers](sources/arxiv-2612.34255.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.34164v1
+
+[GRACE-Bench: Can Coding Agents Make Game Systems Work Together?](sources/arxiv-2612.34164.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.34047v1
+
+[Do LLMs and Coding Agents Know What to Ignore? An Empirical Study of Restricted and Outdated Information](sources/arxiv-2612.34047.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.33959v1
+
+[Characterizing Human-Agent Dynamics in Agent-authored Pull Requests](sources/arxiv-2612.33959.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.33947v1
+
+[ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?](sources/arxiv-2612.33947.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.33911v1
+
+[KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses](sources/arxiv-2612.33911.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.33797v1
+
+[SubmodTSO: Effective Blackbox Test Suite Optimization using Submodular Objectives](sources/arxiv-2612.33797.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.35537v1
+
+[Prometheon: LLM-Driven Application Generation under Logic-Based Methodological Governance with Verifiable Artifact Chains](sources/arxiv-2612.35537.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.33685v1
+
+[Diluted, Not Removed: How System Limits Slow Down AI Coding Agents](sources/arxiv-2612.33685.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.33645v1
+
+[Beyond Verified Code: Residual Proof Admission for Agentic Engineering](sources/arxiv-2612.33645.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.33596v1
+
+[The Reliability of Test-Execution Feedback from LLM-Generated Tests in Code Refinement](sources/arxiv-2612.33596.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.33451v2
+
+[Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It?](sources/arxiv-2612.33451.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.33372v1
+
+[FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks](sources/arxiv-2612.33372.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.33355v1
+
+[Same Stale Fact, Different Carrier: Where Outdated Repository Context Misleads Coding Agents](sources/arxiv-2612.33355.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.33345v1
+
+[Same Code, Different Behavior: A Controlled Mutation Study of Code--Documentation Inconsistency in Coding Agents](sources/arxiv-2612.33345.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.33162v1
+
+[VeriBRT: Plan-Guided, Evidence-Based Automated Bug Reproduction](sources/arxiv-2612.33162.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.33056v1
+
+[Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics](sources/arxiv-2612.33056.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.33053v1
+
+[From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses](sources/arxiv-2612.33053.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.33016v1
+
+[Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents](sources/arxiv-2612.33016.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.32895v1
+
+[Traceback to the Future: What Logs Add to LLM-Based Root-Cause Localization](sources/arxiv-2612.32895.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.32710v1
+
+[An Anatomy of Agent-Specific Bugs in LLM-Based Multi-Agent Systems](sources/arxiv-2612.32710.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.32326v1
+
+[MiaodaBench: Benchmarking End-to-End Application Construction](sources/arxiv-2612.32326.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.32257v1
+
+[Runtime Intervention for Reliable Coding Agents](sources/arxiv-2612.32257.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.32253v1
+
+[The Road to Merge: Factors and Early Predictors of Acceptance for Agent-Authored Pull Requests](sources/arxiv-2612.32253.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.32082v1
+
+[Learning to Evolve: Skill-Policy Co-Evolution for Self-Evolving Agents](sources/arxiv-2612.32082.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.31933v1
+
+[The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation](sources/arxiv-2612.31933.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.31789v1
+
+[Do Learned Correctness Evaluators Improve Cross-Generator Code Selection?](sources/arxiv-2612.31789.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.31761v1
+
+[Browser-Based Evaluation Can Overstate Gains in Web App Generation](sources/arxiv-2612.31761.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.31630v1
+
+[Mitigating Non-Determinism in LLM-Based Judges through Ensembling](sources/arxiv-2612.31630.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.30947v1
+
+[Inspectable Control for Structure-Preserving Software Regeneration](sources/arxiv-2612.30947.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.30917v1
+
+[Beyond AI for Software Engineering: When Agent Skills Leave the Codebase](sources/arxiv-2612.30917.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.30697v1
+
+[Canaries in the Harness: Investigating Instruction Compliance in Coding Agents](sources/arxiv-2612.30697.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.30583v1
+
+[DeeperSWE: Same Repository, Deeper Tasks for Coding Agents](sources/arxiv-2612.30583.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.30344v1
+
+[Same Question, Different Fault: Testing Agent Failure Attribution on Matched Traces](sources/arxiv-2612.30344.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.30302v1
+
+[Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents](sources/arxiv-2612.30302.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.30224v1
+
+[Small Coding Agents Fail at the Edit, Not the Search: An Error Budget for Gemma 4 on Grader-Faithful Software Tasks](sources/arxiv-2612.30224.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.30028v1
+
+[Measuring Solution Convergence in AI-Assisted Programming: Author-Controlled Validation and Cross-Context Evidence](sources/arxiv-2612.30028.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.29776v1
+
+[Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates](sources/arxiv-2612.29776.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.29676v1
+
+[Newer Models, Same Mistakes: Measuring Package Hallucination Across Successive Language Model Releases](sources/arxiv-2612.29676.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.29579v1
+
+[CVDP-Verified: Auditing Verifier Soundness, Automated Harness Repair, and Cross-Family Equivalence Gaps in Hardware LLM Benchmarks](sources/arxiv-2612.29579.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.28038v1
+
+[Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents](sources/arxiv-2612.28038.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.28010v1
+
+[ODFuse: Observation-Dependency-Guided Step Fusion for Efficient Tool-Use Agents](sources/arxiv-2612.28010.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.27996v1
+
+[Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions](sources/arxiv-2612.27996.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.27668v1
+
+[Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill](sources/arxiv-2612.27668.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.29455v1
+
+[Dependencies Discovered During Work: Evidence from Public Jira Histories and a Replay of Declared, Readiness-Aware Development Paths](sources/arxiv-2612.29455.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.27532v1
+
+[Penro Loop: The Endless Ascent Inside a Finite Context Window](sources/arxiv-2612.27532.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.26721v1
+
+[Remask to Repair: Efficient Test-Gated Edit-First Code Repair for Diffusion and Autoregressive Models](sources/arxiv-2612.26721.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.26329v1
+
+[STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning](sources/arxiv-2612.26329.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.26120v1
+
+[Why LLM Routing Is Hard](sources/arxiv-2612.26120.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.26092v1
+
+[Rechecking Root-Cause Analysis Benchmark Comparisons Without Reruns](sources/arxiv-2612.26092.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.25697v1
+
+[Claimed Fixed, Merged, but Verified? The Verification Gap in Security Review of Agent-Authored Pull Requests](sources/arxiv-2612.25697.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.25690v1
+
+[What does it cost an AI reviewer to find a bug?](sources/arxiv-2612.25690.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.24958v1
+
+[BoRSI: Brain-Oriented Recursive Self-Improvement for Agents](sources/arxiv-2612.24958.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.25269v1
+
+[Legate: Trust-Boundary Conformance Testing for AI-Integrated Software](sources/arxiv-2612.25269.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.23859v2
+
+[Hinge: Learning Efficient Long-Horizon Software Agents from Compaction Boundaries](sources/arxiv-2612.23859.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.23635v2
+
+[SkillSkepticBench: Auditing Skill Applicability and Precondition Gating via Counterfactual Pairs](sources/arxiv-2612.23635.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.22869v1
+
+[SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry](sources/arxiv-2612.22869.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.22670v1
+
+[RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement](sources/arxiv-2612.22670.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.22551v1
+
+[Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark](sources/arxiv-2612.22551.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.22397v1
+
+[The Hidden Domain Model: A Generative Benchmark for Domain Model Reconstruction from Incomplete Requirements](sources/arxiv-2612.22397.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.22284v1
+
+[Do AI-Generated Tests Verify Anything?](sources/arxiv-2612.22284.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.22175v2
+
+[Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls](sources/arxiv-2612.22175.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.21946v1
+
+[SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks](sources/arxiv-2612.21946.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.21797v1
+
+[From Retrieval to Prompt Construction: Diagnosing Information Loss in Single-Pass Bug Fixing](sources/arxiv-2612.21797.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.21382v2
+
+[AIRun: A Production Framework for Failure-Driven MCP Tool Evolution](sources/arxiv-2612.21382.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.21108v1
+
+[How Much Should the AI Write? Lessons from Rewriting TeX in Rust](sources/arxiv-2612.21108.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.25624v2
+
+[Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion](sources/arxiv-2612.25624.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.20495v1
+
+[What It Costs to Remember: The Energy of Cached Context in LLM Agents](sources/arxiv-2612.20495.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.19882v1
+
+[AI Agent Governance with Formal Verification](sources/arxiv-2612.19882.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.19864v1
+
+[Are We Testing the Target or the Stub? A Study of LLM-Generated Fuzz Harnesses for Autonomous Driving Software Stack](sources/arxiv-2612.19864.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.19492v1
+
+[Validate the Evaluator Before You Optimize: Scenario-Aware Diagnosis and Intervention for RAG-Based Software Systems](sources/arxiv-2612.19492.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.40654v1
+
+[Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS](sources/arxiv-2612.40654.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.39801v1
+
+[Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems](sources/arxiv-2612.39801.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.39739v1
+
+[The Harness: One Agent Harness for Anything that Acts](sources/arxiv-2612.39739.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.39353v1
+
+[Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate](sources/arxiv-2612.39353.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.38463v1
+
+[Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries](sources/arxiv-2612.38463.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.38377v1
+
+[Trace Bilevel Skills: Learning Reusable Agent Skills from Execution Traces](sources/arxiv-2612.38377.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.38059v1
+
+[AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows](sources/arxiv-2612.38059.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.38007v1
+
+[Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production](sources/arxiv-2612.38007.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.37318v1
+
+[Self-Improving Skills from Failure: Learning to Recover, Remember, and Evolve](sources/arxiv-2612.37318.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.36225v1
+
+[ProcEvo: Self-Evolving Multi-Agent Orchestration via Process-Guided Attribution](sources/arxiv-2612.36225.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.35142v1
+
+[When Agent Records Cannot Identify an Origin: Observational Equivalence, Evidence Dependency and Evaluative Reporting in Multi-Agent Incident Forensics](sources/arxiv-2612.35142.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.34304v1
+
+[O-Machine: Asynchronous Agent Harnesses for Persistent Intelligence](sources/arxiv-2612.34304.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.33864v1
+
+[S1Skills: Selecting Agent Skills with LLM-Judge Accuracy at Retrieval Speed](sources/arxiv-2612.33864.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.32888v1
+
+[Code2Anything: Agent Harness and World Model Co-Evolution](sources/arxiv-2612.32888.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.32722v1
+
+[When Visible Rules Fail: Rule Violations and Safeguards in Self-Evolving Agents](sources/arxiv-2612.32722.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.32668v2
+
+[SymbioSys: Co-Adapting Agentic Workflows and LLM Serving Capacity](sources/arxiv-2612.32668.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.32088v1
+
+[Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents](sources/arxiv-2612.32088.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.31822v1
+
+[Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement](sources/arxiv-2612.31822.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.30761v1
+
+[Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence](sources/arxiv-2612.30761.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.30126v1
+
+[SOCR: Applying CPU and Cluster Scheduling Strategies to Recursive Self-Improvement Workflow](sources/arxiv-2612.30126.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.29132v2
+
+[Recurva: Explicit Recursive Self-Improvement via Nested Loops](sources/arxiv-2612.29132.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.27214v2
+
+[Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development](sources/arxiv-2612.27214.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.26966v1
+
+[Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence](sources/arxiv-2612.26966.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.28492v1
+
+[Rules, Not Roles: Evolving Mechanisms for Collective Search in Multi-Agent MLE](sources/arxiv-2612.28492.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.24280v1
+
+[More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows](sources/arxiv-2612.24280.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.23623v1
+
+[RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement](sources/arxiv-2612.23623.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.23467v1
+
+[FalseLead: Auditing Research Records for Reliable AI Self-Improvement](sources/arxiv-2612.23467.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.22689v1
+
+[Evaluating Recursive Self-Improvement for Agent Token Efficiency](sources/arxiv-2612.22689.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.22073v2
+
+[AgentMerge: Topology-Agnostic Role Merging for Token-Efficient LLM-based Multi-Agent Systems](sources/arxiv-2612.22073.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.21771v1
+
+[RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?](sources/arxiv-2612.21771.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.20577v1
+
+[Consensus Without Verification: When Does Multi-Agent Debate Outperform Majority Voting?](sources/arxiv-2612.20577.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.20339v1
+
+[Decide on a Copy, Act on Behalf: What a Process Sandbox, Can and Cannot Guarantee for Self-Evolving Agents](sources/arxiv-2612.20339.md) · `catalog_import_only`
+
+## [2026-12-25] Imported 2612.19414v1
+
+[Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound](sources/arxiv-2612.19414.md) · `catalog_import_only`

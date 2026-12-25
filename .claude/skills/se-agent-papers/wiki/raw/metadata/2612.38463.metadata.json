@@ -1,0 +1,24 @@
+{
+  "arxiv_id": "2612.38463",
+  "version": "2612.38463v1",
+  "title": "Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries",
+  "authors": [
+    "Xing Zhang",
+    "Guanghui Wang",
+    "Yanwei Cui",
+    "Ziyuan Li",
+    "Wei Qiu",
+    "Fangwei Han",
+    "Bing Zhu",
+    "Peiyang He"
+  ],
+  "url": "https://arxiv.org/abs/2612.38463v1",
+  "source_url": "https://arxiv.org/pdf/2612.38463v1",
+  "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.CL"
+  ],
+  "published": "2026-12-23T07:09:23Z",
+  "updated": "2026-12-23T07:09:23Z"
+}

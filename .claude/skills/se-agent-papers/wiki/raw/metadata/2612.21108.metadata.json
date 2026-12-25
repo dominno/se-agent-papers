@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.21108",
+  "version": "2612.21108v1",
+  "title": "How Much Should the AI Write? Lessons from Rewriting TeX in Rust",
+  "authors": [
+    "Elliott Wen",
+    "Yu-Cheng Tu",
+    "Ewan Tempero"
+  ],
+  "url": "https://arxiv.org/abs/2612.21108v1",
+  "source_url": "https://arxiv.org/pdf/2612.21108v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-13T19:49:35Z",
+  "updated": "2026-12-13T19:49:35Z"
+}

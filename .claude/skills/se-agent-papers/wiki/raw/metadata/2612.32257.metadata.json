@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.32257",
+  "version": "2612.32257v1",
+  "title": "Runtime Intervention for Reliable Coding Agents",
+  "authors": [
+    "Zhonghao Jiang",
+    "Haoye Wang",
+    "Jiakun Liu",
+    "Meng Yan",
+    "David Lo",
+    "Zhongxin Liu"
+  ],
+  "url": "https://arxiv.org/abs/2612.32257v1",
+  "source_url": "https://arxiv.org/pdf/2612.32257v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI",
+    "cs.CL",
+    "cs.SE"
+  ],
+  "published": "2026-12-19T15:08:26Z",
+  "updated": "2026-12-19T15:08:26Z"
+}

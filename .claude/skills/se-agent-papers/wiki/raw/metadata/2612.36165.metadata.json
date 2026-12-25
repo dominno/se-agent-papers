@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.36165",
+  "version": "2612.36165v1",
+  "title": "CFR-bench: A benchmark for evaluating large language models on complex code reasoning",
+  "authors": [
+    "Ye Cao",
+    "Jiabao Zeng",
+    "Yujie Zheng",
+    "Jie Yang",
+    "Min Zhou"
+  ],
+  "url": "https://arxiv.org/abs/2612.36165v1",
+  "source_url": "https://arxiv.org/pdf/2612.36165v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI",
+    "cs.SE"
+  ],
+  "published": "2026-12-22T02:56:56Z",
+  "updated": "2026-12-22T02:56:56Z"
+}

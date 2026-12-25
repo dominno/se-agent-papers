@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.23467",
+  "version": "2612.23467v1",
+  "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
+  "authors": [
+    "Xingdi Yuan",
+    "Chang Su",
+    "Zigeng Xu",
+    "Raphael Tang",
+    "Hyunwoo Lee",
+    "Adam Vawda",
+    "Emine Yilmaz",
+    "Zhengyan Shi",
+    "Yao Lu"
+  ],
+  "url": "https://arxiv.org/abs/2612.23467v1",
+  "source_url": "https://arxiv.org/pdf/2612.23467v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.CL"
+  ],
+  "published": "2026-12-14T23:55:22Z",
+  "updated": "2026-12-14T23:55:22Z"
+}

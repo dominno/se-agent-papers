@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.30947",
+  "version": "2612.30947v1",
+  "title": "Inspectable Control for Structure-Preserving Software Regeneration",
+  "authors": [
+    "Alexey Gavrilov",
+    "Alan-Barsag Gazzaev",
+    "Mikhail Mozikov",
+    "Ilya Makarov",
+    "Sergey Muravyov"
+  ],
+  "url": "https://arxiv.org/abs/2612.30947v1",
+  "source_url": "https://arxiv.org/pdf/2612.30947v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.LG"
+  ],
+  "published": "2026-12-18T15:12:33Z",
+  "updated": "2026-12-18T15:12:33Z"
+}

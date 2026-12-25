@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.34047",
+  "version": "2612.34047v1",
+  "title": "Do LLMs and Coding Agents Know What to Ignore? An Empirical Study of Restricted and Outdated Information",
+  "authors": [
+    "Oussama Ben Sghaier",
+    "Kebin Delcourt",
+    "Houari Sahraoui"
+  ],
+  "url": "https://arxiv.org/abs/2612.34047v1",
+  "source_url": "https://arxiv.org/pdf/2612.34047v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-12-21T05:18:33Z",
+  "updated": "2026-12-21T05:18:33Z"
+}

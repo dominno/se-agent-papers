@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.19492",
+  "version": "2612.19492v1",
+  "title": "Validate the Evaluator Before You Optimize: Scenario-Aware Diagnosis and Intervention for RAG-Based Software Systems",
+  "authors": [
+    "Junyu Huo",
+    "Ziad Hamed",
+    "Armstrong Foundjem",
+    "Foutse Khomh"
+  ],
+  "url": "https://arxiv.org/abs/2612.19492v1",
+  "source_url": "https://arxiv.org/pdf/2612.19492v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-11T23:40:28Z",
+  "updated": "2026-12-11T23:40:28Z"
+}

@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.20577",
+  "version": "2612.20577v1",
+  "title": "Consensus Without Verification: When Does Multi-Agent Debate Outperform Majority Voting?",
+  "authors": [
+    "Qiaohong Zhang",
+    "Jialong Chen",
+    "Zhihai Hu",
+    "Chuan Chen"
+  ],
+  "url": "https://arxiv.org/abs/2612.20577v1",
+  "source_url": "https://arxiv.org/pdf/2612.20577v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI"
+  ],
+  "published": "2026-12-13T09:24:49Z",
+  "updated": "2026-12-13T09:24:49Z"
+}

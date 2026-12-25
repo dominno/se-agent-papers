@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.33959",
+  "version": "2612.33959v1",
+  "title": "Characterizing Human-Agent Dynamics in Agent-authored Pull Requests",
+  "authors": [
+    "Ziyou Li",
+    "Razvan Mihai Popescu",
+    "Maliheh Izadi"
+  ],
+  "url": "https://arxiv.org/abs/2612.33959v1",
+  "source_url": "https://arxiv.org/pdf/2612.33959v1",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-21T04:01:07Z",
+  "updated": "2026-12-21T04:01:07Z"
+}

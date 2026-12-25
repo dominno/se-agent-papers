@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.31789",
+  "version": "2612.31789v1",
+  "title": "Do Learned Correctness Evaluators Improve Cross-Generator Code Selection?",
+  "authors": [
+    "Salma Roshdy Aly",
+    "Hussein Assaf",
+    "Ziad Kobti"
+  ],
+  "url": "https://arxiv.org/abs/2612.31789v1",
+  "source_url": "https://arxiv.org/pdf/2612.31789v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-12-19T00:30:44Z",
+  "updated": "2026-12-19T00:30:44Z"
+}

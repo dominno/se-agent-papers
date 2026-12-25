@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.30302",
+  "version": "2612.30302v1",
+  "title": "Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents",
+  "authors": [
+    "Haoran Li",
+    "Yulin Chen",
+    "Yuxuan Liu",
+    "Wenbin Hu",
+    "Huihao Jing",
+    "Haochen Shi",
+    "Sirui Zhang",
+    "Sirui Han",
+    "Shuai Wang",
+    "Yangqiu Song"
+  ],
+  "url": "https://arxiv.org/abs/2612.30302v1",
+  "source_url": "https://arxiv.org/pdf/2612.30302v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "published": "2026-12-18T08:40:30Z",
+  "updated": "2026-12-18T08:40:30Z"
+}

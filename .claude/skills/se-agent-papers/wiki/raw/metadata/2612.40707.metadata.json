@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.40707",
+  "version": "2612.40707v1",
+  "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+  "authors": [
+    "Yixuan Tang",
+    "Yi Yang"
+  ],
+  "url": "https://arxiv.org/abs/2612.40707v1",
+  "source_url": "https://arxiv.org/pdf/2612.40707v1",
+  "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "categories": [
+    "cs.CL"
+  ],
+  "published": "2026-12-24T10:04:44Z",
+  "updated": "2026-12-24T10:04:44Z"
+}

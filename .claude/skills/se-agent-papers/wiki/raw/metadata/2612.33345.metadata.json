@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.33345",
+  "version": "2612.33345v1",
+  "title": "Same Code, Different Behavior: A Controlled Mutation Study of Code--Documentation Inconsistency in Coding Agents",
+  "authors": [
+    "Zongyi Lyu",
+    "Congying Xu",
+    "Zhenlan Ji",
+    "Songqiang Chen",
+    "Liwen Wang",
+    "Yige Chen",
+    "Shuai Wang",
+    "Shing-Chi Cheung"
+  ],
+  "url": "https://arxiv.org/abs/2612.33345v1",
+  "source_url": "https://arxiv.org/pdf/2612.33345v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-20T14:53:04Z",
+  "updated": "2026-12-20T14:53:04Z"
+}

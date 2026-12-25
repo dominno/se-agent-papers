@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2612.20339",
+  "version": "2612.20339v1",
+  "title": "Decide on a Copy, Act on Behalf: What a Process Sandbox, Can and Cannot Guarantee for Self-Evolving Agents",
+  "authors": [
+    "Yusheng Zheng",
+    "Wenhui Zhang",
+    "Cong Wang"
+  ],
+  "url": "https://arxiv.org/abs/2612.20339v1",
+  "source_url": "https://arxiv.org/pdf/2612.20339v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.OS",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "published": "2026-12-13T01:18:09Z",
+  "updated": "2026-12-13T01:18:09Z"
+}

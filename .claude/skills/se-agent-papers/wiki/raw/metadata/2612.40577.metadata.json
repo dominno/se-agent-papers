@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.40577",
+  "version": "2612.40577v1",
+  "title": "Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists",
+  "authors": [
+    "Zijing Wu",
+    "Honghua Dong",
+    "Guo An",
+    "Yuhao Yan",
+    "Xiang Wang",
+    "Qi Tian"
+  ],
+  "url": "https://arxiv.org/abs/2612.40577v1",
+  "source_url": "https://arxiv.org/pdf/2612.40577v1",
+  "license_url": "http://creativecommons.org/licenses/by-sa/4.0/",
+  "categories": [
+    "cs.AI"
+  ],
+  "published": "2026-12-24T08:34:25Z",
+  "updated": "2026-12-24T08:34:25Z"
+}

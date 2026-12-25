@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.36371",
+  "version": "2612.36371v1",
+  "title": "From Design Choices to Engineering Risks: A Large-Scale Empirical Study of Best Practices and Code Smells in Developer-Facing Open-Source Agent Frameworks",
+  "authors": [
+    "Yibo Zhai",
+    "Shenao Wang",
+    "Junjun Si",
+    "Yanjie Zhao",
+    "Weiguo Lin",
+    "Haoyu Wang"
+  ],
+  "url": "https://arxiv.org/abs/2612.36371v1",
+  "source_url": "https://arxiv.org/pdf/2612.36371v1",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-22T06:21:56Z",
+  "updated": "2026-12-22T06:21:56Z"
+}

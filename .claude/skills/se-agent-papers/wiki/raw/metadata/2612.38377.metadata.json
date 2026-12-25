@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2612.38377",
+  "version": "2612.38377v1",
+  "title": "Trace Bilevel Skills: Learning Reusable Agent Skills from Execution Traces",
+  "authors": [
+    "QingChang Ma",
+    "Hui Ma",
+    "Fei Xing",
+    "Yang Xu",
+    "Yang Jiao"
+  ],
+  "url": "https://arxiv.org/abs/2612.38377v1",
+  "source_url": "https://arxiv.org/pdf/2612.38377v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI"
+  ],
+  "published": "2026-12-23T05:34:27Z",
+  "updated": "2026-12-23T05:34:27Z"
+}

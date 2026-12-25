@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.28010",
+  "version": "2612.28010v1",
+  "title": "ODFuse: Observation-Dependency-Guided Step Fusion for Efficient Tool-Use Agents",
+  "authors": [
+    "Hyunwoo Jung",
+    "Sieun Park",
+    "Minkyu Shim",
+    "Youngki Lee"
+  ],
+  "url": "https://arxiv.org/abs/2612.28010v1",
+  "source_url": "https://arxiv.org/pdf/2612.28010v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.SE"
+  ],
+  "published": "2026-12-17T06:28:09Z",
+  "updated": "2026-12-17T06:28:09Z"
+}

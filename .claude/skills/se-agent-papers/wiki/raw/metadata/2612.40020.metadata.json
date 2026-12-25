@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.40020",
+  "version": "2612.40020v1",
+  "title": "MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory",
+  "authors": [
+    "Amin Nikanjam",
+    "Ching-Ting Tsai",
+    "Bradley Rose",
+    "Soroosh Shahtalebi"
+  ],
+  "url": "https://arxiv.org/abs/2612.40020v1",
+  "source_url": "https://arxiv.org/pdf/2612.40020v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.NE",
+    "cs.LG",
+    "cs.SE"
+  ],
+  "published": "2026-12-23T21:52:53Z",
+  "updated": "2026-12-23T21:52:53Z"
+}

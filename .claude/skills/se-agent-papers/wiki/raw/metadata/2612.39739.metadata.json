@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.39739",
+  "version": "2612.39739v1",
+  "title": "The Harness: One Agent Harness for Anything that Acts",
+  "authors": [
+    "Sihan Xu",
+    "Zilin Wang",
+    "Hui Shen",
+    "Zhengjie Xu",
+    "Weiyang Jin",
+    "Yuwei Niu",
+    "Ye Li",
+    "Jiechen Zhang",
+    "Yinpei Dai",
+    "Yunhao Luo",
+    "Wenhao Chai",
+    "Xuweiyi Chen",
+    "Ziwei Liu",
+    "Stella X. Yu"
+  ],
+  "url": "https://arxiv.org/abs/2612.39739v1",
+  "source_url": "https://arxiv.org/pdf/2612.39739v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.CV"
+  ],
+  "published": "2026-12-23T18:52:51Z",
+  "updated": "2026-12-23T18:52:51Z"
+}

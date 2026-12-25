@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.35810",
+  "version": "2612.35810v1",
+  "title": "On the Relationship Between Behavioural Instruction Artifacts and Requirements in LLM-Based Systems",
+  "authors": [
+    "Hugo Villamizar",
+    "Jannik Fischbach",
+    "Andreas Vogelsang",
+    "Daniel Mendez"
+  ],
+  "url": "https://arxiv.org/abs/2612.35810v1",
+  "source_url": "https://arxiv.org/pdf/2612.35810v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-21T20:28:08Z",
+  "updated": "2026-12-21T20:28:08Z"
+}

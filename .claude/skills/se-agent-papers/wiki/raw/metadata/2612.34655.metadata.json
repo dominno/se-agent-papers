@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.34655",
+  "version": "2612.34655v1",
+  "title": "Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization",
+  "authors": [
+    "Peisong Wang",
+    "Aochuan Chen",
+    "Fangwen Mu",
+    "Zhitao Wang",
+    "Zinan Zheng",
+    "Heng Chang",
+    "Jun Zhou",
+    "Long Wang",
+    "Jia Li"
+  ],
+  "url": "https://arxiv.org/abs/2612.34655v1",
+  "source_url": "https://arxiv.org/pdf/2612.34655v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.CL"
+  ],
+  "published": "2026-12-21T12:25:13Z",
+  "updated": "2026-12-21T12:25:13Z"
+}

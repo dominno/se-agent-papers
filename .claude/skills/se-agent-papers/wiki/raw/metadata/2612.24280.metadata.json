@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.24280",
+  "version": "2612.24280v1",
+  "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+  "authors": [
+    "Enhao Huang",
+    "Nanjun Zhou",
+    "Yiming Li",
+    "Mengze Hong",
+    "Benying Tan",
+    "Zhan Qin",
+    "Kui Ren"
+  ],
+  "url": "https://arxiv.org/abs/2612.24280v1",
+  "source_url": "https://arxiv.org/pdf/2612.24280v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.CL",
+    "cs.MA"
+  ],
+  "published": "2026-12-15T11:35:58Z",
+  "updated": "2026-12-15T11:35:58Z"
+}

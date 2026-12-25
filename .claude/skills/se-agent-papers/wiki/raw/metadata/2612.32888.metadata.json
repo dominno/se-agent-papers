@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.32888",
+  "version": "2612.32888v1",
+  "title": "Code2Anything: Agent Harness and World Model Co-Evolution",
+  "authors": [
+    "Ziyang Xu",
+    "Wei Wu",
+    "Zeyu Zhang",
+    "Ling Shao",
+    "Hao Tang"
+  ],
+  "url": "https://arxiv.org/abs/2612.32888v1",
+  "source_url": "https://arxiv.org/pdf/2612.32888v1",
+  "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.CV"
+  ],
+  "published": "2026-12-20T05:40:45Z",
+  "updated": "2026-12-20T05:40:45Z"
+}

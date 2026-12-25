@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.23623",
+  "version": "2612.23623v1",
+  "title": "RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement",
+  "authors": [
+    "Kaizhi Xu",
+    "Xiaohan Wang",
+    "Yuliang Zhang",
+    "Yunzhe Liu",
+    "Miao Su",
+    "Jinyan Su",
+    "Guijia Zhang",
+    "Chad Shi",
+    "Jiabin Tang"
+  ],
+  "url": "https://arxiv.org/abs/2612.23623v1",
+  "source_url": "https://arxiv.org/pdf/2612.23623v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI",
+    "cs.CL"
+  ],
+  "published": "2026-12-15T02:55:24Z",
+  "updated": "2026-12-15T02:55:24Z"
+}

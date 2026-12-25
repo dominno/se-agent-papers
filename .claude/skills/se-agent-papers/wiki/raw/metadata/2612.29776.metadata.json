@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.29776",
+  "version": "2612.29776v1",
+  "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+  "authors": [
+    "Mariyam Mohamed Ayoob"
+  ],
+  "url": "https://arxiv.org/abs/2612.29776v1",
+  "source_url": "https://arxiv.org/pdf/2612.29776v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.CL",
+    "cs.SE"
+  ],
+  "published": "2026-12-17T23:29:32Z",
+  "updated": "2026-12-17T23:29:32Z"
+}

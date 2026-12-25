@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.33372",
+  "version": "2612.33372v1",
+  "title": "FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks",
+  "authors": [
+    "Qihang Peng",
+    "Jiawen Qian",
+    "Chunjiang Ge",
+    "Yuchong Sun",
+    "Chenye Yang",
+    "Dian Zheng",
+    "Xuhong Huang",
+    "Hang Zhang",
+    "Shuai Bai",
+    "Que Shen",
+    "Dayiheng Liu",
+    "Hongsheng Li"
+  ],
+  "url": "https://arxiv.org/abs/2612.33372v1",
+  "source_url": "https://arxiv.org/pdf/2612.33372v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI",
+    "cs.GR"
+  ],
+  "published": "2026-12-20T15:13:28Z",
+  "updated": "2026-12-20T15:13:28Z"
+}

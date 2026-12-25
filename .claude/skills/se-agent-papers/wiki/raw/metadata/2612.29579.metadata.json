@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.29579",
+  "version": "2612.29579v1",
+  "title": "CVDP-Verified: Auditing Verifier Soundness, Automated Harness Repair, and Cross-Family Equivalence Gaps in Hardware LLM Benchmarks",
+  "authors": [
+    "Veni Mohan"
+  ],
+  "url": "https://arxiv.org/abs/2612.29579v1",
+  "source_url": "https://arxiv.org/pdf/2612.29579v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AR"
+  ],
+  "published": "2026-12-17T19:37:50Z",
+  "updated": "2026-12-17T19:37:50Z"
+}

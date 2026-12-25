@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.20495",
+  "version": "2612.20495v1",
+  "title": "What It Costs to Remember: The Energy of Cached Context in LLM Agents",
+  "authors": [
+    "Mekhala Hithyshini Sreenivasa"
+  ],
+  "url": "https://arxiv.org/abs/2612.20495v1",
+  "source_url": "https://arxiv.org/pdf/2612.20495v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.DC",
+    "cs.LG",
+    "cs.PF"
+  ],
+  "published": "2026-12-13T07:05:59Z",
+  "updated": "2026-12-13T07:05:59Z"
+}

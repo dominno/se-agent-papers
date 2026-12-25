@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.41320",
+  "version": "2612.41320v1",
+  "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
+  "authors": [
+    "Lang Hong Nguyet Anh",
+    "Ho Viet Duc Luong"
+  ],
+  "url": "https://arxiv.org/abs/2612.41320v1",
+  "source_url": "https://arxiv.org/pdf/2612.41320v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.CL"
+  ],
+  "published": "2026-12-24T17:46:25Z",
+  "updated": "2026-12-24T17:46:25Z"
+}

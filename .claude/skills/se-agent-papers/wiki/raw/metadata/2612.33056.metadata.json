@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.33056",
+  "version": "2612.33056v1",
+  "title": "Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics",
+  "authors": [
+    "Wenhao Yuan",
+    "Chenchen Lin",
+    "Jian Chen",
+    "Jinfeng Xu",
+    "Shujie Li",
+    "Edith Cheuk-Han Ngai"
+  ],
+  "url": "https://arxiv.org/abs/2612.33056v1",
+  "source_url": "https://arxiv.org/pdf/2612.33056v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.SE"
+  ],
+  "published": "2026-12-20T09:22:23Z",
+  "updated": "2026-12-20T09:22:23Z"
+}

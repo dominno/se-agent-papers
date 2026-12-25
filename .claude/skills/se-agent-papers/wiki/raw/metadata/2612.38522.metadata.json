@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.38522",
+  "version": "2612.38522v1",
+  "title": "Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development",
+  "authors": [
+    "Yujian Liu",
+    "Guancheng Lu",
+    "Jacky Wai Keung",
+    "Xiao Yu",
+    "Xing Hu",
+    "Xin Xia"
+  ],
+  "url": "https://arxiv.org/abs/2612.38522v1",
+  "source_url": "https://arxiv.org/pdf/2612.38522v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-23T08:00:34Z",
+  "updated": "2026-12-23T08:00:34Z"
+}

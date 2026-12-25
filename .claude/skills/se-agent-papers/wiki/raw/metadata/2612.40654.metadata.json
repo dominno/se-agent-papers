@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.40654",
+  "version": "2612.40654v1",
+  "title": "Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS",
+  "authors": [
+    "Jyoti Leeka"
+  ],
+  "url": "https://arxiv.org/abs/2612.40654v1",
+  "source_url": "https://arxiv.org/pdf/2612.40654v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.DB",
+    "cs.AI"
+  ],
+  "published": "2026-12-24T09:21:32Z",
+  "updated": "2026-12-24T09:21:32Z"
+}

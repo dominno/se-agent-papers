@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.27996",
+  "version": "2612.27996v1",
+  "title": "Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions",
+  "authors": [
+    "Qichang Zheng",
+    "Xiang Gu",
+    "Pinxue Guo",
+    "Junlinfeng Hai",
+    "Kekun Han",
+    "Zhenhua Han",
+    "Kai Hu",
+    "Bingxuan Li",
+    "Jipeng Li",
+    "Yihuan Liu",
+    "Wei Shen",
+    "Xiaoxing Wang",
+    "Chaoyun Zhang",
+    "Xinyue Zhang",
+    "Rui Zheng"
+  ],
+  "url": "https://arxiv.org/abs/2612.27996v1",
+  "source_url": "https://arxiv.org/pdf/2612.27996v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI",
+    "cs.OS"
+  ],
+  "published": "2026-12-17T06:14:29Z",
+  "updated": "2026-12-17T06:14:29Z"
+}

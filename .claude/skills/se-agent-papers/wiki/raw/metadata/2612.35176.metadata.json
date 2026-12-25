@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.35176",
+  "version": "2612.35176v1",
+  "title": "What Passing Tests Fail to Reveal About Automated C-to-Rust Translation",
+  "authors": [
+    "Sadegh AlMahdi Kazemi Zarkouei",
+    "Ali Shokri"
+  ],
+  "url": "https://arxiv.org/abs/2612.35176v1",
+  "source_url": "https://arxiv.org/pdf/2612.35176v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-21T16:43:13Z",
+  "updated": "2026-12-21T16:43:13Z"
+}

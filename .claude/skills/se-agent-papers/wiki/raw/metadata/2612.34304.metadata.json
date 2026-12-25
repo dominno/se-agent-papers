@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.34304",
+  "version": "2612.34304v1",
+  "title": "O-Machine: Asynchronous Agent Harnesses for Persistent Intelligence",
+  "authors": [
+    "Xiaohang Nie",
+    "Zhengxi Yu",
+    "Youling Xiang",
+    "Zihan Guo",
+    "Hanwen Zhu",
+    "Yuanjian Zhou",
+    "Weinan Zhang"
+  ],
+  "url": "https://arxiv.org/abs/2612.34304v1",
+  "source_url": "https://arxiv.org/pdf/2612.34304v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI",
+    "cs.DC"
+  ],
+  "published": "2026-12-21T08:41:31Z",
+  "updated": "2026-12-21T08:41:31Z"
+}

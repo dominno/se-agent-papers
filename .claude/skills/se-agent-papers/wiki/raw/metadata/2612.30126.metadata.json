@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2612.30126",
+  "version": "2612.30126v1",
+  "title": "SOCR: Applying CPU and Cluster Scheduling Strategies to Recursive Self-Improvement Workflow",
+  "authors": [
+    "Yanyu Ren",
+    "Xizheng Wang",
+    "Li Chen",
+    "Dan Li",
+    "Zihan Yan",
+    "Rui Yan"
+  ],
+  "url": "https://arxiv.org/abs/2612.30126v1",
+  "source_url": "https://arxiv.org/pdf/2612.30126v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.DC",
+    "cs.LG"
+  ],
+  "published": "2026-12-18T06:20:27Z",
+  "updated": "2026-12-18T06:20:27Z"
+}
