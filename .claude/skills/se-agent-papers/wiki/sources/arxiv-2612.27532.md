@@ -21,3 +21,15 @@ ingested: "2026-12-25"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://arxiv.org/licenses/nonexclusive-distrib/1.0/) · [Source metadata](../raw/metadata/2612.27532.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Context management](../concepts/context-window.md), [Software engineering and agent systems](../concepts/software-engineering.md)
+
+**Topic synopsis.** A research paper indexed for context management, software engineering and agent systems. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Investigates an agent-loop design that addresses rising inference expense, context capacity limits, and interference from superseded execution history.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.27532v1](https://arxiv.org/abs/2612.27532v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

@@ -6,6 +6,7 @@ import json
 import re
 import sys
 from paper_storage import FULLTEXT, METADATA, ROOT, WIKI
+from topic_index import search_terms
 
 VERSION = re.compile(r"(?P<id>\d{4}\.\d{4,5})v(?P<number>\d+)")
 IDENTIFIER = re.compile(r"(?:arxiv:\s*|https?://arxiv.org/(?:pdf|abs)/)?(\d{4}\.\d{4,5})(v\d+)?(?:\.pdf)?(?:#page=[1-9]\d*)?", re.I)
@@ -96,8 +97,16 @@ def article_search(record, report, version, phrase, words, identifier, capture):
         title_weight = 15 if normalize(title.partition(":")[0]) == phrase else 12
         add_field("title", title_weight, match_quality(title, phrase, words))
         catalog_text = " ".join([record.get("category", ""), *record.get("concepts", []),
-                                 record.get("summary_en", record.get("summary_pl", ""))])
+                                 record.get("summary_en", record.get("summary_pl", "")),
+                                 record.get("navigation", {}).get("synopsis", ""),
+                                 record.get("navigation", {}).get("editorial_synopsis", "")])
         add_field("catalog", 8, match_quality(catalog_text, phrase, words))
+        # Do not synthesize a topic hit by joining synonyms from unrelated topics.
+        # A controlled label/alias can rank above a broad catalog/card mention,
+        # but an exact title remains stronger.
+        topic_quality = max((match_quality(search_terms([key]), phrase, words)
+                             for key in record.get("concepts", [])), default=0)
+        add_field("topics", 10, topic_quality)
         for name, path in (("card", card), ("report", report)):
             if not path or not path.is_file():
                 continue

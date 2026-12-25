@@ -21,3 +21,15 @@ ingested: "2026-12-18"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://creativecommons.org/licenses/by/4.0/) · [Source metadata](../raw/metadata/2612.26833.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Agent skills](../concepts/agent-skills.md), [Agent and LLM benchmarks](../concepts/benchmarks.md), [Coding agents](../concepts/coding-agents.md), [Debugging and repair](../concepts/debugging.md), [Workflow optimization](../concepts/workflow-optimization.md)
+
+**Topic synopsis.** A research paper indexed for agent skills, agent and llm benchmarks, coding agents, debugging and repair, workflow optimization. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Proposes diagnostic evaluation of skill libraries before broader adoption, examining whether relevant procedures reach agents and benefit their behavior.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.26833v1](https://arxiv.org/abs/2612.26833v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

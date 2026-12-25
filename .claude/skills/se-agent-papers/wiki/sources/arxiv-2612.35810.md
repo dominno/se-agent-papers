@@ -21,3 +21,15 @@ ingested: "2026-12-25"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://creativecommons.org/licenses/by/4.0/) · [Source metadata](../raw/metadata/2612.35810.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Specification-driven development](../concepts/specification-driven-development.md), [Agent roles](../concepts/agent-roles.md)
+
+**Topic synopsis.** A research paper indexed for specification-driven development, agent roles. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Explores how natural-language prompt templates, agent definitions, tool descriptions, and orchestration instructions represent behavioral requirements in software systems.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.35810v1](https://arxiv.org/abs/2612.35810v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

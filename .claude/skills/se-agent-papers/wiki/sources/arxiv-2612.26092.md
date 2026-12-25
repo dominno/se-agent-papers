@@ -21,3 +21,15 @@ ingested: "2026-12-25"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://arxiv.org/licenses/nonexclusive-distrib/1.0/) · [Source metadata](../raw/metadata/2612.26092.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Agent and LLM benchmarks](../concepts/benchmarks.md), [Debugging and repair](../concepts/debugging.md), [Agent observability](../concepts/observability.md), [Experiment reproducibility](../concepts/comparison-and-reproducibility.md)
+
+**Topic synopsis.** A benchmark or dataset indexed for agent and llm benchmarks, debugging and repair, agent observability, experiment reproducibility. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Proposes certificates for reassessing root-cause analysis benchmark comparisons after changes to records, labels, or metrics without necessarily rerunning methods.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.26092v1](https://arxiv.org/abs/2612.26092v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

@@ -21,3 +21,15 @@ ingested: "2026-12-25"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://creativecommons.org/licenses/by/4.0/) · [Source metadata](../raw/metadata/2612.21108.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Software maintainability and refactoring](../concepts/software-maintainability.md)
+
+**Topic synopsis.** A research paper indexed for software maintainability and refactoring. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Reports a legacy-modernization case study examining AI-assisted reimplementation of pdfTeX in Rust while preserving established compatibility requirements.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.21108v1](https://arxiv.org/abs/2612.21108v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

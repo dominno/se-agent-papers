@@ -21,3 +21,15 @@ ingested: "2026-12-25"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://creativecommons.org/licenses/by-nc-sa/4.0/) · [Source metadata](../raw/metadata/2612.34164.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Game development](../concepts/game-development.md), [Coding agents](../concepts/coding-agents.md), [Acceptance testing](../concepts/acceptance-testing.md), [Agent and LLM benchmarks](../concepts/benchmarks.md)
+
+**Topic synopsis.** A research paper indexed for game development, coding agents, acceptance testing, agent and llm benchmarks. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Benchmarks game feature implementation and repair requirements that span input, physical simulation, gameplay rules, lifecycles, and visible feedback.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.34164v1](https://arxiv.org/abs/2612.34164v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

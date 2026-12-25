@@ -21,3 +21,15 @@ ingested: "2026-12-25"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://arxiv.org/licenses/nonexclusive-distrib/1.0/) · [Source metadata](../raw/metadata/2612.35176.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Debugging and repair](../concepts/debugging.md), [Agent observability](../concepts/observability.md), [Agent and LLM benchmarks](../concepts/benchmarks.md)
+
+**Topic synopsis.** A research paper indexed for debugging and repair, agent observability, agent and llm benchmarks. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Investigates automated C-to-Rust migration quality beyond passing tests, focusing on semantic preservation and whether transformations achieve intended safety improvements.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.35176v1](https://arxiv.org/abs/2612.35176v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

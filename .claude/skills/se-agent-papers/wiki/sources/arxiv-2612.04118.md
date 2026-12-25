@@ -21,3 +21,15 @@ ingested: "2026-12-11"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://creativecommons.org/licenses/by/4.0/) · [Source metadata](../raw/metadata/2612.04118.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Workflow optimization](../concepts/workflow-optimization.md), [Agent and LLM benchmarks](../concepts/benchmarks.md), [Agent observability](../concepts/observability.md)
+
+**Topic synopsis.** A research paper indexed for workflow optimization, agent and llm benchmarks, agent observability. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Uses component-level comparisons between successful and unsuccessful runs to identify divergence points when agent deployments switch underlying models.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.04118v1](https://arxiv.org/abs/2612.04118v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

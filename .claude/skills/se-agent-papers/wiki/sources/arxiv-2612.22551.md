@@ -21,3 +21,15 @@ ingested: "2026-12-25"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://creativecommons.org/licenses/by/4.0/) · [Source metadata](../raw/metadata/2612.22551.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Agent and LLM benchmarks](../concepts/benchmarks.md), [Context management](../concepts/context-window.md), [Memory evaluation](../concepts/memory-evaluation.md), [Coding agents](../concepts/coding-agents.md)
+
+**Topic synopsis.** A benchmark or dataset indexed for agent and llm benchmarks, context management, memory evaluation, coding agents. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Benchmarks context compression based on whether required source evidence remains available rather than evaluating compression ratios and task scores alone.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.22551v1](https://arxiv.org/abs/2612.22551v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

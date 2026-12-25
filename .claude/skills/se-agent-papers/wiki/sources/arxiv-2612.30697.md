@@ -21,3 +21,15 @@ ingested: "2026-12-25"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://arxiv.org/licenses/nonexclusive-distrib/1.0/) · [Source metadata](../raw/metadata/2612.30697.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Prompt optimization](../concepts/prompt-optimization.md), [Coding agents](../concepts/coding-agents.md), [LLM-as-a-judge](../concepts/llm-as-judge.md)
+
+**Topic synopsis.** A research paper indexed for prompt optimization, coding agents, llm-as-a-judge. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Studies whether planted automatically checkable instructions provide useful evidence of compliance with broader repository-level development rules.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.30697v1](https://arxiv.org/abs/2612.30697v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

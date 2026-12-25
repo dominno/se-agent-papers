@@ -21,3 +21,15 @@ ingested: "2026-12-11"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://creativecommons.org/publicdomain/zero/1.0/) · [Source metadata](../raw/metadata/2612.17282.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Software maintainability and refactoring](../concepts/software-maintainability.md), [Coding agents](../concepts/coding-agents.md), [Software engineering and agent systems](../concepts/software-engineering.md)
+
+**Topic synopsis.** A research paper indexed for software maintainability and refactoring, coding agents, software engineering and agent systems. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Examines how developers express refactoring requirements in pull requests and how coding agents interpret and respond to those requests.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.17282v1](https://arxiv.org/abs/2612.17282v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

@@ -586,3 +586,49 @@
 {"id": "arxiv:2612.20577", "type": "paper", "title": "Consensus Without Verification: When Does Multi-Agent Debate Outperform Majority Voting?"}
 {"id": "arxiv:2612.20339", "type": "paper", "title": "Decide on a Copy, Act on Behalf: What a Process Sandbox, Can and Cannot Guarantee for Self-Evolving Agents"}
 {"id": "arxiv:2612.19414", "type": "paper", "title": "Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound"}
+{"id": "concept:finding-2305-14627-1", "type": "concept", "title": "Finding 2305.14627-1"}
+{"id": "concept:finding-2305-14627-2", "type": "concept", "title": "Finding 2305.14627-2"}
+{"id": "concept:finding-2305-14627-3", "type": "concept", "title": "Finding 2305.14627-3"}
+{"id": "concept:finding-2310-03714-1", "type": "concept", "title": "Finding 2310.03714-1"}
+{"id": "concept:finding-2310-03714-2", "type": "concept", "title": "Finding 2310.03714-2"}
+{"id": "concept:finding-2310-03714-3", "type": "concept", "title": "Finding 2310.03714-3"}
+{"id": "concept:finding-2310-08560-1", "type": "concept", "title": "Finding 2310.08560-1"}
+{"id": "concept:finding-2310-08560-2", "type": "concept", "title": "Finding 2310.08560-2"}
+{"id": "concept:finding-2310-08560-3", "type": "concept", "title": "Finding 2310.08560-3"}
+{"id": "concept:finding-2401-18059-1", "type": "concept", "title": "Finding 2401.18059-1"}
+{"id": "concept:finding-2401-18059-2", "type": "concept", "title": "Finding 2401.18059-2"}
+{"id": "concept:finding-2401-18059-3", "type": "concept", "title": "Finding 2401.18059-3"}
+{"id": "concept:finding-2403-10059-1", "type": "concept", "title": "Finding 2403.10059-1"}
+{"id": "concept:finding-2403-10059-2", "type": "concept", "title": "Finding 2403.10059-2"}
+{"id": "concept:finding-2403-10059-3", "type": "concept", "title": "Finding 2403.10059-3"}
+{"id": "concept:finding-2404-16130-1", "type": "concept", "title": "Finding 2404.16130-1"}
+{"id": "concept:finding-2404-16130-2", "type": "concept", "title": "Finding 2404.16130-2"}
+{"id": "concept:finding-2404-16130-3", "type": "concept", "title": "Finding 2404.16130-3"}
+{"id": "concept:finding-2408-04682-1", "type": "concept", "title": "Finding 2408.04682-1"}
+{"id": "concept:finding-2408-04682-2", "type": "concept", "title": "Finding 2408.04682-2"}
+{"id": "concept:finding-2408-04682-3", "type": "concept", "title": "Finding 2408.04682-3"}
+{"id": "concept:finding-2408-08067-1", "type": "concept", "title": "Finding 2408.08067-1"}
+{"id": "concept:finding-2408-08067-2", "type": "concept", "title": "Finding 2408.08067-2"}
+{"id": "concept:finding-2408-08067-3", "type": "concept", "title": "Finding 2408.08067-3"}
+{"id": "concept:finding-2410-10813-1", "type": "concept", "title": "Finding 2410.10813-1"}
+{"id": "concept:finding-2410-10813-2", "type": "concept", "title": "Finding 2410.10813-2"}
+{"id": "concept:finding-2410-10813-3", "type": "concept", "title": "Finding 2410.10813-3"}
+{"id": "concept:pattern-claim-level-rag-diagnostics", "type": "concept", "title": "Claim-level RAG diagnostics"}
+{"id": "concept:pattern-evidence-linked-generation", "type": "concept", "title": "Evidence-linked generation"}
+{"id": "concept:pattern-global-sensemaking-via-graph-communities", "type": "concept", "title": "Global sensemaking via graph communities"}
+{"id": "concept:pattern-hierarchical-long-document-retrieval", "type": "concept", "title": "Hierarchical long-document retrieval"}
+{"id": "concept:pattern-measured-prompt-optimization", "type": "concept", "title": "Measured prompt optimization"}
+{"id": "concept:pattern-memory-freshness-check", "type": "concept", "title": "Memory freshness check"}
+{"id": "concept:pattern-memory-tiering", "type": "concept", "title": "Memory tiering"}
+{"id": "concept:pattern-selective-retrieval-gate", "type": "concept", "title": "Selective retrieval gate"}
+{"id": "concept:pattern-state-based-agent-benchmark", "type": "concept", "title": "State-based agent benchmark"}
+{"id": "concept:agent-governance", "type": "concept", "title": "AI agent governance"}
+{"id": "concept:animation-and-video", "type": "concept", "title": "Animation and video production"}
+{"id": "concept:code-review", "type": "concept", "title": "Code review"}
+{"id": "concept:formal-verification", "type": "concept", "title": "Formal verification and proof"}
+{"id": "concept:game-development", "type": "concept", "title": "Game development"}
+{"id": "concept:software-engineering", "type": "concept", "title": "Software engineering and agent systems"}
+{"id": "concept:software-maintainability", "type": "concept", "title": "Software maintainability and refactoring"}
+{"id": "concept:specification-driven-development", "type": "concept", "title": "Specification-driven development"}
+{"id": "concept:static-analysis", "type": "concept", "title": "Static analysis and code reliability"}
+{"id": "concept:test-optimization", "type": "concept", "title": "Test suite optimization"}

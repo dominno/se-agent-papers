@@ -21,3 +21,15 @@ ingested: "2026-12-18"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://creativecommons.org/licenses/by/4.0/) · [Source metadata](../raw/metadata/2612.25276.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Agent and LLM benchmarks](../concepts/benchmarks.md), [Animation and video production](../concepts/animation-and-video.md), [Coding agents](../concepts/coding-agents.md), [Stateful tool use](../concepts/stateful-tool-use.md), [Workflow optimization](../concepts/workflow-optimization.md)
+
+**Topic synopsis.** A benchmark or dataset indexed for agent and llm benchmarks, animation and video production, coding agents, stateful tool use, workflow optimization. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Audits whether benchmark graders enforce sufficient final-state constraints using controlled mutations in video-editing scenarios.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.25276v1](https://arxiv.org/abs/2612.25276v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

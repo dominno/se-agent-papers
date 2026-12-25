@@ -21,3 +21,15 @@ ingested: "2026-12-25"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://arxiv.org/licenses/nonexclusive-distrib/1.0/) · [Source metadata](../raw/metadata/2612.35537.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Coding agents](../concepts/coding-agents.md), [Experiment reproducibility](../concepts/comparison-and-reproducibility.md), [File-system durability](../concepts/file-system-durability.md), [Formal verification and proof](../concepts/formal-verification.md)
+
+**Topic synopsis.** A research paper indexed for coding agents, experiment reproducibility, file-system durability, formal verification and proof. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Proposes an application-generation methodology with typed model invocation frames, persisted intermediate artifacts, and deterministic validation of artifact chains.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.35537v1](https://arxiv.org/abs/2612.35537v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

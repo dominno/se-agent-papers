@@ -21,3 +21,15 @@ ingested: "2026-12-18"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://creativecommons.org/licenses/by/4.0/) · [Source metadata](../raw/metadata/2612.21036.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Coding agents](../concepts/coding-agents.md), [Agent and LLM benchmarks](../concepts/benchmarks.md)
+
+**Topic synopsis.** A method or system indexed for coding agents, agent and llm benchmarks. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Benchmarks coding agents translating OpenMP C++ programs to CUDA, assessing complete-program performance alongside functional equivalence.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.21036v1](https://arxiv.org/abs/2612.21036v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

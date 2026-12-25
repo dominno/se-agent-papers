@@ -21,3 +21,15 @@ ingested: "2026-12-25"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://creativecommons.org/licenses/by/4.0/) · [Source metadata](../raw/metadata/2612.25624.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Software maintainability and refactoring](../concepts/software-maintainability.md), [Agent and LLM benchmarks](../concepts/benchmarks.md), [Coding agents](../concepts/coding-agents.md), [Experiment reproducibility](../concepts/comparison-and-reproducibility.md), [Long-horizon development](../concepts/long-horizon-development.md)
+
+**Topic synopsis.** A benchmark or dataset indexed for software maintainability and refactoring, agent and llm benchmarks, coding agents, experiment reproducibility, long-horizon development. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Benchmarks maintainability through a two-stage process in which independent agents extend repositories produced during earlier implementation tasks.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.25624v2](https://arxiv.org/abs/2612.25624v2). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

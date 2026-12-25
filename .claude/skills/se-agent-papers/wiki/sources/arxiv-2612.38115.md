@@ -21,3 +21,15 @@ ingested: "2026-12-25"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://arxiv.org/licenses/nonexclusive-distrib/1.0/) · [Source metadata](../raw/metadata/2612.38115.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Agent skills](../concepts/agent-skills.md), [Prompt injection and agent security](../concepts/prompt-injection.md)
+
+**Topic synopsis.** A research paper indexed for agent skills, prompt injection and agent security. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Proposes a pre-publication assessment of agent skills that considers instructions, permissions, dependencies, activation metadata, and helper code jointly.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.38115v1](https://arxiv.org/abs/2612.38115v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

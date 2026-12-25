@@ -21,3 +21,15 @@ ingested: "2026-12-25"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://creativecommons.org/licenses/by/4.0/) · [Source metadata](../raw/metadata/2612.41291.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Game development](../concepts/game-development.md), [Long-horizon development](../concepts/long-horizon-development.md), [Coding agents](../concepts/coding-agents.md), [Agent and LLM benchmarks](../concepts/benchmarks.md)
+
+**Topic synopsis.** A research paper indexed for game development, long-horizon development, coding agents, agent and llm benchmarks. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Benchmarks playable browser-based 3D games across evolving requests, adapting behavioral tests to added, revised, or withdrawn requirements.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.41291v1](https://arxiv.org/abs/2612.41291v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

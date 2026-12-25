@@ -21,3 +21,15 @@ ingested: "2026-12-18"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://creativecommons.org/publicdomain/zero/1.0/) · [Source metadata](../raw/metadata/2612.22220.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Long-horizon development](../concepts/long-horizon-development.md), [Context management](../concepts/context-window.md), [Agent and LLM benchmarks](../concepts/benchmarks.md)
+
+**Topic synopsis.** A research paper indexed for long-horizon development, context management, agent and llm benchmarks. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Introduces a parallel context manager that preserves evidence while compacting working context, alongside on-demand routing to reusable skills.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.22220v1](https://arxiv.org/abs/2612.22220v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

@@ -68,3 +68,16 @@ flowchart TD
 - [ColBERTv2: Effective and Efficient Retrieval via Lightweight Late Interaction](../sources/arxiv-2112.01488.md)
 - [ColPali: Efficient Document Retrieval with Vision Language Models](../sources/arxiv-2407.01449.md)
 
+<!-- catalog-discovery:begin -->
+## Catalog discovery (awaits review)
+
+Heuristic navigation, not a synthesis or citation claim. See the [complete topic discovery index](../catalog/topic_index.md).
+
+5 catalog entries related to this map:
+
+- [Code Review Comment Smells: Bridging Context-Aware LLM Classification and Practitioner Perspectives](../sources/arxiv-2612.37066.md) · `catalog_import_only`
+- [Validate the Evaluator Before You Optimize: Scenario-Aware Diagnosis and Intervention for RAG-Based Software Systems](../sources/arxiv-2612.19492.md) · `catalog_import_only`
+- [Can Coding Agents Build Search Engines?](../sources/arxiv-2612.16984.md) · `catalog_import_only`
+- [Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization](../sources/arxiv-2612.13150.md) · `catalog_import_only`
+- [Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions](../sources/arxiv-2507.05257.md) · `catalog_import_only`
+<!-- catalog-discovery:end -->

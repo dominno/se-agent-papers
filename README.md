@@ -72,7 +72,7 @@ python3 -m pip install requests
 python3 scripts/ingest.py https://arxiv.org/abs/2211.12588v1
 ```
 
-The paper becomes searchable with status `catalog_import_only`. Its findings still need review. Add `--fulltext` to save the PDF locally as well. Run the import in the source checkout if you intend to contribute the new card to this repository. [Import guide](.claude/skills/se-agent-papers/README.md#import-a-paper) · [Review checklist](.claude/skills/se-agent-papers/wiki/reviews/FULLTEXT_REVIEW_CHECKLIST.md)
+The paper becomes searchable with status `catalog_import_only`. The importer classifies the pinned title and abstract into controlled topics, creates heuristic graph links and updates the [catalog discovery index](.claude/skills/se-agent-papers/wiki/catalog/topic_index.md) and maps. Supply `--synopsis "<original short English note>"` after reading the pinned abstract for a paper-specific discovery note; it is not a reviewed finding. Add `--fulltext` to save the PDF locally as well. Run the import in the source checkout if you intend to contribute the new card to this repository. [Import guide](.claude/skills/se-agent-papers/README.md#import-a-paper) · [Review checklist](.claude/skills/se-agent-papers/wiki/reviews/FULLTEXT_REVIEW_CHECKLIST.md)
 
 ## Contributing
 

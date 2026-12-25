@@ -21,3 +21,15 @@ ingested: "2026-12-25"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://creativecommons.org/licenses/by/4.0/) · [Source metadata](../raw/metadata/2612.23467.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Agent self-improvement](../concepts/self-evolution.md), [Agent and LLM benchmarks](../concepts/benchmarks.md)
+
+**Topic synopsis.** A research paper indexed for agent self-improvement, agent and llm benchmarks. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Benchmarks agents’ ability to check recorded experimental conclusions against supporting evidence before using those records for future self-improvement.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.23467v1](https://arxiv.org/abs/2612.23467v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

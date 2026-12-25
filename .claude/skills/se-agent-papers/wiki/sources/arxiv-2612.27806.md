@@ -21,3 +21,15 @@ ingested: "2026-12-18"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://creativecommons.org/licenses/by/4.0/) · [Source metadata](../raw/metadata/2612.27806.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Agent observability](../concepts/observability.md), [Agent and LLM benchmarks](../concepts/benchmarks.md), [Debugging and repair](../concepts/debugging.md)
+
+**Topic synopsis.** A benchmark or dataset indexed for agent observability, agent and llm benchmarks, debugging and repair. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Develops an observability benchmark linking cloud telemetry to software-defect revisions, including failures not visible through ordinary service-health indicators.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.27806v1](https://arxiv.org/abs/2612.27806v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

@@ -23,3 +23,15 @@ ingested: "2026-11-20"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://arxiv.org/licenses/nonexclusive-distrib/1.0/) · [Source metadata](../raw/metadata/2507.05257.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Agent and LLM benchmarks](../concepts/benchmarks.md), [Retrieval-augmented generation](../concepts/retrieval-augmented-generation.md)
+
+**Topic synopsis.** A research paper indexed for agent and llm benchmarks, retrieval-augmented generation. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Introduces incremental multi-turn evaluation of agent memory, covering recall, adaptation, long-distance context understanding, and forgetting.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2507.05257v4](https://arxiv.org/abs/2507.05257v4). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

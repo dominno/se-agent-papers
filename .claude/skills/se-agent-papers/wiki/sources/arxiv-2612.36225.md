@@ -21,3 +21,15 @@ ingested: "2026-12-25"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://arxiv.org/licenses/nonexclusive-distrib/1.0/) · [Source metadata](../raw/metadata/2612.36225.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Agent orchestration](../concepts/agent-orchestration.md), [Agent self-improvement](../concepts/self-evolution.md)
+
+**Topic synopsis.** A research paper indexed for agent orchestration, agent self-improvement. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Proposes evolving multi-agent orchestration through process-level credit assignment that distinguishes useful and redundant agent transitions in execution histories.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.36225v1](https://arxiv.org/abs/2612.36225v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

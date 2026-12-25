@@ -21,3 +21,15 @@ ingested: "2026-12-25"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://arxiv.org/licenses/nonexclusive-distrib/1.0/) · [Source metadata](../raw/metadata/2612.40978.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Static analysis and code reliability](../concepts/static-analysis.md)
+
+**Topic synopsis.** A research paper indexed for static analysis and code reliability. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Proposes certified partial evaluation of generated programs to reduce test execution while preserving prescribed exhaustive-consensus selection decisions.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.40978v1](https://arxiv.org/abs/2612.40978v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

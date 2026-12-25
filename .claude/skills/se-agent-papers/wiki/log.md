@@ -1383,3 +1383,7 @@ Consolidated the public licensing guidance in the [README](../README.md#license-
 ## [2026-12-25] Imported 2612.19414v1
 
 [Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound](sources/arxiv-2612.19414.md) · `catalog_import_only`
+
+## [2026-12-25] Catalog discovery index
+
+Classified 333 catalog-only records using their exact pinned titles and abstracts. Added heuristic topic edges, restored 36 existing finding nodes, and updated discovery maps. No review statuses, source versions or reviewed findings were changed.

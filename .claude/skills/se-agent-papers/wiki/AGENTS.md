@@ -20,7 +20,7 @@ One source per stable `arxiv-YYMM.NNNNN.md`; concepts and entities have lowercas
 
 ## Ingestion and writing
 
-1. Check the source ID, title, abstract and version. Keep the license URL supplied by arXiv with the version’s source metadata.
+1. Check the source ID, title, abstract and version. Keep the license URL supplied by arXiv with the version’s source metadata. Importing uses `catalog-topics/1` for heuristic discovery topics and refreshes the generated topic index/maps. Add an original short English discovery note with `--synopsis` based on the pinned abstract, not a claimed reviewed finding. No raw abstract is stored. If upgrading a review status, regenerate discovery maps/index and reconcile the graph/catalog in the same change; do not convert heuristic edges into citation evidence.
 2. Read the **entire** paper for `fulltext_reviewed` and inspect its methodology, results, limitations and appendices.
 3. Extract atomic claims with exact section/page, experimental setup, comparison/baseline, and limitations.
 4. Verify claims against source text.
@@ -29,7 +29,7 @@ One source per stable `arxiv-YYMM.NNNNN.md`; concepts and entities have lowercas
 
 ## Lint rules
 
-Validate frontmatter, links, source IDs, missing pages, orphans and index completeness. Never record full-text review based solely on retrieval of an HTML/PDF.
+Validate frontmatter, links, source IDs, missing pages, orphans and index completeness; ensure all graph endpoints exist, paper nodes match catalog IDs, discovery edges match their controlled concepts and generated map sections are current. Never record full-text review based solely on retrieval of an HTML/PDF.
 
 ## Cross-referencing
 

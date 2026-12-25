@@ -21,3 +21,15 @@ ingested: "2026-12-25"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://creativecommons.org/licenses/by-nc-nd/4.0/) · [Source metadata](../raw/metadata/2612.37066.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Code review](../concepts/code-review.md), [Retrieval-augmented generation](../concepts/retrieval-augmented-generation.md)
+
+**Topic synopsis.** A research paper indexed for code review, retrieval-augmented generation. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Investigates context, examples, and retrieval augmentation for identifying low-quality code-review feedback, incorporating practitioner assessments of the taxonomy.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.37066v1](https://arxiv.org/abs/2612.37066v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

@@ -21,3 +21,15 @@ ingested: "2026-12-18"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://creativecommons.org/licenses/by/4.0/) · [Source metadata](../raw/metadata/2612.22031.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Coding agents](../concepts/coding-agents.md), [Agent and LLM benchmarks](../concepts/benchmarks.md), [Long-horizon development](../concepts/long-horizon-development.md)
+
+**Topic synopsis.** A research paper indexed for coding agents, agent and llm benchmarks, long-horizon development. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Investigates uncertainty signals that emphasize executable code structure rather than pooling all generated tokens, with applications to agent routing.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.22031v1](https://arxiv.org/abs/2612.22031v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

@@ -18,7 +18,7 @@ python3 -m pip install requests
 python3 scripts/ingest.py 2211.12588v1
 ```
 
-Use Python 3.9 or newer and a virtual environment for the import dependency. Open the generated card in `wiki/sources/` and check its title, authors, version, source links and recorded license. The importer updates the index, catalog, graph, review counts and log. Include those changes in the same pull request and update any collection totals quoted in the README and review status page. A new card starts at `catalog_import_only` and can be contributed at that stage.
+Use Python 3.9 or newer and a virtual environment for the import dependency. Open the generated card in `wiki/sources/` and check its title, authors, version, source links and recorded license. The importer updates the index, catalog, graph (heuristic discovery edges), topic discovery index/maps, review counts and log. After reading the pinned abstract, optionally pass `--synopsis "<your own short English topic/method note>"`; this must be an original discovery note, not a reviewed result. Include those changes in the same pull request and update any collection totals quoted in the README and review status page. A new card starts at `catalog_import_only` and can be contributed at that stage.
 
 ## Correct or review a finding
 
@@ -34,6 +34,7 @@ Run the wiki linter and search for your paper by ID. Open the returned card and 
 
 ```sh
 python3 scripts/wiki_lint.py
+python3 -m unittest discover -s tests -v
 python3 scripts/search.py 2211.12588v1 --json
 ```
 

@@ -73,3 +73,35 @@ flowchart TD
 - [Observability and Fault Injection for LLM-Based Multi-Agent Systems in Software Engineering](../sources/arxiv-2608.24271.md)
 - [From Failed Trajectories to Reliable LLM Agents: Diagnosing and Repairing Harness Flaws](../sources/arxiv-2606.06324.md)
 
+<!-- catalog-discovery:begin -->
+## Catalog discovery (awaits review)
+
+Heuristic navigation, not a synthesis or citation claim. See the [complete topic discovery index](../catalog/topic_index.md).
+
+24 catalog entries related to this map:
+
+- [The Impact of the MIT + NO CLAUDE License](../sources/arxiv-2612.40448.md) · `catalog_import_only`
+- [DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses](../sources/arxiv-2612.39844.md) · `catalog_import_only`
+- [Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems](../sources/arxiv-2612.39801.md) · `catalog_import_only`
+- [How Are AI Policies Maintained in Open-Source Software? A Preliminary Study](../sources/arxiv-2612.38696.md) · `catalog_import_only`
+- [SkillSpector: A Pre-Publication Security Control for Agent Skills](../sources/arxiv-2612.38115.md) · `catalog_import_only`
+- [AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows](../sources/arxiv-2612.38059.md) · `catalog_import_only`
+- [Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated](../sources/arxiv-2612.36092.md) · `catalog_import_only`
+- [CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](../sources/arxiv-2612.35695.md) · `catalog_import_only`
+- [Who Guards the Gatekeepers? Human Oversight in Open-Source Development with AI Coding Agents](../sources/arxiv-2612.34508.md) · `catalog_import_only`
+- [Beyond Verified Code: Residual Proof Admission for Agentic Engineering](../sources/arxiv-2612.33645.md) · `catalog_import_only`
+- [The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation](../sources/arxiv-2612.31933.md) · `catalog_import_only`
+- [Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents](../sources/arxiv-2612.30302.md) · `catalog_import_only`
+- [Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill](../sources/arxiv-2612.27668.md) · `catalog_import_only`
+- [STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning](../sources/arxiv-2612.26329.md) · `catalog_import_only`
+- [Claimed Fixed, Merged, but Verified? The Verification Gap in Security Review of Agent-Authored Pull Requests](../sources/arxiv-2612.25697.md) · `catalog_import_only`
+- [Legate: Trust-Boundary Conformance Testing for AI-Integrated Software](../sources/arxiv-2612.25269.md) · `catalog_import_only`
+- [Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls](../sources/arxiv-2612.22175.md) · `catalog_import_only`
+- [Decide on a Copy, Act on Behalf: What a Process Sandbox, Can and Cannot Guarantee for Self-Evolving Agents](../sources/arxiv-2612.20339.md) · `catalog_import_only`
+- [SWE-SessionSift: Sifting Real Developer Session into Software Agent Tasks](../sources/arxiv-2612.20146.md) · `catalog_import_only`
+- [AI Agent Governance with Formal Verification](../sources/arxiv-2612.19882.md) · `catalog_import_only`
+- [UNAGI: An Operational Framework for Measuring Developer Performance in Agentic Coding](../sources/arxiv-2612.16094.md) · `catalog_import_only`
+- [Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation](../sources/arxiv-2612.13330.md) · `catalog_import_only`
+- [Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance](../sources/arxiv-2612.03493.md) · `catalog_import_only`
+- [Explicit authorization scope improves LLM-based permission checking in coding agents](../sources/arxiv-2611.39420.md) · `catalog_import_only`
+<!-- catalog-discovery:end -->

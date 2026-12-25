@@ -45,6 +45,19 @@ This wiki indexes paper cards, research topics and named systems. The November 2
 
 ## Concepts
 
+[Catalog discovery by topic](catalog/topic_index.md) (title/abstract classification, not a research review).
+
+- [AI agent governance](concepts/agent-governance.md) — Discovery topic #concept
+- [Animation and video production](concepts/animation-and-video.md) — Discovery topic #concept
+- [Code review](concepts/code-review.md) — Discovery topic #concept
+- [Formal verification and proof](concepts/formal-verification.md) — Discovery topic #concept
+- [Game development](concepts/game-development.md) — Discovery topic #concept
+- [Software engineering and agent systems](concepts/software-engineering.md) — Discovery topic #concept
+- [Software maintainability and refactoring](concepts/software-maintainability.md) — Discovery topic #concept
+- [Specification-driven development](concepts/specification-driven-development.md) — Discovery topic #concept
+- [Static analysis and code reliability](concepts/static-analysis.md) — Discovery topic #concept
+- [Test suite optimization](concepts/test-optimization.md) — Discovery topic #concept
+
 - [Agent orchestration](concepts/agent-orchestration.md) — Coordinating tasks and decisions across agents, including responsibility, handoffs and dependencies. #concept
 - [Agent roles](concepts/agent-roles.md) — Dividing responsibilities, permissions and specialties among independent participants. #concept
 - [Task planning](concepts/task-planning.md) — Breaking down goals, mapping dependencies, updating plans and overseeing execution. #concept

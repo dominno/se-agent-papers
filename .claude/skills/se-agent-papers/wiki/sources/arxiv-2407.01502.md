@@ -23,3 +23,15 @@ ingested: "2026-11-20"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://arxiv.org/licenses/nonexclusive-distrib/1.0/) · [Source metadata](../raw/metadata/2407.01502.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Agent and LLM benchmarks](../concepts/benchmarks.md), [Experiment reproducibility](../concepts/comparison-and-reproducibility.md)
+
+**Topic synopsis.** A research paper indexed for agent and llm benchmarks, experiment reproducibility. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Examines shortcomings of accuracy-only agent benchmarks and develops evaluation methods that consider both operating expense and task performance.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2407.01502v1](https://arxiv.org/abs/2407.01502v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

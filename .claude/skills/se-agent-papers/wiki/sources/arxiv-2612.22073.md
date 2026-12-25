@@ -21,3 +21,15 @@ ingested: "2026-12-25"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://creativecommons.org/licenses/by-nc-nd/4.0/) · [Source metadata](../raw/metadata/2612.22073.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Agent orchestration](../concepts/agent-orchestration.md), [Agent roles](../concepts/agent-roles.md), [Agent and LLM benchmarks](../concepts/benchmarks.md)
+
+**Topic synopsis.** A research paper indexed for agent orchestration, agent roles, agent and llm benchmarks. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Investigates consolidation of multiple agent roles as an alternative to removing workflow components when optimizing multi-agent token efficiency.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.22073v2](https://arxiv.org/abs/2612.22073v2). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

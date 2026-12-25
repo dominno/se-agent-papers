@@ -21,3 +21,15 @@ ingested: "2026-12-25"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://creativecommons.org/licenses/by/4.0/) · [Source metadata](../raw/metadata/2612.37611.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Long-horizon development](../concepts/long-horizon-development.md), [Specification-driven development](../concepts/specification-driven-development.md), [Coding agents](../concepts/coding-agents.md), [Agent and LLM benchmarks](../concepts/benchmarks.md), [Experiment reproducibility](../concepts/comparison-and-reproducibility.md)
+
+**Topic synopsis.** A research paper indexed for long-horizon development, specification-driven development, coding agents, agent and llm benchmarks, experiment reproducibility. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Extends repository-level coding evaluation toward interdependent requirements, examining which engineering demands remain unsatisfied despite substantial functional progress.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2612.37611v1](https://arxiv.org/abs/2612.37611v1). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->

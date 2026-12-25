@@ -11,7 +11,7 @@ python3 -m pip install requests
 python3 scripts/ingest.py https://arxiv.org/abs/2211.12588v1
 ```
 
-Add `--fulltext` to download the PDF and extract its pages into the external cache (requires `pymupdf`). Import creates the searchable card and provenance record, updates the index, graph, catalog, counts and log, and assigns `catalog_import_only`. Existing cards keep their reviewed version. To contribute the addition upstream, run the importer in the source checkout. Running it in an installed skill updates that local copy.
+Add `--fulltext` to download the PDF and extract its pages into the external cache (requires `pymupdf`). Import creates the searchable card and provenance record, updates the index, graph, catalog, topic maps, counts and log, and assigns `catalog_import_only`. It uses title and pinned abstract to generate controlled discovery topics with heuristic `about_topic` edges. For a paper-specific editorial note, supply `--synopsis "<original short English note>"` after checking the abstract. Do not copy the abstract or claim a verified finding. [Topic discovery index](wiki/catalog/topic_index.md). Existing cards keep their reviewed version. To contribute the addition upstream, run the importer in the source checkout. Running it in an installed skill updates that local copy.
 
 ## Read the original papers
 

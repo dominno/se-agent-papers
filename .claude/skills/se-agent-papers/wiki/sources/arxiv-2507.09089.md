@@ -23,3 +23,15 @@ ingested: "2026-11-20"
 **Review status.** `catalog_import_only`. Methods, results and limitations await review.
 
 [Recorded license](http://creativecommons.org/licenses/by/4.0/) · [Source metadata](../raw/metadata/2507.09089.metadata.json)
+
+<!-- catalog-discovery:begin -->
+## Discovery notes (not a research review)
+
+**Topics.** [Software engineering and agent systems](../concepts/software-engineering.md)
+
+**Topic synopsis.** A research paper indexed for software engineering and agent systems. Topic synopsis based on the title and abstract; findings await review.
+
+**Abstract-level editorial note.** Uses randomized assignment of AI-tool access to study experienced developers completing authentic tasks in familiar open-source repositories.
+
+**Classification.** `catalog-topics/1` / `title_and_pinned_abstract` · [2507.09089v2](https://arxiv.org/abs/2507.09089v2). These are navigation labels, not verified claims.
+<!-- catalog-discovery:end -->
