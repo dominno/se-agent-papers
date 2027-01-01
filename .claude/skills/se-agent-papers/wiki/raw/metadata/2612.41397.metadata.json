@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.41397",
+  "version": "2612.41397v1",
+  "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+  "authors": [
+    "Muchan Deng",
+    "Xiaoyu Zhang",
+    "Shuai Wang",
+    "Chao Shen"
+  ],
+  "url": "https://arxiv.org/abs/2612.41397v1",
+  "source_url": "https://arxiv.org/pdf/2612.41397v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "published": "2026-12-24T18:37:23Z",
+  "updated": "2026-12-24T18:37:23Z"
+}

@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.50241",
+  "version": "2612.50241v1",
+  "title": "XTwin: A Zero-Middleware Governance and Reliability Microkernel for Always-On LLM Agents",
+  "authors": [
+    "Zenghui Guan"
+  ],
+  "url": "https://arxiv.org/abs/2612.50241v1",
+  "source_url": "https://arxiv.org/pdf/2612.50241v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.DC"
+  ],
+  "published": "2026-12-31T11:00:18Z",
+  "updated": "2026-12-31T11:00:18Z"
+}

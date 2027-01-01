@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.31309",
+  "version": "2612.31309v1",
+  "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+  "authors": [
+    "Maria-Florina Balcan",
+    "Avrim Blum"
+  ],
+  "url": "https://arxiv.org/abs/2612.31309v1",
+  "source_url": "https://arxiv.org/pdf/2612.31309v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI",
+    "cs.LG"
+  ],
+  "published": "2026-12-18T18:38:11Z",
+  "updated": "2026-12-18T18:38:11Z"
+}

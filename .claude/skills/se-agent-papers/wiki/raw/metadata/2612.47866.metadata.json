@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2612.47866",
+  "version": "2612.47866v1",
+  "title": "Beyond Model Selection: Collaborative Metacontrol for Cost-Efficient Coding Agents",
+  "authors": [
+    "KaChun Mok",
+    "Youhe Jiang",
+    "You Peng",
+    "Ke Zhou",
+    "Shuai Di",
+    "Binhang Yuan"
+  ],
+  "url": "https://arxiv.org/abs/2612.47866v1",
+  "source_url": "https://arxiv.org/pdf/2612.47866v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.MA"
+  ],
+  "published": "2026-12-30T06:36:00Z",
+  "updated": "2026-12-30T06:36:00Z"
+}

@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.50997",
+  "version": "2612.50997v1",
+  "title": "Two Parsers, One Tool Call: Measuring Whether Agent Governance Layers See the Arguments the Tool Receives",
+  "authors": [
+    "Animesh Shaw"
+  ],
+  "url": "https://arxiv.org/abs/2612.50997v1",
+  "source_url": "https://arxiv.org/pdf/2612.50997v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "published": "2026-12-31T17:51:36Z",
+  "updated": "2026-12-31T17:51:36Z"
+}

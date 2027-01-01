@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.49604",
+  "version": "2612.49604v1",
+  "title": "Information-Constrained Memory Evolution for Self-Improving Language Agents",
+  "authors": [
+    "Yiyi Lu",
+    "Jiayi Qiu",
+    "Wanru Shao",
+    "Ruihan Zhu",
+    "Saisai Hu",
+    "Xander Zhang"
+  ],
+  "url": "https://arxiv.org/abs/2612.49604v1",
+  "source_url": "https://arxiv.org/pdf/2612.49604v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.LG"
+  ],
+  "published": "2026-12-31T02:25:22Z",
+  "updated": "2026-12-31T02:25:22Z"
+}

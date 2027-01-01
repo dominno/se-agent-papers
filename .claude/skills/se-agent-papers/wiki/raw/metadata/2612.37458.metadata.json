@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.37458",
+  "version": "2612.37458v1",
+  "title": "Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization",
+  "authors": [
+    "Sicheng Zhao"
+  ],
+  "url": "https://arxiv.org/abs/2612.37458v1",
+  "source_url": "https://arxiv.org/pdf/2612.37458v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.AR"
+  ],
+  "published": "2026-12-22T16:48:41Z",
+  "updated": "2026-12-22T16:48:41Z"
+}

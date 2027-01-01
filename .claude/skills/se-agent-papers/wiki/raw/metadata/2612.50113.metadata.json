@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.50113",
+  "version": "2612.50113v1",
+  "title": "TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems",
+  "authors": [
+    "Samed Saka"
+  ],
+  "url": "https://arxiv.org/abs/2612.50113v1",
+  "source_url": "https://arxiv.org/pdf/2612.50113v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.CR",
+    "cs.LG",
+    "cs.MA"
+  ],
+  "published": "2026-12-31T09:20:17Z",
+  "updated": "2026-12-31T09:20:17Z"
+}

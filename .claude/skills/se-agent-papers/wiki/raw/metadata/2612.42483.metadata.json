@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2612.42483",
+  "version": "2612.42483v2",
+  "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+  "authors": [
+    "Lingfei Ren",
+    "Jianxing Liu",
+    "Wan Huang",
+    "Siqi Meng",
+    "Yilin Xiao",
+    "Yu Liu",
+    "Lihong Wang",
+    "Xixi Rao",
+    "Xiangkun Wang",
+    "Chaofan Pan",
+    "Xuemei Cao",
+    "Chuang Zhou",
+    "Junnan Dong",
+    "Shengyuan Chen",
+    "Qinggang Zhang",
+    "Xiao Huang",
+    "Xin Yang"
+  ],
+  "url": "https://arxiv.org/abs/2612.42483v2",
+  "source_url": "https://arxiv.org/pdf/2612.42483v2",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI"
+  ],
+  "published": "2026-12-26T02:31:14Z",
+  "updated": "2026-12-30T02:39:49Z"
+}

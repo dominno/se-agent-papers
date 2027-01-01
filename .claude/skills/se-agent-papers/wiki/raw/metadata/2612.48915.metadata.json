@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.48915",
+  "version": "2612.48915v1",
+  "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+  "authors": [
+    "Yan Zhan",
+    "Ziteng Feng",
+    "Yuxiang Xie",
+    "Zhenyu Cui",
+    "Mengkai Hou",
+    "Wanting Zhang",
+    "Tingyuan Zhu",
+    "Xin Wang",
+    "Yunze Song",
+    "Shaobo Liu",
+    "Zhijun Gao"
+  ],
+  "url": "https://arxiv.org/abs/2612.48915v1",
+  "source_url": "https://arxiv.org/pdf/2612.48915v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.CL",
+    "cs.LG"
+  ],
+  "published": "2026-12-30T17:25:50Z",
+  "updated": "2026-12-30T17:25:50Z"
+}

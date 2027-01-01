@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.41683",
+  "version": "2612.41683v1",
+  "title": "Intent Debt Paid, Cognitive Debt Remains: An Empirical Study of Developer Understanding and Intent Traceability in Pre-Coding Review for LLM Coding Agents",
+  "authors": [
+    "Haotian Liu",
+    "Mingyue Zhang",
+    "Nianyu Li",
+    "Jialong Li"
+  ],
+  "url": "https://arxiv.org/abs/2612.41683v1",
+  "source_url": "https://arxiv.org/pdf/2612.41683v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.HC"
+  ],
+  "published": "2026-12-25T03:01:05Z",
+  "updated": "2026-12-25T03:01:05Z"
+}

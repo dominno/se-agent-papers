@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.44951",
+  "version": "2612.44951v1",
+  "title": "A Framework for Assessing Agentic Software Development Environments",
+  "authors": [
+    "Alfonso Fuggetta",
+    "Damian Andrew Tamburri"
+  ],
+  "url": "https://arxiv.org/abs/2612.44951v1",
+  "source_url": "https://arxiv.org/pdf/2612.44951v1",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-12-28T14:47:59Z",
+  "updated": "2026-12-28T14:47:59Z"
+}

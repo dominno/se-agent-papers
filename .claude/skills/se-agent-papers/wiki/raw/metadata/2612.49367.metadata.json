@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.49367",
+  "version": "2612.49367v1",
+  "title": "The Limits of AI Agent Guardrails: An Empirical Study of Assumptions and Failures",
+  "authors": [
+    "Noshin Ulfat",
+    "Soneya Binta Hossain"
+  ],
+  "url": "https://arxiv.org/abs/2612.49367v1",
+  "source_url": "https://arxiv.org/pdf/2612.49367v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-30T21:25:19Z",
+  "updated": "2026-12-30T21:25:19Z"
+}

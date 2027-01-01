@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.49496",
+  "version": "2612.49496v1",
+  "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+  "authors": [
+    "Sixue Xing",
+    "Haoyu He",
+    "Haibo Tong",
+    "Yipin Guo",
+    "Ching-Hao Chiu",
+    "Kerui Wu",
+    "Qi R. Wang",
+    "Yiyu Shi"
+  ],
+  "url": "https://arxiv.org/abs/2612.49496v1",
+  "source_url": "https://arxiv.org/pdf/2612.49496v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI"
+  ],
+  "published": "2026-12-30T23:48:24Z",
+  "updated": "2026-12-30T23:48:24Z"
+}

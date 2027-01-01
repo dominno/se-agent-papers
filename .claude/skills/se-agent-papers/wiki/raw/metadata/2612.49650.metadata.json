@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.49650",
+  "version": "2612.49650v1",
+  "title": "Spire: Agentic Verification for Stronger Guarantees in Real-World Rust Systems",
+  "authors": [
+    "Ruize Tang",
+    "Tianyu Chen",
+    "Chris Hawblitzel",
+    "Jacob R. Lorch",
+    "Shan Lu",
+    "Pedro Henrique Penna",
+    "Jinlang Wang",
+    "Fan Yang",
+    "Xian Zhang",
+    "Lidong Zhou"
+  ],
+  "url": "https://arxiv.org/abs/2612.49650v1",
+  "source_url": "https://arxiv.org/pdf/2612.49650v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.OS"
+  ],
+  "published": "2026-12-31T03:02:10Z",
+  "updated": "2026-12-31T03:02:10Z"
+}

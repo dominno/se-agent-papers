@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.51150",
+  "version": "2612.51150v1",
+  "title": "Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach",
+  "authors": [
+    "Ruiyang Huang",
+    "Chenxi Wang",
+    "Lei Wei",
+    "Fengrui Liu",
+    "Haoyu Wang",
+    "Junxiang Wu",
+    "Tinghe Zhang",
+    "Yifan Wu",
+    "Ying Li"
+  ],
+  "url": "https://arxiv.org/abs/2612.51150v1",
+  "source_url": "https://arxiv.org/pdf/2612.51150v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.MA"
+  ],
+  "published": "2026-12-31T18:51:02Z",
+  "updated": "2026-12-31T18:51:02Z"
+}

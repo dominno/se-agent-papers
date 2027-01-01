@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.43788",
+  "version": "2612.43788v1",
+  "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+  "authors": [
+    "Ziming Li",
+    "Jiatan Huang",
+    "Xiaoguang Guo",
+    "Xiao-ming Wu",
+    "Zehong Wang",
+    "Yanfang Ye",
+    "Chuxu Zhang"
+  ],
+  "url": "https://arxiv.org/abs/2612.43788v1",
+  "source_url": "https://arxiv.org/pdf/2612.43788v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.LG",
+    "cs.AI"
+  ],
+  "published": "2026-12-27T16:53:04Z",
+  "updated": "2026-12-27T16:53:04Z"
+}

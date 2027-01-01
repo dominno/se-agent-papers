@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2612.50929",
+  "version": "2612.50929v1",
+  "title": "EviFix: Strategy-Constrained Evidence Reasoning for Automated Vulnerability Repair",
+  "authors": [
+    "Fujie Zhou",
+    "Yang Wang",
+    "Lyuye Zhang",
+    "Hui Li",
+    "Wei Wang",
+    "Haoye Tian"
+  ],
+  "url": "https://arxiv.org/abs/2612.50929v1",
+  "source_url": "https://arxiv.org/pdf/2612.50929v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.CR"
+  ],
+  "published": "2026-12-31T17:13:44Z",
+  "updated": "2026-12-31T17:13:44Z"
+}

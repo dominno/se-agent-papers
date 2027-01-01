@@ -2,7 +2,7 @@
 
 Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliographic records, not reviewed findings. Topics are heuristic; open the pinned source before citing a result. A paper can appear under more than one topic.
 
-**Discovery coverage:** 333 catalog-only papers; 333 classified with pinned abstracts.
+**Discovery coverage:** 390 catalog-only papers; 390 classified with pinned abstracts.
 
 ## acceptance-testing
 
@@ -19,20 +19,28 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## agent-communication
 
-[Agent communication](../concepts/agent-communication.md) · 3 catalog entries
+[Agent communication](../concepts/agent-communication.md) · 7 catalog entries
 
+- [Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach](../sources/arxiv-2612.51150.md) · `catalog_import_only`
+- [TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems](../sources/arxiv-2612.50113.md) · `catalog_import_only`
+- [Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance](../sources/arxiv-2612.42483.md) · `catalog_import_only`
+- [State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs](../sources/arxiv-2612.40097.md) · `catalog_import_only`
 - [An Anatomy of Agent-Specific Bugs in LLM-Based Multi-Agent Systems](../sources/arxiv-2612.32710.md) · `catalog_import_only`
 - [From Heterogeneous Agents to Production Workflows: Designing and Deploying AGENTBOX](../sources/arxiv-2612.27705.md) · `catalog_import_only`
 - [Who Said That? Identity and Intent in Coding-Agent Handoffs](../sources/arxiv-2612.13980.md) · `catalog_import_only`
 
 ## agent-governance
 
-[AI agent governance](../concepts/agent-governance.md) · 9 catalog entries
+[AI agent governance](../concepts/agent-governance.md) · 13 catalog entries
 
+- [Two Parsers, One Tool Call: Measuring Whether Agent Governance Layers See the Arguments the Tool Receives](../sources/arxiv-2612.50997.md) · `catalog_import_only`
+- [Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](../sources/arxiv-2612.41397.md) · `catalog_import_only`
 - [The Impact of the MIT + NO CLAUDE License](../sources/arxiv-2612.40448.md) · `catalog_import_only`
 - [How Are AI Policies Maintained in Open-Source Software? A Preliminary Study](../sources/arxiv-2612.38696.md) · `catalog_import_only`
+- [PurpAgent: Integrating Security Reasoning into Coding Agents](../sources/arxiv-2612.37651.md) · `catalog_import_only`
 - [Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated](../sources/arxiv-2612.36092.md) · `catalog_import_only`
 - [Who Guards the Gatekeepers? Human Oversight in Open-Source Development with AI Coding Agents](../sources/arxiv-2612.34508.md) · `catalog_import_only`
+- [When AI Writes the Code: Rethinking the Software Engineering Curriculum](../sources/arxiv-2612.32431.md) · `catalog_import_only`
 - [The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation](../sources/arxiv-2612.31933.md) · `catalog_import_only`
 - [Claimed Fixed, Merged, but Verified? The Verification Gap in Security Review of Agent-Authored Pull Requests](../sources/arxiv-2612.25697.md) · `catalog_import_only`
 - [AI Agent Governance with Formal Verification](../sources/arxiv-2612.19882.md) · `catalog_import_only`
@@ -41,8 +49,10 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## agent-orchestration
 
-[Agent orchestration](../concepts/agent-orchestration.md) · 27 catalog entries
+[Agent orchestration](../concepts/agent-orchestration.md) · 31 catalog entries
 
+- [Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach](../sources/arxiv-2612.51150.md) · `catalog_import_only`
+- [TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems](../sources/arxiv-2612.50113.md) · `catalog_import_only`
 - [Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS](../sources/arxiv-2612.40654.md) · `catalog_import_only`
 - [Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems](../sources/arxiv-2612.39801.md) · `catalog_import_only`
 - [SysConAgent: An LLM-Based Agentic Approach for Automated System-Level Concurrency Bug Reproduction](../sources/arxiv-2612.38147.md) · `catalog_import_only`
@@ -50,7 +60,9 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 - [Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production](../sources/arxiv-2612.38007.md) · `catalog_import_only`
 - [ProcEvo: Self-Evolving Multi-Agent Orchestration via Process-Guided Attribution](../sources/arxiv-2612.36225.md) · `catalog_import_only`
 - [When Agent Records Cannot Identify an Origin: Observational Equivalence, Evidence Dependency and Evaluative Reporting in Multi-Agent Incident Forensics](../sources/arxiv-2612.35142.md) · `catalog_import_only`
+- [Self-Managing Agent Teams Achieve Collective Intelligence](../sources/arxiv-2612.34628.md) · `catalog_import_only`
 - [ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?](../sources/arxiv-2612.33947.md) · `catalog_import_only`
+- [Multi-agent co-design of numerical algorithms and scientific software](../sources/arxiv-2612.33868.md) · `catalog_import_only`
 - [An Anatomy of Agent-Specific Bugs in LLM-Based Multi-Agent Systems](../sources/arxiv-2612.32710.md) · `catalog_import_only`
 - [The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation](../sources/arxiv-2612.31933.md) · `catalog_import_only`
 - [Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence](../sources/arxiv-2612.30761.md) · `catalog_import_only`
@@ -73,8 +85,10 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## agent-roles
 
-[Agent roles](../concepts/agent-roles.md) · 5 catalog entries
+[Agent roles](../concepts/agent-roles.md) · 7 catalog entries
 
+- [Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach](../sources/arxiv-2612.51150.md) · `catalog_import_only`
+- [PurpAgent: Integrating Security Reasoning into Coding Agents](../sources/arxiv-2612.37651.md) · `catalog_import_only`
 - [On the Relationship Between Behavioural Instruction Artifacts and Requirements in LLM-Based Systems](../sources/arxiv-2612.35810.md) · `catalog_import_only`
 - [SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry](../sources/arxiv-2612.22869.md) · `catalog_import_only`
 - [AgentMerge: Topology-Agnostic Role Merging for Token-Efficient LLM-based Multi-Agent Systems](../sources/arxiv-2612.22073.md) · `catalog_import_only`
@@ -83,8 +97,9 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## agent-skills
 
-[Agent skills](../concepts/agent-skills.md) · 23 catalog entries
+[Agent skills](../concepts/agent-skills.md) · 24 catalog entries
 
+- [When Does Learning to Edit Agent Skills Pay Off? A Finite-Budget Theory of Recursive Self-Improvement](../sources/arxiv-2612.48676.md) · `catalog_import_only`
 - [Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries](../sources/arxiv-2612.38463.md) · `catalog_import_only`
 - [Trace Bilevel Skills: Learning Reusable Agent Skills from Execution Traces](../sources/arxiv-2612.38377.md) · `catalog_import_only`
 - [SkillSpector: A Pre-Publication Security Control for Agent Skills](../sources/arxiv-2612.38115.md) · `catalog_import_only`
@@ -121,8 +136,9 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## architecture-design
 
-[Software architecture](../concepts/architecture-design.md) · 4 catalog entries
+[Software architecture](../concepts/architecture-design.md) · 5 catalog entries
 
+- [A Framework for Assessing Agentic Software Development Environments](../sources/arxiv-2612.44951.md) · `catalog_import_only`
 - [AERA: Agent-Based Evaluation of Reference Architectures and Blueprints](../sources/arxiv-2612.34289.md) · `catalog_import_only`
 - [Harness engineering as a capacity substitute for small language models on commodity hardware](../sources/arxiv-2612.27703.md) · `catalog_import_only`
 - [SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry](../sources/arxiv-2612.22869.md) · `catalog_import_only`
@@ -130,8 +146,34 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## benchmarks
 
-[Agent and LLM benchmarks](../concepts/benchmarks.md) · 145 catalog entries
+[Agent and LLM benchmarks](../concepts/benchmarks.md) · 171 catalog entries
 
+- [Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach](../sources/arxiv-2612.51150.md) · `catalog_import_only`
+- [Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks](../sources/arxiv-2612.50941.md) · `catalog_import_only`
+- [EviFix: Strategy-Constrained Evidence Reasoning for Automated Vulnerability Repair](../sources/arxiv-2612.50929.md) · `catalog_import_only`
+- [SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions](../sources/arxiv-2612.50907.md) · `catalog_import_only`
+- [SWE-Unship: When Passing Tests Should Fail](../sources/arxiv-2612.50871.md) · `catalog_import_only`
+- [RLReviewer: Structured Code Review Comment Generation with Verification-Guided Reinforcement Learning](../sources/arxiv-2612.50659.md) · `catalog_import_only`
+- [XTwin: A Zero-Middleware Governance and Reliability Microkernel for Always-On LLM Agents](../sources/arxiv-2612.50241.md) · `catalog_import_only`
+- [WebDevHorizon: Evaluating Coding Agents on Complete Web Feature Delivery](../sources/arxiv-2612.50184.md) · `catalog_import_only`
+- [EvoCost: Cost-Effective Agents via Harness Self-Evolution](../sources/arxiv-2612.50163.md) · `catalog_import_only`
+- [TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems](../sources/arxiv-2612.50113.md) · `catalog_import_only`
+- [Sensitive Benchmark, Inert Patches: A Positive-Controlled Replay of Budgeted LLM Agents for Repository Performance Optimization](../sources/arxiv-2612.49863.md) · `catalog_import_only`
+- [How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks](../sources/arxiv-2612.49496.md) · `catalog_import_only`
+- [FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](../sources/arxiv-2612.49404.md) · `catalog_import_only`
+- [Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss](../sources/arxiv-2612.49351.md) · `catalog_import_only`
+- [When Agents Don't Take "No": Curbing Guardrail Evasion while Keeping Utility](../sources/arxiv-2612.47713.md) · `catalog_import_only`
+- [RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience](../sources/arxiv-2612.46964.md) · `catalog_import_only`
+- [When Requirements Leave Choices Open: How Coding Agents Ask, Assume, and Implement](../sources/arxiv-2612.46079.md) · `catalog_import_only`
+- [FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning](../sources/arxiv-2612.45092.md) · `catalog_import_only`
+- [webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?](../sources/arxiv-2612.44359.md) · `catalog_import_only`
+- [Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement](../sources/arxiv-2612.43788.md) · `catalog_import_only`
+- [Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance](../sources/arxiv-2612.42483.md) · `catalog_import_only`
+- [Teaching Coding Agents Engineering Judgment](../sources/arxiv-2612.42393.md) · `catalog_import_only`
+- [Hy3DUniverse: Benchmarking Coding Agents for 3D Creation](../sources/arxiv-2612.42043.md) · `catalog_import_only`
+- [AutoSE: A Local-First Software Engineering Agent for Small Open-Weight Models](../sources/arxiv-2612.41927.md) · `catalog_import_only`
+- [Solo or Spawn: Do Coding Agents Delegate When It Pays Off?](../sources/arxiv-2612.41716.md) · `catalog_import_only`
+- [AfterSWE: What Coding Agents Leave Behind](../sources/arxiv-2612.41689.md) · `catalog_import_only`
 - [RSIBench: Can AI Agents Improve Their Own Harnesses?](../sources/arxiv-2612.41450.md) · `catalog_import_only`
 - [Patch-Conditioned Regression Recovery from Partial Success in Coding Agents](../sources/arxiv-2612.41320.md) · `catalog_import_only`
 - [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](../sources/arxiv-2612.41291.md) · `catalog_import_only`
@@ -280,8 +322,9 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## claim-verification
 
-[Claim and evidence verification](../concepts/claim-verification.md) · 13 catalog entries
+[Claim and evidence verification](../concepts/claim-verification.md) · 14 catalog entries
 
+- [Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach](../sources/arxiv-2612.51150.md) · `catalog_import_only`
 - [Efficient Assertion Judgment Needs More than a Good Detector: A Measurement Audit of Budget-Constrained Agentic Verification](../sources/arxiv-2612.37895.md) · `catalog_import_only`
 - [Rewriting Their Own Rules: Verifier Signals and Specification Violations in Self-Improving LLM Agents](../sources/arxiv-2612.36177.md) · `catalog_import_only`
 - [Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them](../sources/arxiv-2612.35337.md) · `catalog_import_only`
@@ -298,8 +341,10 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## code-review
 
-[Code review](../concepts/code-review.md) · 19 catalog entries
+[Code review](../concepts/code-review.md) · 21 catalog entries
 
+- [RLReviewer: Structured Code Review Comment Generation with Verification-Guided Reinforcement Learning](../sources/arxiv-2612.50659.md) · `catalog_import_only`
+- [FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning](../sources/arxiv-2612.45092.md) · `catalog_import_only`
 - [Code Review Comment Smells: Bridging Context-Aware LLM Classification and Practitioner Perspectives](../sources/arxiv-2612.37066.md) · `catalog_import_only`
 - [When the Story Changes the Review: Measuring Framing Robustness in AI Code Reviewers](../sources/arxiv-2612.36207.md) · `catalog_import_only`
 - [RAVEN: Repository-Aware Code Review via Context Navigation and Reusable Review Knowledge](../sources/arxiv-2612.34761.md) · `catalog_import_only`
@@ -322,11 +367,35 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## coding-agents
 
-[Coding agents](../concepts/coding-agents.md) · 172 catalog entries
+[Coding agents](../concepts/coding-agents.md) · 199 catalog entries
 
+- [SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions](../sources/arxiv-2612.50907.md) · `catalog_import_only`
+- [SWE-Unship: When Passing Tests Should Fail](../sources/arxiv-2612.50871.md) · `catalog_import_only`
+- [WebDevHorizon: Evaluating Coding Agents on Complete Web Feature Delivery](../sources/arxiv-2612.50184.md) · `catalog_import_only`
+- [Context Inheritance: A Git-Native Architecture and Pre-registered Study of Repository Context for AI Coding Agents](../sources/arxiv-2612.49326.md) · `catalog_import_only`
+- [Framed or Unframed? What D-POAF Adds to AI Coding Agents: Context, Traceability and Governed Adaptation](../sources/arxiv-2612.49169.md) · `catalog_import_only`
+- [Beyond Model Selection: Collaborative Metacontrol for Cost-Efficient Coding Agents](../sources/arxiv-2612.47866.md) · `catalog_import_only`
+- [RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience](../sources/arxiv-2612.46964.md) · `catalog_import_only`
+- [Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls](../sources/arxiv-2612.46686.md) · `catalog_import_only`
+- [When Requirements Leave Choices Open: How Coding Agents Ask, Assume, and Implement](../sources/arxiv-2612.46079.md) · `catalog_import_only`
+- [AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement](../sources/arxiv-2612.45715.md) · `catalog_import_only`
+- [FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning](../sources/arxiv-2612.45092.md) · `catalog_import_only`
+- [A Framework for Assessing Agentic Software Development Environments](../sources/arxiv-2612.44951.md) · `catalog_import_only`
+- [SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search](../sources/arxiv-2612.44936.md) · `catalog_import_only`
+- [webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?](../sources/arxiv-2612.44359.md) · `catalog_import_only`
+- [Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance](../sources/arxiv-2612.42483.md) · `catalog_import_only`
+- [Teaching Coding Agents Engineering Judgment](../sources/arxiv-2612.42393.md) · `catalog_import_only`
+- [State Independence in Web API Testing: Patterns and Implications for LLM-Based Test Generation](../sources/arxiv-2612.42172.md) · `catalog_import_only`
+- [Hy3DUniverse: Benchmarking Coding Agents for 3D Creation](../sources/arxiv-2612.42043.md) · `catalog_import_only`
+- [AutoSE: A Local-First Software Engineering Agent for Small Open-Weight Models](../sources/arxiv-2612.41927.md) · `catalog_import_only`
+- [Solo or Spawn: Do Coding Agents Delegate When It Pays Off?](../sources/arxiv-2612.41716.md) · `catalog_import_only`
+- [AfterSWE: What Coding Agents Leave Behind](../sources/arxiv-2612.41689.md) · `catalog_import_only`
+- [Intent Debt Paid, Cognitive Debt Remains: An Empirical Study of Developer Understanding and Intent Traceability in Pre-Coding Review for LLM Coding Agents](../sources/arxiv-2612.41683.md) · `catalog_import_only`
+- [Security of Subagent Delegation in Coding Agents: Risk Depends on the Model and the Attack](../sources/arxiv-2612.41615.md) · `catalog_import_only`
 - [Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss](../sources/arxiv-2612.41406.md) · `catalog_import_only`
 - [Patch-Conditioned Regression Recovery from Partial Success in Coding Agents](../sources/arxiv-2612.41320.md) · `catalog_import_only`
 - [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](../sources/arxiv-2612.41291.md) · `catalog_import_only`
+- [What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents](../sources/arxiv-2612.41217.md) · `catalog_import_only`
 - [The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding](../sources/arxiv-2612.41096.md) · `catalog_import_only`
 - [BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests](../sources/arxiv-2612.40707.md) · `catalog_import_only`
 - [Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists](../sources/arxiv-2612.40577.md) · `catalog_import_only`
@@ -342,6 +411,7 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 - [One Session or Many? Comparing How LLM Agents Search Code for Specification Violations](../sources/arxiv-2612.37939.md) · `catalog_import_only`
 - [Adaptive Test Selection and Refinement for Reinforcement Learning in Program Repair and Unit Test Generation](../sources/arxiv-2612.37932.md) · `catalog_import_only`
 - [Efficient Assertion Judgment Needs More than a Good Detector: A Measurement Audit of Budget-Constrained Agentic Verification](../sources/arxiv-2612.37895.md) · `catalog_import_only`
+- [PurpAgent: Integrating Security Reasoning into Coding Agents](../sources/arxiv-2612.37651.md) · `catalog_import_only`
 - [DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?](../sources/arxiv-2612.37611.md) · `catalog_import_only`
 - [SREORG: Refinement-Aware Program Specification Reorganization](../sources/arxiv-2612.36505.md) · `catalog_import_only`
 - [When Does the Harness Matter for LLM-Driven Discovery?](../sources/arxiv-2612.36303.md) · `catalog_import_only`
@@ -363,6 +433,7 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 - [Characterizing Human-Agent Dynamics in Agent-authored Pull Requests](../sources/arxiv-2612.33959.md) · `catalog_import_only`
 - [ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?](../sources/arxiv-2612.33947.md) · `catalog_import_only`
 - [KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses](../sources/arxiv-2612.33911.md) · `catalog_import_only`
+- [Multi-agent co-design of numerical algorithms and scientific software](../sources/arxiv-2612.33868.md) · `catalog_import_only`
 - [Diluted, Not Removed: How System Limits Slow Down AI Coding Agents](../sources/arxiv-2612.33685.md) · `catalog_import_only`
 - [Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It?](../sources/arxiv-2612.33451.md) · `catalog_import_only`
 - [FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks](../sources/arxiv-2612.33372.md) · `catalog_import_only`
@@ -371,6 +442,7 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 - [From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses](../sources/arxiv-2612.33053.md) · `catalog_import_only`
 - [Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents](../sources/arxiv-2612.33016.md) · `catalog_import_only`
 - [Traceback to the Future: What Logs Add to LLM-Based Root-Cause Localization](../sources/arxiv-2612.32895.md) · `catalog_import_only`
+- [When AI Writes the Code: Rethinking the Software Engineering Curriculum](../sources/arxiv-2612.32431.md) · `catalog_import_only`
 - [MiaodaBench: Benchmarking End-to-End Application Construction](../sources/arxiv-2612.32326.md) · `catalog_import_only`
 - [Runtime Intervention for Reliable Coding Agents](../sources/arxiv-2612.32257.md) · `catalog_import_only`
 - [The Road to Merge: Factors and Early Predictors of Acceptance for Agent-Authored Pull Requests](../sources/arxiv-2612.32253.md) · `catalog_import_only`
@@ -499,8 +571,12 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## comparison-and-reproducibility
 
-[Experiment reproducibility](../concepts/comparison-and-reproducibility.md) · 20 catalog entries
+[Experiment reproducibility](../concepts/comparison-and-reproducibility.md) · 24 catalog entries
 
+- [Decision instability beyond retrieval metrics in consolidated agent memory](../sources/arxiv-2612.49782.md) · `catalog_import_only`
+- [FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](../sources/arxiv-2612.49404.md) · `catalog_import_only`
+- [Framed or Unframed? What D-POAF Adds to AI Coding Agents: Context, Traceability and Governed Adaptation](../sources/arxiv-2612.49169.md) · `catalog_import_only`
+- [State Independence in Web API Testing: Patterns and Implications for LLM-Based Test Generation](../sources/arxiv-2612.42172.md) · `catalog_import_only`
 - [Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS](../sources/arxiv-2612.40654.md) · `catalog_import_only`
 - [When Code Models Inherit Mistakes: A Counterfactual Study of Error Transfer in LLM-Based Program Repair](../sources/arxiv-2612.37761.md) · `catalog_import_only`
 - [DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?](../sources/arxiv-2612.37611.md) · `catalog_import_only`
@@ -524,8 +600,9 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## context-window
 
-[Context management](../concepts/context-window.md) · 11 catalog entries
+[Context management](../concepts/context-window.md) · 12 catalog entries
 
+- [AutoSE: A Local-First Software Engineering Agent for Small Open-Weight Models](../sources/arxiv-2612.41927.md) · `catalog_import_only`
 - [Session Master Kit: Running a Long-Lived Autonomous Loop](../sources/arxiv-2612.39690.md) · `catalog_import_only`
 - [Efficient Assertion Judgment Needs More than a Good Detector: A Measurement Audit of Budget-Constrained Agentic Verification](../sources/arxiv-2612.37895.md) · `catalog_import_only`
 - [Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents](../sources/arxiv-2612.28038.md) · `catalog_import_only`
@@ -540,8 +617,11 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## debugging
 
-[Debugging and repair](../concepts/debugging.md) · 22 catalog entries
+[Debugging and repair](../concepts/debugging.md) · 25 catalog entries
 
+- [SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions](../sources/arxiv-2612.50907.md) · `catalog_import_only`
+- [Spire: Agentic Verification for Stronger Guarantees in Real-World Rust Systems](../sources/arxiv-2612.49650.md) · `catalog_import_only`
+- [Framed or Unframed? What D-POAF Adds to AI Coding Agents: Context, Traceability and Governed Adaptation](../sources/arxiv-2612.49169.md) · `catalog_import_only`
 - [Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS](../sources/arxiv-2612.40654.md) · `catalog_import_only`
 - [Beyond Linear Exploration: Tree-Guided Code Retrieval for Automated Program Repair](../sources/arxiv-2612.38524.md) · `catalog_import_only`
 - [SysConAgent: An LLM-Based Agentic Approach for Automated System-Level Concurrency Bug Reproduction](../sources/arxiv-2612.38147.md) · `catalog_import_only`
@@ -599,8 +679,9 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## formal-verification
 
-[Formal verification and proof](../concepts/formal-verification.md) · 13 catalog entries
+[Formal verification and proof](../concepts/formal-verification.md) · 14 catalog entries
 
+- [Spire: Agentic Verification for Stronger Guarantees in Real-World Rust Systems](../sources/arxiv-2612.49650.md) · `catalog_import_only`
 - [Expecto: Extracting Formal Specifications from Natural Language Description for Trustworthy Oracles](../sources/arxiv-2612.40337.md) · `catalog_import_only`
 - [SREORG: Refinement-Aware Program Specification Reorganization](../sources/arxiv-2612.36505.md) · `catalog_import_only`
 - [Anchor: Automated Generation of Specification and Proof for System Verification](../sources/arxiv-2612.35716.md) · `catalog_import_only`
@@ -634,8 +715,9 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## llm-as-judge
 
-[LLM-as-a-judge](../concepts/llm-as-judge.md) · 17 catalog entries
+[LLM-as-a-judge](../concepts/llm-as-judge.md) · 19 catalog entries
 
+- [Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls](../sources/arxiv-2612.46686.md) · `catalog_import_only`
 - [DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses](../sources/arxiv-2612.39844.md) · `catalog_import_only`
 - [Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries](../sources/arxiv-2612.38463.md) · `catalog_import_only`
 - [One Session or Many? Comparing How LLM Agents Search Code for Specification Violations](../sources/arxiv-2612.37939.md) · `catalog_import_only`
@@ -644,6 +726,7 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 - [S1Skills: Selecting Agent Skills with LLM-Judge Accuracy at Retrieval Speed](../sources/arxiv-2612.33864.md) · `catalog_import_only`
 - [The Reliability of Test-Execution Feedback from LLM-Generated Tests in Code Refinement](../sources/arxiv-2612.33596.md) · `catalog_import_only`
 - [FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks](../sources/arxiv-2612.33372.md) · `catalog_import_only`
+- [When AI Writes the Code: Rethinking the Software Engineering Curriculum](../sources/arxiv-2612.32431.md) · `catalog_import_only`
 - [Do Learned Correctness Evaluators Improve Cross-Generator Code Selection?](../sources/arxiv-2612.31789.md) · `catalog_import_only`
 - [Mitigating Non-Determinism in LLM-Based Judges through Ensembling](../sources/arxiv-2612.31630.md) · `catalog_import_only`
 - [Canaries in the Harness: Investigating Instruction Compliance in Coding Agents](../sources/arxiv-2612.30697.md) · `catalog_import_only`
@@ -656,12 +739,16 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## long-horizon-development
 
-[Long-horizon development](../concepts/long-horizon-development.md) · 29 catalog entries
+[Long-horizon development](../concepts/long-horizon-development.md) · 33 catalog entries
 
+- [SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions](../sources/arxiv-2612.50907.md) · `catalog_import_only`
+- [WebDevHorizon: Evaluating Coding Agents on Complete Web Feature Delivery](../sources/arxiv-2612.50184.md) · `catalog_import_only`
+- [AutoSE: A Local-First Software Engineering Agent for Small Open-Weight Models](../sources/arxiv-2612.41927.md) · `catalog_import_only`
 - [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](../sources/arxiv-2612.41291.md) · `catalog_import_only`
 - [Session Master Kit: Running a Long-Lived Autonomous Loop](../sources/arxiv-2612.39690.md) · `catalog_import_only`
 - [Trace Bilevel Skills: Learning Reusable Agent Skills from Execution Traces](../sources/arxiv-2612.38377.md) · `catalog_import_only`
 - [DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?](../sources/arxiv-2612.37611.md) · `catalog_import_only`
+- [Self-Managing Agent Teams Achieve Collective Intelligence](../sources/arxiv-2612.34628.md) · `catalog_import_only`
 - [O-Machine: Asynchronous Agent Harnesses for Persistent Intelligence](../sources/arxiv-2612.34304.md) · `catalog_import_only`
 - [Same Code, Different Behavior: A Controlled Mutation Study of Code--Documentation Inconsistency in Coding Agents](../sources/arxiv-2612.33345.md) · `catalog_import_only`
 - [Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics](../sources/arxiv-2612.33056.md) · `catalog_import_only`
@@ -690,8 +777,9 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## long-term-memory
 
-[Long-term agent memory](../concepts/long-term-memory.md) · 10 catalog entries
+[Long-term agent memory](../concepts/long-term-memory.md) · 11 catalog entries
 
+- [Decision instability beyond retrieval metrics in consolidated agent memory](../sources/arxiv-2612.49782.md) · `catalog_import_only`
 - [Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss](../sources/arxiv-2612.41406.md) · `catalog_import_only`
 - [MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory](../sources/arxiv-2612.40020.md) · `catalog_import_only`
 - [From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses](../sources/arxiv-2612.33053.md) · `catalog_import_only`
@@ -761,8 +849,10 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## prompt-injection
 
-[Prompt injection and agent security](../concepts/prompt-injection.md) · 4 catalog entries
+[Prompt injection and agent security](../concepts/prompt-injection.md) · 6 catalog entries
 
+- [TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems](../sources/arxiv-2612.50113.md) · `catalog_import_only`
+- [When Agents Don't Take "No": Curbing Guardrail Evasion while Keeping Utility](../sources/arxiv-2612.47713.md) · `catalog_import_only`
 - [Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems](../sources/arxiv-2612.39801.md) · `catalog_import_only`
 - [SkillSpector: A Pre-Publication Security Control for Agent Skills](../sources/arxiv-2612.38115.md) · `catalog_import_only`
 - [Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls](../sources/arxiv-2612.22175.md) · `catalog_import_only`
@@ -789,8 +879,9 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## repository-context
 
-[Repository context](../concepts/repository-context.md) · 7 catalog entries
+[Repository context](../concepts/repository-context.md) · 8 catalog entries
 
+- [Context Inheritance: A Git-Native Architecture and Pre-registered Study of Repository Context for AI Coding Agents](../sources/arxiv-2612.49326.md) · `catalog_import_only`
 - [Beyond Linear Exploration: Tree-Guided Code Retrieval for Automated Program Repair](../sources/arxiv-2612.38524.md) · `catalog_import_only`
 - [RAVEN: Repository-Aware Code Review via Context Navigation and Reusable Review Knowledge](../sources/arxiv-2612.34761.md) · `catalog_import_only`
 - [Do LLMs and Coding Agents Know What to Ignore? An Empirical Study of Restricted and Outdated Information](../sources/arxiv-2612.34047.md) · `catalog_import_only`
@@ -811,8 +902,14 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## self-evolution
 
-[Agent self-improvement](../concepts/self-evolution.md) · 36 catalog entries
+[Agent self-improvement](../concepts/self-evolution.md) · 42 catalog entries
 
+- [Learning What to Improve: Group-Level Gap Detection for Self-Evolving Agents](../sources/arxiv-2612.50973.md) · `catalog_import_only`
+- [EvoCost: Cost-Effective Agents via Harness Self-Evolution](../sources/arxiv-2612.50163.md) · `catalog_import_only`
+- [Information-Constrained Memory Evolution for Self-Improving Language Agents](../sources/arxiv-2612.49604.md) · `catalog_import_only`
+- [EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses](../sources/arxiv-2612.48915.md) · `catalog_import_only`
+- [When Does Learning to Edit Agent Skills Pay Off? A Finite-Budget Theory of Recursive Self-Improvement](../sources/arxiv-2612.48676.md) · `catalog_import_only`
+- [Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement](../sources/arxiv-2612.43788.md) · `catalog_import_only`
 - [RSIBench: Can AI Agents Improve Their Own Harnesses?](../sources/arxiv-2612.41450.md) · `catalog_import_only`
 - [Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate](../sources/arxiv-2612.39353.md) · `catalog_import_only`
 - [Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries](../sources/arxiv-2612.38463.md) · `catalog_import_only`
@@ -852,19 +949,30 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## software-engineering
 
-[Software engineering and agent systems](../concepts/software-engineering.md) · 60 catalog entries
+[Software engineering and agent systems](../concepts/software-engineering.md) · 71 catalog entries
 
+- [SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions](../sources/arxiv-2612.50907.md) · `catalog_import_only`
+- [Midcourse Sentinel: Selective Cancellation and Delivery Control in Agent Workflows](../sources/arxiv-2612.50768.md) · `catalog_import_only`
+- [RLReviewer: Structured Code Review Comment Generation with Verification-Guided Reinforcement Learning](../sources/arxiv-2612.50659.md) · `catalog_import_only`
+- [AgentBridge: Efficient State Synchronization in Cloud-Edge Agent Systems](../sources/arxiv-2612.50305.md) · `catalog_import_only`
+- [A Framework for Assessing Agentic Software Development Environments](../sources/arxiv-2612.44951.md) · `catalog_import_only`
+- [webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?](../sources/arxiv-2612.44359.md) · `catalog_import_only`
+- [Teaching Coding Agents Engineering Judgment](../sources/arxiv-2612.42393.md) · `catalog_import_only`
+- [AutoSE: A Local-First Software Engineering Agent for Small Open-Weight Models](../sources/arxiv-2612.41927.md) · `catalog_import_only`
 - [RSIBench: Can AI Agents Improve Their Own Harnesses?](../sources/arxiv-2612.41450.md) · `catalog_import_only`
 - [The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding](../sources/arxiv-2612.41096.md) · `catalog_import_only`
 - [Expecto: Extracting Formal Specifications from Natural Language Description for Trustworthy Oracles](../sources/arxiv-2612.40337.md) · `catalog_import_only`
 - [Vary the Statement, Not the Attempt: Maximizing Software Engineering Agent Distillation via Statement Portfolios](../sources/arxiv-2612.38031.md) · `catalog_import_only`
+- [PurpAgent: Integrating Security Reasoning into Coding Agents](../sources/arxiv-2612.37651.md) · `catalog_import_only`
 - [From Design Choices to Engineering Risks: A Large-Scale Empirical Study of Best Practices and Code Smells in Developer-Facing Open-Source Agent Frameworks](../sources/arxiv-2612.36371.md) · `catalog_import_only`
 - [DEFT: a Metamodel for Agentic Skills](../sources/arxiv-2612.35818.md) · `catalog_import_only`
 - [Anchor: Automated Generation of Specification and Proof for System Verification](../sources/arxiv-2612.35716.md) · `catalog_import_only`
 - [Toward Reproducible Prompt Transfer in Collaborative LLM-Assisted Software Engineering](../sources/arxiv-2612.34681.md) · `catalog_import_only`
 - [Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization](../sources/arxiv-2612.34655.md) · `catalog_import_only`
 - [Do LLMs and Coding Agents Know What to Ignore? An Empirical Study of Restricted and Outdated Information](../sources/arxiv-2612.34047.md) · `catalog_import_only`
+- [When AI Writes the Code: Rethinking the Software Engineering Curriculum](../sources/arxiv-2612.32431.md) · `catalog_import_only`
 - [Runtime Intervention for Reliable Coding Agents](../sources/arxiv-2612.32257.md) · `catalog_import_only`
+- [Can Misalignment Spiral out of Control in AI Agent Teams?](../sources/arxiv-2612.31309.md) · `catalog_import_only`
 - [Inspectable Control for Structure-Preserving Software Regeneration](../sources/arxiv-2612.30947.md) · `catalog_import_only`
 - [Beyond AI for Software Engineering: When Agent Skills Leave the Codebase](../sources/arxiv-2612.30917.md) · `catalog_import_only`
 - [History-Aware and Scope-Constrained Skill Evolution for Coding Agents](../sources/arxiv-2612.28888.md) · `catalog_import_only`
@@ -933,8 +1041,9 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## specification-driven-development
 
-[Specification-driven development](../concepts/specification-driven-development.md) · 12 catalog entries
+[Specification-driven development](../concepts/specification-driven-development.md) · 13 catalog entries
 
+- [WebDevHorizon: Evaluating Coding Agents on Complete Web Feature Delivery](../sources/arxiv-2612.50184.md) · `catalog_import_only`
 - [Spec Decay in OpenSpec: An Empirical Study of Spec-Code Contradictions](../sources/arxiv-2612.40537.md) · `catalog_import_only`
 - [Expecto: Extracting Formal Specifications from Natural Language Description for Trustworthy Oracles](../sources/arxiv-2612.40337.md) · `catalog_import_only`
 - [One Session or Many? Comparing How LLM Agents Search Code for Specification Violations](../sources/arxiv-2612.37939.md) · `catalog_import_only`
@@ -950,8 +1059,14 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## stateful-tool-use
 
-[Stateful tool use](../concepts/stateful-tool-use.md) · 26 catalog entries
+[Stateful tool use](../concepts/stateful-tool-use.md) · 32 catalog entries
 
+- [Two Parsers, One Tool Call: Measuring Whether Agent Governance Layers See the Arguments the Tool Receives](../sources/arxiv-2612.50997.md) · `catalog_import_only`
+- [How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks](../sources/arxiv-2612.49496.md) · `catalog_import_only`
+- [Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](../sources/arxiv-2612.49335.md) · `catalog_import_only`
+- [When Agents Don't Take "No": Curbing Guardrail Evasion while Keeping Utility](../sources/arxiv-2612.47713.md) · `catalog_import_only`
+- [Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls](../sources/arxiv-2612.46686.md) · `catalog_import_only`
+- [What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents](../sources/arxiv-2612.41217.md) · `catalog_import_only`
 - [MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory](../sources/arxiv-2612.40020.md) · `catalog_import_only`
 - [Beyond Linear Exploration: Tree-Guided Code Retrieval for Automated Program Repair](../sources/arxiv-2612.38524.md) · `catalog_import_only`
 - [One Session or Many? Comparing How LLM Agents Search Code for Specification Violations](../sources/arxiv-2612.37939.md) · `catalog_import_only`
@@ -995,8 +1110,9 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## task-planning
 
-[Task planning](../concepts/task-planning.md) · 3 catalog entries
+[Task planning](../concepts/task-planning.md) · 4 catalog entries
 
+- [Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance](../sources/arxiv-2612.42483.md) · `catalog_import_only`
 - [VeriBRT: Plan-Guided, Evidence-Based Automated Bug Reproduction](../sources/arxiv-2612.33162.md) · `catalog_import_only`
 - [SOCR: Applying CPU and Cluster Scheduling Strategies to Recursive Self-Improvement Workflow](../sources/arxiv-2612.30126.md) · `catalog_import_only`
 - [Dependencies Discovered During Work: Evidence from Public Jira Histories and a Replay of Declared, Readiness-Aware Development Paths](../sources/arxiv-2612.29455.md) · `catalog_import_only`
@@ -1010,8 +1126,9 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## tool-evaluation
 
-[Tool evaluation](../concepts/tool-evaluation.md) · 6 catalog entries
+[Tool evaluation](../concepts/tool-evaluation.md) · 7 catalog entries
 
+- [TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems](../sources/arxiv-2612.50113.md) · `catalog_import_only`
 - [Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development](../sources/arxiv-2612.38522.md) · `catalog_import_only`
 - [AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows](../sources/arxiv-2612.38059.md) · `catalog_import_only`
 - [Not Done Yet: Preserving Resource Obligations for Opaque Agent Tools](../sources/arxiv-2612.23645.md) · `catalog_import_only`
@@ -1021,10 +1138,14 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## tool-sandboxing
 
-[Tool sandboxing and authorization](../concepts/tool-sandboxing.md) · 14 catalog entries
+[Tool sandboxing and authorization](../concepts/tool-sandboxing.md) · 18 catalog entries
 
+- [The Limits of AI Agent Guardrails: An Empirical Study of Assumptions and Failures](../sources/arxiv-2612.49367.md) · `catalog_import_only`
+- [Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](../sources/arxiv-2612.49335.md) · `catalog_import_only`
+- [When Agents Don't Take "No": Curbing Guardrail Evasion while Keeping Utility](../sources/arxiv-2612.47713.md) · `catalog_import_only`
 - [DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses](../sources/arxiv-2612.39844.md) · `catalog_import_only`
 - [AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows](../sources/arxiv-2612.38059.md) · `catalog_import_only`
+- [Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization](../sources/arxiv-2612.37458.md) · `catalog_import_only`
 - [CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](../sources/arxiv-2612.35695.md) · `catalog_import_only`
 - [Beyond Verified Code: Residual Proof Admission for Agentic Engineering](../sources/arxiv-2612.33645.md) · `catalog_import_only`
 - [Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents](../sources/arxiv-2612.30302.md) · `catalog_import_only`
@@ -1040,11 +1161,14 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## unit-testing
 
-[Unit testing](../concepts/unit-testing.md) · 15 catalog entries
+[Unit testing](../concepts/unit-testing.md) · 18 catalog entries
 
+- [State Independence in Web API Testing: Patterns and Implications for LLM-Based Test Generation](../sources/arxiv-2612.42172.md) · `catalog_import_only`
 - [Adaptive Test Selection and Refinement for Reinforcement Learning in Program Repair and Unit Test Generation](../sources/arxiv-2612.37932.md) · `catalog_import_only`
+- [ARBB: A Tool for Agentic Black-Box Testing of REST APIs with Metamorphic Oracles](../sources/arxiv-2612.35107.md) · `catalog_import_only`
 - [The Reliability of Test-Execution Feedback from LLM-Generated Tests in Code Refinement](../sources/arxiv-2612.33596.md) · `catalog_import_only`
 - [VeriBRT: Plan-Guided, Evidence-Based Automated Bug Reproduction](../sources/arxiv-2612.33162.md) · `catalog_import_only`
+- [When AI Writes the Code: Rethinking the Software Engineering Curriculum](../sources/arxiv-2612.32431.md) · `catalog_import_only`
 - [Think harder, not hotter? Temperature and reasoning effort in LLM unit test generation](../sources/arxiv-2612.25263.md) · `catalog_import_only`
 - [Do AI-Generated Tests Verify Anything?](../sources/arxiv-2612.22284.md) · `catalog_import_only`
 - [Requirements as Oracle: Agentic Exploration over Simulated Software for Acceptance Test Generation](../sources/arxiv-2612.22161.md) · `catalog_import_only`
@@ -1060,11 +1184,16 @@ Generated from `papers.jsonl` by `catalog-topics/1`. Entries below are bibliogra
 
 ## workflow-optimization
 
-[Workflow optimization](../concepts/workflow-optimization.md) · 43 catalog entries
+[Workflow optimization](../concepts/workflow-optimization.md) · 48 catalog entries
 
+- [EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses](../sources/arxiv-2612.48915.md) · `catalog_import_only`
+- [Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls](../sources/arxiv-2612.46686.md) · `catalog_import_only`
 - [RSIBench: Can AI Agents Improve Their Own Harnesses?](../sources/arxiv-2612.41450.md) · `catalog_import_only`
+- [Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](../sources/arxiv-2612.41397.md) · `catalog_import_only`
+- [What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents](../sources/arxiv-2612.41217.md) · `catalog_import_only`
 - [DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses](../sources/arxiv-2612.39844.md) · `catalog_import_only`
 - [The Harness: One Agent Harness for Anything that Acts](../sources/arxiv-2612.39739.md) · `catalog_import_only`
+- [Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization](../sources/arxiv-2612.37458.md) · `catalog_import_only`
 - [Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them](../sources/arxiv-2612.35337.md) · `catalog_import_only`
 - [What Are They Doing?! A Commit-Level Study of Hyperactive AI-Augmented Developers on GitHub](../sources/arxiv-2612.34896.md) · `catalog_import_only`
 - [O-Machine: Asynchronous Agent Harnesses for Persistent Intelligence](../sources/arxiv-2612.34304.md) · `catalog_import_only`

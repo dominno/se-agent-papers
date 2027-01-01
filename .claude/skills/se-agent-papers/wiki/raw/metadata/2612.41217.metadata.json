@@ -1,0 +1,17 @@
+{
+  "arxiv_id": "2612.41217",
+  "version": "2612.41217v1",
+  "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
+  "authors": [
+    "Igor Santos-Grueiro"
+  ],
+  "url": "https://arxiv.org/abs/2612.41217v1",
+  "source_url": "https://arxiv.org/pdf/2612.41217v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "published": "2026-12-24T16:31:16Z",
+  "updated": "2026-12-24T16:31:16Z"
+}

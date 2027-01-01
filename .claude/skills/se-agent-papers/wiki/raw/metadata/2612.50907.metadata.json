@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.50907",
+  "version": "2612.50907v1",
+  "title": "SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions",
+  "authors": [
+    "Fang Niu",
+    "Leqi Zheng",
+    "Siyu Lin",
+    "Yichen Gong",
+    "Gan Luo",
+    "Xiaomeng Hu",
+    "Max Zhang",
+    "Yue Chen",
+    "Tong Zhang",
+    "Jiwei Tang",
+    "Songyuanyi Lu",
+    "Zeyu Zheng"
+  ],
+  "url": "https://arxiv.org/abs/2612.50907v1",
+  "source_url": "https://arxiv.org/pdf/2612.50907v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-31T17:04:37Z",
+  "updated": "2026-12-31T17:04:37Z"
+}

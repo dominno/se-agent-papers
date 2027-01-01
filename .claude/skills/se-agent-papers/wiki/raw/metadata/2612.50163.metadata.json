@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.50163",
+  "version": "2612.50163v1",
+  "title": "EvoCost: Cost-Effective Agents via Harness Self-Evolution",
+  "authors": [
+    "Meihao Fan",
+    "Yuxin Zhang",
+    "Ju Fan",
+    "Shaolei Zhang",
+    "Jie Song",
+    "Peng Li",
+    "Tieying Zhang",
+    "Jianjun Chen",
+    "Wu Xiang",
+    "Xiaoyong Du"
+  ],
+  "url": "https://arxiv.org/abs/2612.50163v1",
+  "source_url": "https://arxiv.org/pdf/2612.50163v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.LG",
+    "cs.AI"
+  ],
+  "published": "2026-12-31T10:01:43Z",
+  "updated": "2026-12-31T10:01:43Z"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.50871",
+  "version": "2612.50871v1",
+  "title": "SWE-Unship: When Passing Tests Should Fail",
+  "authors": [
+    "Leqi Zheng",
+    "Fang Niu",
+    "Yichen Gong",
+    "Siyu Lin",
+    "Gan Luo",
+    "Xiaomeng Hu",
+    "Jiajun Zhang",
+    "Yue Chen",
+    "Tong Zhang",
+    "Jiwei Tang",
+    "Songyuanyi Lu",
+    "Zeyu Zheng"
+  ],
+  "url": "https://arxiv.org/abs/2612.50871v1",
+  "source_url": "https://arxiv.org/pdf/2612.50871v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-31T16:50:28Z",
+  "updated": "2026-12-31T16:50:28Z"
+}

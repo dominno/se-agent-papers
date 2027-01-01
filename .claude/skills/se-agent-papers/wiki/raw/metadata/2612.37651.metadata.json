@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.37651",
+  "version": "2612.37651v1",
+  "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+  "authors": [
+    "Yifeng Ding",
+    "Zhe Wang",
+    "Haoyu Zhai",
+    "Xinzhuo Li",
+    "Xiaona Zhou",
+    "Ismini Lourentzou",
+    "Lingming Zhang",
+    "Gang Wang"
+  ],
+  "url": "https://arxiv.org/abs/2612.37651v1",
+  "source_url": "https://arxiv.org/pdf/2612.37651v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.CR",
+    "cs.CL",
+    "cs.LG",
+    "cs.SE"
+  ],
+  "published": "2026-12-22T18:21:19Z",
+  "updated": "2026-12-22T18:21:19Z"
+}

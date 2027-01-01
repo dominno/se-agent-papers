@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.44359",
+  "version": "2612.44359v2",
+  "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+  "authors": [
+    "Xuanwang Zhang",
+    "Yuteng Han",
+    "Xinyu Liu",
+    "Junze Zhu",
+    "Kaiyuan Peng",
+    "Yumeng Zhang",
+    "Kunze Meng",
+    "Yanquan Chen",
+    "Mingyu Pei",
+    "Zheng Ma",
+    "Lewei Lu",
+    "Zhen Wu",
+    "Xinyu Dai"
+  ],
+  "url": "https://arxiv.org/abs/2612.44359v2",
+  "source_url": "https://arxiv.org/pdf/2612.44359v2",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-12-28T06:59:09Z",
+  "updated": "2026-12-29T11:24:37Z"
+}

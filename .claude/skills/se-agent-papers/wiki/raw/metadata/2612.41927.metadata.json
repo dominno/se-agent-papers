@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.41927",
+  "version": "2612.41927v1",
+  "title": "AutoSE: A Local-First Software Engineering Agent for Small Open-Weight Models",
+  "authors": [
+    "Aviral Gupta",
+    "Arihant Tripathy",
+    "Ch Pavan Harshit",
+    "Aneesh Sambu",
+    "Karthik Vaidhyanathan"
+  ],
+  "url": "https://arxiv.org/abs/2612.41927v1",
+  "source_url": "https://arxiv.org/pdf/2612.41927v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-12-25T08:21:04Z",
+  "updated": "2026-12-25T08:21:04Z"
+}

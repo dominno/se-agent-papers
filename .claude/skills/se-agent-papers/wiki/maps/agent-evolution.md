@@ -81,10 +81,23 @@ flowchart TD
 
 Heuristic navigation, not a synthesis or citation claim. See the [complete topic discovery index](../catalog/topic_index.md).
 
-126 catalog entries related to this map:
+143 catalog entries related to this map:
 
+- [Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach](../sources/arxiv-2612.51150.md) · `catalog_import_only`
+- [Learning What to Improve: Group-Level Gap Detection for Self-Evolving Agents](../sources/arxiv-2612.50973.md) · `catalog_import_only`
+- [EvoCost: Cost-Effective Agents via Harness Self-Evolution](../sources/arxiv-2612.50163.md) · `catalog_import_only`
+- [TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems](../sources/arxiv-2612.50113.md) · `catalog_import_only`
+- [Information-Constrained Memory Evolution for Self-Improving Language Agents](../sources/arxiv-2612.49604.md) · `catalog_import_only`
+- [EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses](../sources/arxiv-2612.48915.md) · `catalog_import_only`
+- [When Does Learning to Edit Agent Skills Pay Off? A Finite-Budget Theory of Recursive Self-Improvement](../sources/arxiv-2612.48676.md) · `catalog_import_only`
+- [Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls](../sources/arxiv-2612.46686.md) · `catalog_import_only`
+- [Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement](../sources/arxiv-2612.43788.md) · `catalog_import_only`
+- [Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance](../sources/arxiv-2612.42483.md) · `catalog_import_only`
 - [RSIBench: Can AI Agents Improve Their Own Harnesses?](../sources/arxiv-2612.41450.md) · `catalog_import_only`
+- [Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](../sources/arxiv-2612.41397.md) · `catalog_import_only`
+- [What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents](../sources/arxiv-2612.41217.md) · `catalog_import_only`
 - [Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS](../sources/arxiv-2612.40654.md) · `catalog_import_only`
+- [State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs](../sources/arxiv-2612.40097.md) · `catalog_import_only`
 - [DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses](../sources/arxiv-2612.39844.md) · `catalog_import_only`
 - [Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems](../sources/arxiv-2612.39801.md) · `catalog_import_only`
 - [The Harness: One Agent Harness for Anything that Acts](../sources/arxiv-2612.39739.md) · `catalog_import_only`
@@ -95,6 +108,8 @@ Heuristic navigation, not a synthesis or citation claim. See the [complete topic
 - [SkillSpector: A Pre-Publication Security Control for Agent Skills](../sources/arxiv-2612.38115.md) · `catalog_import_only`
 - [AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows](../sources/arxiv-2612.38059.md) · `catalog_import_only`
 - [Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production](../sources/arxiv-2612.38007.md) · `catalog_import_only`
+- [PurpAgent: Integrating Security Reasoning into Coding Agents](../sources/arxiv-2612.37651.md) · `catalog_import_only`
+- [Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization](../sources/arxiv-2612.37458.md) · `catalog_import_only`
 - [Self-Improving Skills from Failure: Learning to Recover, Remember, and Evolve](../sources/arxiv-2612.37318.md) · `catalog_import_only`
 - [How Are Agent Skills Licensed? Prevalence, Consistency, Evolution, and Conflicts](../sources/arxiv-2612.36540.md) · `catalog_import_only`
 - [ProcEvo: Self-Evolving Multi-Agent Orchestration via Process-Guided Attribution](../sources/arxiv-2612.36225.md) · `catalog_import_only`
@@ -106,10 +121,12 @@ Heuristic navigation, not a synthesis or citation claim. See the [complete topic
 - [When Agent Records Cannot Identify an Origin: Observational Equivalence, Evidence Dependency and Evaluative Reporting in Multi-Agent Incident Forensics](../sources/arxiv-2612.35142.md) · `catalog_import_only`
 - [What Are They Doing?! A Commit-Level Study of Hyperactive AI-Augmented Developers on GitHub](../sources/arxiv-2612.34896.md) · `catalog_import_only`
 - [Toward Reproducible Prompt Transfer in Collaborative LLM-Assisted Software Engineering](../sources/arxiv-2612.34681.md) · `catalog_import_only`
+- [Self-Managing Agent Teams Achieve Collective Intelligence](../sources/arxiv-2612.34628.md) · `catalog_import_only`
 - [Who Guards the Gatekeepers? Human Oversight in Open-Source Development with AI Coding Agents](../sources/arxiv-2612.34508.md) · `catalog_import_only`
 - [O-Machine: Asynchronous Agent Harnesses for Persistent Intelligence](../sources/arxiv-2612.34304.md) · `catalog_import_only`
 - [ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?](../sources/arxiv-2612.33947.md) · `catalog_import_only`
 - [KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses](../sources/arxiv-2612.33911.md) · `catalog_import_only`
+- [Multi-agent co-design of numerical algorithms and scientific software](../sources/arxiv-2612.33868.md) · `catalog_import_only`
 - [S1Skills: Selecting Agent Skills with LLM-Judge Accuracy at Retrieval Speed](../sources/arxiv-2612.33864.md) · `catalog_import_only`
 - [Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It?](../sources/arxiv-2612.33451.md) · `catalog_import_only`
 - [Same Code, Different Behavior: A Controlled Mutation Study of Code--Documentation Inconsistency in Coding Agents](../sources/arxiv-2612.33345.md) · `catalog_import_only`

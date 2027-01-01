@@ -73,8 +73,18 @@ flowchart TD
 
 Heuristic navigation, not a synthesis or citation claim. See the [complete topic discovery index](../catalog/topic_index.md).
 
-99 catalog entries related to this map:
+113 catalog entries related to this map:
 
+- [SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions](../sources/arxiv-2612.50907.md) · `catalog_import_only`
+- [Midcourse Sentinel: Selective Cancellation and Delivery Control in Agent Workflows](../sources/arxiv-2612.50768.md) · `catalog_import_only`
+- [RLReviewer: Structured Code Review Comment Generation with Verification-Guided Reinforcement Learning](../sources/arxiv-2612.50659.md) · `catalog_import_only`
+- [AgentBridge: Efficient State Synchronization in Cloud-Edge Agent Systems](../sources/arxiv-2612.50305.md) · `catalog_import_only`
+- [WebDevHorizon: Evaluating Coding Agents on Complete Web Feature Delivery](../sources/arxiv-2612.50184.md) · `catalog_import_only`
+- [A Framework for Assessing Agentic Software Development Environments](../sources/arxiv-2612.44951.md) · `catalog_import_only`
+- [webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?](../sources/arxiv-2612.44359.md) · `catalog_import_only`
+- [Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance](../sources/arxiv-2612.42483.md) · `catalog_import_only`
+- [Teaching Coding Agents Engineering Judgment](../sources/arxiv-2612.42393.md) · `catalog_import_only`
+- [AutoSE: A Local-First Software Engineering Agent for Small Open-Weight Models](../sources/arxiv-2612.41927.md) · `catalog_import_only`
 - [RSIBench: Can AI Agents Improve Their Own Harnesses?](../sources/arxiv-2612.41450.md) · `catalog_import_only`
 - [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](../sources/arxiv-2612.41291.md) · `catalog_import_only`
 - [The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding](../sources/arxiv-2612.41096.md) · `catalog_import_only`
@@ -84,6 +94,7 @@ Heuristic navigation, not a synthesis or citation claim. See the [complete topic
 - [Trace Bilevel Skills: Learning Reusable Agent Skills from Execution Traces](../sources/arxiv-2612.38377.md) · `catalog_import_only`
 - [Vary the Statement, Not the Attempt: Maximizing Software Engineering Agent Distillation via Statement Portfolios](../sources/arxiv-2612.38031.md) · `catalog_import_only`
 - [One Session or Many? Comparing How LLM Agents Search Code for Specification Violations](../sources/arxiv-2612.37939.md) · `catalog_import_only`
+- [PurpAgent: Integrating Security Reasoning into Coding Agents](../sources/arxiv-2612.37651.md) · `catalog_import_only`
 - [DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?](../sources/arxiv-2612.37611.md) · `catalog_import_only`
 - [SREORG: Refinement-Aware Program Specification Reorganization](../sources/arxiv-2612.36505.md) · `catalog_import_only`
 - [From Design Choices to Engineering Risks: A Large-Scale Empirical Study of Best Practices and Code Smells in Developer-Facing Open-Source Agent Frameworks](../sources/arxiv-2612.36371.md) · `catalog_import_only`
@@ -93,14 +104,17 @@ Heuristic navigation, not a synthesis or citation claim. See the [complete topic
 - [Anchor: Automated Generation of Specification and Proof for System Verification](../sources/arxiv-2612.35716.md) · `catalog_import_only`
 - [Toward Reproducible Prompt Transfer in Collaborative LLM-Assisted Software Engineering](../sources/arxiv-2612.34681.md) · `catalog_import_only`
 - [Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization](../sources/arxiv-2612.34655.md) · `catalog_import_only`
+- [Self-Managing Agent Teams Achieve Collective Intelligence](../sources/arxiv-2612.34628.md) · `catalog_import_only`
 - [O-Machine: Asynchronous Agent Harnesses for Persistent Intelligence](../sources/arxiv-2612.34304.md) · `catalog_import_only`
 - [AERA: Agent-Based Evaluation of Reference Architectures and Blueprints](../sources/arxiv-2612.34289.md) · `catalog_import_only`
 - [Do LLMs and Coding Agents Know What to Ignore? An Empirical Study of Restricted and Outdated Information](../sources/arxiv-2612.34047.md) · `catalog_import_only`
 - [Same Code, Different Behavior: A Controlled Mutation Study of Code--Documentation Inconsistency in Coding Agents](../sources/arxiv-2612.33345.md) · `catalog_import_only`
 - [VeriBRT: Plan-Guided, Evidence-Based Automated Bug Reproduction](../sources/arxiv-2612.33162.md) · `catalog_import_only`
 - [Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics](../sources/arxiv-2612.33056.md) · `catalog_import_only`
+- [When AI Writes the Code: Rethinking the Software Engineering Curriculum](../sources/arxiv-2612.32431.md) · `catalog_import_only`
 - [Runtime Intervention for Reliable Coding Agents](../sources/arxiv-2612.32257.md) · `catalog_import_only`
 - [The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation](../sources/arxiv-2612.31933.md) · `catalog_import_only`
+- [Can Misalignment Spiral out of Control in AI Agent Teams?](../sources/arxiv-2612.31309.md) · `catalog_import_only`
 - [Inspectable Control for Structure-Preserving Software Regeneration](../sources/arxiv-2612.30947.md) · `catalog_import_only`
 - [Beyond AI for Software Engineering: When Agent Skills Leave the Codebase](../sources/arxiv-2612.30917.md) · `catalog_import_only`
 - [SOCR: Applying CPU and Cluster Scheduling Strategies to Recursive Self-Improvement Workflow](../sources/arxiv-2612.30126.md) · `catalog_import_only`

@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2612.40097",
+  "version": "2612.40097v1",
+  "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+  "authors": [
+    "Yiheng Sun",
+    "Huifei Wang",
+    "Yancheng Zhu",
+    "Zhenyu Li",
+    "Zebin Zhao",
+    "Yifan Yuan"
+  ],
+  "url": "https://arxiv.org/abs/2612.40097v1",
+  "source_url": "https://arxiv.org/pdf/2612.40097v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.MA"
+  ],
+  "published": "2026-12-24T00:08:05Z",
+  "updated": "2026-12-24T00:08:05Z"
+}

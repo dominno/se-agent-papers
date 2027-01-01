@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.49782",
+  "version": "2612.49782v1",
+  "title": "Decision instability beyond retrieval metrics in consolidated agent memory",
+  "authors": [
+    "Unmesa Ray",
+    "JeeWoong Park"
+  ],
+  "url": "https://arxiv.org/abs/2612.49782v1",
+  "source_url": "https://arxiv.org/pdf/2612.49782v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.CC",
+    "cs.CL"
+  ],
+  "published": "2026-12-31T04:41:56Z",
+  "updated": "2026-12-31T04:41:56Z"
+}

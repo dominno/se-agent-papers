@@ -76,8 +76,38 @@ flowchart TD
 
 Heuristic navigation, not a synthesis or citation claim. See the [complete topic discovery index](../catalog/topic_index.md).
 
-189 catalog entries related to this map:
+221 catalog entries related to this map:
 
+- [Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach](../sources/arxiv-2612.51150.md) · `catalog_import_only`
+- [Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks](../sources/arxiv-2612.50941.md) · `catalog_import_only`
+- [EviFix: Strategy-Constrained Evidence Reasoning for Automated Vulnerability Repair](../sources/arxiv-2612.50929.md) · `catalog_import_only`
+- [SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions](../sources/arxiv-2612.50907.md) · `catalog_import_only`
+- [SWE-Unship: When Passing Tests Should Fail](../sources/arxiv-2612.50871.md) · `catalog_import_only`
+- [RLReviewer: Structured Code Review Comment Generation with Verification-Guided Reinforcement Learning](../sources/arxiv-2612.50659.md) · `catalog_import_only`
+- [XTwin: A Zero-Middleware Governance and Reliability Microkernel for Always-On LLM Agents](../sources/arxiv-2612.50241.md) · `catalog_import_only`
+- [WebDevHorizon: Evaluating Coding Agents on Complete Web Feature Delivery](../sources/arxiv-2612.50184.md) · `catalog_import_only`
+- [EvoCost: Cost-Effective Agents via Harness Self-Evolution](../sources/arxiv-2612.50163.md) · `catalog_import_only`
+- [TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems](../sources/arxiv-2612.50113.md) · `catalog_import_only`
+- [Sensitive Benchmark, Inert Patches: A Positive-Controlled Replay of Budgeted LLM Agents for Repository Performance Optimization](../sources/arxiv-2612.49863.md) · `catalog_import_only`
+- [Decision instability beyond retrieval metrics in consolidated agent memory](../sources/arxiv-2612.49782.md) · `catalog_import_only`
+- [Spire: Agentic Verification for Stronger Guarantees in Real-World Rust Systems](../sources/arxiv-2612.49650.md) · `catalog_import_only`
+- [How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks](../sources/arxiv-2612.49496.md) · `catalog_import_only`
+- [FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](../sources/arxiv-2612.49404.md) · `catalog_import_only`
+- [Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss](../sources/arxiv-2612.49351.md) · `catalog_import_only`
+- [Framed or Unframed? What D-POAF Adds to AI Coding Agents: Context, Traceability and Governed Adaptation](../sources/arxiv-2612.49169.md) · `catalog_import_only`
+- [When Agents Don't Take "No": Curbing Guardrail Evasion while Keeping Utility](../sources/arxiv-2612.47713.md) · `catalog_import_only`
+- [RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience](../sources/arxiv-2612.46964.md) · `catalog_import_only`
+- [When Requirements Leave Choices Open: How Coding Agents Ask, Assume, and Implement](../sources/arxiv-2612.46079.md) · `catalog_import_only`
+- [FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning](../sources/arxiv-2612.45092.md) · `catalog_import_only`
+- [webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?](../sources/arxiv-2612.44359.md) · `catalog_import_only`
+- [Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement](../sources/arxiv-2612.43788.md) · `catalog_import_only`
+- [Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance](../sources/arxiv-2612.42483.md) · `catalog_import_only`
+- [Teaching Coding Agents Engineering Judgment](../sources/arxiv-2612.42393.md) · `catalog_import_only`
+- [State Independence in Web API Testing: Patterns and Implications for LLM-Based Test Generation](../sources/arxiv-2612.42172.md) · `catalog_import_only`
+- [Hy3DUniverse: Benchmarking Coding Agents for 3D Creation](../sources/arxiv-2612.42043.md) · `catalog_import_only`
+- [AutoSE: A Local-First Software Engineering Agent for Small Open-Weight Models](../sources/arxiv-2612.41927.md) · `catalog_import_only`
+- [Solo or Spawn: Do Coding Agents Delegate When It Pays Off?](../sources/arxiv-2612.41716.md) · `catalog_import_only`
+- [AfterSWE: What Coding Agents Leave Behind](../sources/arxiv-2612.41689.md) · `catalog_import_only`
 - [RSIBench: Can AI Agents Improve Their Own Harnesses?](../sources/arxiv-2612.41450.md) · `catalog_import_only`
 - [Patch-Conditioned Regression Recovery from Partial Success in Coding Agents](../sources/arxiv-2612.41320.md) · `catalog_import_only`
 - [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](../sources/arxiv-2612.41291.md) · `catalog_import_only`
@@ -113,6 +143,7 @@ Heuristic navigation, not a synthesis or citation claim. See the [complete topic
 - [Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them](../sources/arxiv-2612.35337.md) · `catalog_import_only`
 - [What Passing Tests Fail to Reveal About Automated C-to-Rust Translation](../sources/arxiv-2612.35176.md) · `catalog_import_only`
 - [Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers](../sources/arxiv-2612.35119.md) · `catalog_import_only`
+- [ARBB: A Tool for Agentic Black-Box Testing of REST APIs with Metamorphic Oracles](../sources/arxiv-2612.35107.md) · `catalog_import_only`
 - [Toward Reproducible Prompt Transfer in Collaborative LLM-Assisted Software Engineering](../sources/arxiv-2612.34681.md) · `catalog_import_only`
 - [Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization](../sources/arxiv-2612.34655.md) · `catalog_import_only`
 - [GRACE-Bench: Can Coding Agents Make Game Systems Work Together?](../sources/arxiv-2612.34164.md) · `catalog_import_only`
@@ -127,6 +158,7 @@ Heuristic navigation, not a synthesis or citation claim. See the [complete topic
 - [Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics](../sources/arxiv-2612.33056.md) · `catalog_import_only`
 - [Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents](../sources/arxiv-2612.33016.md) · `catalog_import_only`
 - [Traceback to the Future: What Logs Add to LLM-Based Root-Cause Localization](../sources/arxiv-2612.32895.md) · `catalog_import_only`
+- [When AI Writes the Code: Rethinking the Software Engineering Curriculum](../sources/arxiv-2612.32431.md) · `catalog_import_only`
 - [MiaodaBench: Benchmarking End-to-End Application Construction](../sources/arxiv-2612.32326.md) · `catalog_import_only`
 - [Runtime Intervention for Reliable Coding Agents](../sources/arxiv-2612.32257.md) · `catalog_import_only`
 - [Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents](../sources/arxiv-2612.32088.md) · `catalog_import_only`

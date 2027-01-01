@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.49404",
+  "version": "2612.49404v1",
+  "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+  "authors": [
+    "Jiaheng Lu",
+    "Xian Wang",
+    "Chuyue Wang",
+    "Shrishti Roy",
+    "Colin Zhao",
+    "Sidharth Sankhe",
+    "Xuting Liu",
+    "Spyros Pavlatos",
+    "Linh Phan",
+    "Vincent Liu"
+  ],
+  "url": "https://arxiv.org/abs/2612.49404v1",
+  "source_url": "https://arxiv.org/pdf/2612.49404v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI",
+    "cs.CL",
+    "cs.LG"
+  ],
+  "published": "2026-12-30T22:07:45Z",
+  "updated": "2026-12-30T22:07:45Z"
+}

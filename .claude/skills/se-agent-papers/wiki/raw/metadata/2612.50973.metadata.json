@@ -1,0 +1,18 @@
+{
+  "arxiv_id": "2612.50973",
+  "version": "2612.50973v1",
+  "title": "Learning What to Improve: Group-Level Gap Detection for Self-Evolving Agents",
+  "authors": [
+    "Florin Cuconasu",
+    "Kwei-Herng Lai",
+    "Mohammad Alqudah"
+  ],
+  "url": "https://arxiv.org/abs/2612.50973v1",
+  "source_url": "https://arxiv.org/pdf/2612.50973v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.CL"
+  ],
+  "published": "2026-12-31T17:38:41Z",
+  "updated": "2026-12-31T17:38:41Z"
+}

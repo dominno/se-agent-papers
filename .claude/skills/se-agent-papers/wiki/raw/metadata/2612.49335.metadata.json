@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2612.49335",
+  "version": "2612.49335v1",
+  "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+  "authors": [
+    "Agastya Seth",
+    "Yash Tomar",
+    "Sehej Jain"
+  ],
+  "url": "https://arxiv.org/abs/2612.49335v1",
+  "source_url": "https://arxiv.org/pdf/2612.49335v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.SE"
+  ],
+  "published": "2026-12-30T20:43:02Z",
+  "updated": "2026-12-30T20:43:02Z"
+}

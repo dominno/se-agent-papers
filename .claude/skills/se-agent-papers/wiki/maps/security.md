@@ -78,18 +78,27 @@ flowchart TD
 
 Heuristic navigation, not a synthesis or citation claim. See the [complete topic discovery index](../catalog/topic_index.md).
 
-24 catalog entries related to this map:
+33 catalog entries related to this map:
 
+- [Two Parsers, One Tool Call: Measuring Whether Agent Governance Layers See the Arguments the Tool Receives](../sources/arxiv-2612.50997.md) · `catalog_import_only`
+- [TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems](../sources/arxiv-2612.50113.md) · `catalog_import_only`
+- [The Limits of AI Agent Guardrails: An Empirical Study of Assumptions and Failures](../sources/arxiv-2612.49367.md) · `catalog_import_only`
+- [Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](../sources/arxiv-2612.49335.md) · `catalog_import_only`
+- [When Agents Don't Take "No": Curbing Guardrail Evasion while Keeping Utility](../sources/arxiv-2612.47713.md) · `catalog_import_only`
+- [Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](../sources/arxiv-2612.41397.md) · `catalog_import_only`
 - [The Impact of the MIT + NO CLAUDE License](../sources/arxiv-2612.40448.md) · `catalog_import_only`
 - [DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses](../sources/arxiv-2612.39844.md) · `catalog_import_only`
 - [Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems](../sources/arxiv-2612.39801.md) · `catalog_import_only`
 - [How Are AI Policies Maintained in Open-Source Software? A Preliminary Study](../sources/arxiv-2612.38696.md) · `catalog_import_only`
 - [SkillSpector: A Pre-Publication Security Control for Agent Skills](../sources/arxiv-2612.38115.md) · `catalog_import_only`
 - [AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows](../sources/arxiv-2612.38059.md) · `catalog_import_only`
+- [PurpAgent: Integrating Security Reasoning into Coding Agents](../sources/arxiv-2612.37651.md) · `catalog_import_only`
+- [Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization](../sources/arxiv-2612.37458.md) · `catalog_import_only`
 - [Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated](../sources/arxiv-2612.36092.md) · `catalog_import_only`
 - [CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](../sources/arxiv-2612.35695.md) · `catalog_import_only`
 - [Who Guards the Gatekeepers? Human Oversight in Open-Source Development with AI Coding Agents](../sources/arxiv-2612.34508.md) · `catalog_import_only`
 - [Beyond Verified Code: Residual Proof Admission for Agentic Engineering](../sources/arxiv-2612.33645.md) · `catalog_import_only`
+- [When AI Writes the Code: Rethinking the Software Engineering Curriculum](../sources/arxiv-2612.32431.md) · `catalog_import_only`
 - [The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation](../sources/arxiv-2612.31933.md) · `catalog_import_only`
 - [Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents](../sources/arxiv-2612.30302.md) · `catalog_import_only`
 - [Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill](../sources/arxiv-2612.27668.md) · `catalog_import_only`

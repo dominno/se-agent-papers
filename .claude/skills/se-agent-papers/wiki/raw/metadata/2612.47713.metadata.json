@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.47713",
+  "version": "2612.47713v1",
+  "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
+  "authors": [
+    "Haitao Su",
+    "Xikai Xiong",
+    "Zhongwen Li",
+    "Jingyu Bao",
+    "Yue Qin",
+    "Baojun Liu",
+    "Xin Miao",
+    "Zhimin Cao",
+    "Yuan Zhou"
+  ],
+  "url": "https://arxiv.org/abs/2612.47713v1",
+  "source_url": "https://arxiv.org/pdf/2612.47713v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.AI",
+    "cs.CR"
+  ],
+  "published": "2026-12-30T04:07:16Z",
+  "updated": "2026-12-30T04:07:16Z"
+}

@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2612.49326",
+  "version": "2612.49326v1",
+  "title": "Context Inheritance: A Git-Native Architecture and Pre-registered Study of Repository Context for AI Coding Agents",
+  "authors": [
+    "Pavel Kerbel",
+    "Milana Kerbel",
+    "Vitali Abramov",
+    "Liat Abramov"
+  ],
+  "url": "https://arxiv.org/abs/2612.49326v1",
+  "source_url": "https://arxiv.org/pdf/2612.49326v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-29T06:48:11Z",
+  "updated": "2026-12-29T06:48:11Z"
+}

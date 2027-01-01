@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2612.49351",
+  "version": "2612.49351v1",
+  "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+  "authors": [
+    "Caio Theodoro",
+    "João Vitor Basso Sberse",
+    "Matheus Theodoro"
+  ],
+  "url": "https://arxiv.org/abs/2612.49351v1",
+  "source_url": "https://arxiv.org/pdf/2612.49351v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.SE"
+  ],
+  "published": "2026-12-30T21:02:45Z",
+  "updated": "2026-12-30T21:02:45Z"
+}

@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.46686",
+  "version": "2612.46686v1",
+  "title": "Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls",
+  "authors": [
+    "Shuyang Xie",
+    "Shuxiao Xie",
+    "Dezhi Ran",
+    "Wei Yang",
+    "Tao Xie"
+  ],
+  "url": "https://arxiv.org/abs/2612.46686v1",
+  "source_url": "https://arxiv.org/pdf/2612.46686v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI"
+  ],
+  "published": "2026-12-29T14:28:28Z",
+  "updated": "2026-12-29T14:28:28Z"
+}

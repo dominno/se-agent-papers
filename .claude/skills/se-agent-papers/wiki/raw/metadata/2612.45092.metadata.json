@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.45092",
+  "version": "2612.45092v1",
+  "title": "FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning",
+  "authors": [
+    "Xuning He",
+    "Zibin Feng",
+    "Qingyuan Shi",
+    "Anping Su",
+    "Binghuan Wang",
+    "Yu Wu",
+    "Xue Jiang",
+    "Yihong Dong"
+  ],
+  "url": "https://arxiv.org/abs/2612.45092v1",
+  "source_url": "https://arxiv.org/pdf/2612.45092v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.SE"
+  ],
+  "published": "2026-12-28T16:17:43Z",
+  "updated": "2026-12-28T16:17:43Z"
+}

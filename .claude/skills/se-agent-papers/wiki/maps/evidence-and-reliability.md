@@ -81,8 +81,12 @@ flowchart TD
 
 Heuristic navigation, not a synthesis or citation claim. See the [complete topic discovery index](../catalog/topic_index.md).
 
-65 catalog entries related to this map:
+70 catalog entries related to this map:
 
+- [Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach](../sources/arxiv-2612.51150.md) · `catalog_import_only`
+- [RLReviewer: Structured Code Review Comment Generation with Verification-Guided Reinforcement Learning](../sources/arxiv-2612.50659.md) · `catalog_import_only`
+- [Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls](../sources/arxiv-2612.46686.md) · `catalog_import_only`
+- [FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning](../sources/arxiv-2612.45092.md) · `catalog_import_only`
 - [Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS](../sources/arxiv-2612.40654.md) · `catalog_import_only`
 - [DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses](../sources/arxiv-2612.39844.md) · `catalog_import_only`
 - [Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries](../sources/arxiv-2612.38463.md) · `catalog_import_only`
@@ -107,6 +111,7 @@ Heuristic navigation, not a synthesis or citation claim. See the [complete topic
 - [The Reliability of Test-Execution Feedback from LLM-Generated Tests in Code Refinement](../sources/arxiv-2612.33596.md) · `catalog_import_only`
 - [FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks](../sources/arxiv-2612.33372.md) · `catalog_import_only`
 - [VeriBRT: Plan-Guided, Evidence-Based Automated Bug Reproduction](../sources/arxiv-2612.33162.md) · `catalog_import_only`
+- [When AI Writes the Code: Rethinking the Software Engineering Curriculum](../sources/arxiv-2612.32431.md) · `catalog_import_only`
 - [The Road to Merge: Factors and Early Predictors of Acceptance for Agent-Authored Pull Requests](../sources/arxiv-2612.32253.md) · `catalog_import_only`
 - [Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents](../sources/arxiv-2612.32088.md) · `catalog_import_only`
 - [Do Learned Correctness Evaluators Improve Cross-Generator Code Selection?](../sources/arxiv-2612.31789.md) · `catalog_import_only`

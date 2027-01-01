@@ -74,8 +74,10 @@ flowchart TD
 
 Heuristic navigation, not a synthesis or citation claim. See the [complete topic discovery index](../catalog/topic_index.md).
 
-24 catalog entries related to this map:
+26 catalog entries related to this map:
 
+- [Decision instability beyond retrieval metrics in consolidated agent memory](../sources/arxiv-2612.49782.md) · `catalog_import_only`
+- [AutoSE: A Local-First Software Engineering Agent for Small Open-Weight Models](../sources/arxiv-2612.41927.md) · `catalog_import_only`
 - [Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss](../sources/arxiv-2612.41406.md) · `catalog_import_only`
 - [Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS](../sources/arxiv-2612.40654.md) · `catalog_import_only`
 - [MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory](../sources/arxiv-2612.40020.md) · `catalog_import_only`

@@ -1,0 +1,24 @@
+{
+  "arxiv_id": "2612.45715",
+  "version": "2612.45715v1",
+  "title": "AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement",
+  "authors": [
+    "Yongyao Duan",
+    "Xiangzhen Gan",
+    "Peng Luo",
+    "Da Lei",
+    "Zhihong Wang",
+    "Fang Chen",
+    "Ran Chen"
+  ],
+  "url": "https://arxiv.org/abs/2612.45715v1",
+  "source_url": "https://arxiv.org/pdf/2612.45715v1",
+  "license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.MA"
+  ],
+  "published": "2026-12-29T00:50:43Z",
+  "updated": "2026-12-29T00:50:43Z"
+}

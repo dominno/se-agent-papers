@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2612.50941",
+  "version": "2612.50941v1",
+  "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+  "authors": [
+    "Dingjie Song",
+    "Yaoyao Qian",
+    "Lichao Sun",
+    "Tianyu Shi",
+    "Eric Yang"
+  ],
+  "url": "https://arxiv.org/abs/2612.50941v1",
+  "source_url": "https://arxiv.org/pdf/2612.50941v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.AI",
+    "cs.SE"
+  ],
+  "published": "2026-12-31T17:19:14Z",
+  "updated": "2026-12-31T17:19:14Z"
+}

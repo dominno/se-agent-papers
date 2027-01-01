@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2612.50184",
+  "version": "2612.50184v1",
+  "title": "WebDevHorizon: Evaluating Coding Agents on Complete Web Feature Delivery",
+  "authors": [
+    "Lishui Fan",
+    "Zhiyuan Zhai",
+    "Jingyao Li",
+    "Michelle Shu",
+    "Bingjin Chen",
+    "Zheng-Fan Wu",
+    "Zhongxin Liu"
+  ],
+  "url": "https://arxiv.org/abs/2612.50184v1",
+  "source_url": "https://arxiv.org/pdf/2612.50184v1",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "categories": [
+    "cs.SE"
+  ],
+  "published": "2026-12-31T10:18:30Z",
+  "updated": "2026-12-31T10:18:30Z"
+}
